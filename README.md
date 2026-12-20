@@ -16,652 +16,666 @@
 ## Uncategorized
 
 <details open>
-<summary>details (785)</summary>
+<summary>details (802)</summary>
 
 | Repository | Description | Language | Stars | Updated |
 |---|---|---|---|---|
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | — | 551.9k | 2026-12-13 |
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | Python | 504.6k | 2026-12-13 |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | TypeScript | 460.2k | 2026-12-13 |
-| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | A list of Free Software network services and web applications which can be hosted on your own servers | — | 345.8k | 2026-12-13 |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin. | TypeScript | 294.3k | 2026-12-13 |
-| [996icu/996.ICU](https://github.com/996icu/996.ICU) | Repo for counting stars and contributing. Press F to pay respect to glorious developers. | — | 277.2k | 2026-12-13 |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | Python | 271.3k | 2026-12-13 |
-| [react/react](https://github.com/react/react) | The library for web and native user interfaces. | JavaScript | 252.6k | 2026-12-13 |
-| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. | — | 240.8k | 2026-12-13 |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | TypeScript | 232.7k | 2026-12-13 |
-| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | All Algorithms implemented in Python | Python | 226.8k | 2026-12-13 |
-| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | Python | 215.1k | 2026-12-13 |
-| [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) | Free domain registration and practical DNS learning resources for everyone. | Markdown | 211.0k | 2026-12-13 |
-| [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Python | 207.6k | 2026-12-13 |
-| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Python tool for converting files and office documents to Markdown. | Python | 201.3k | 2026-12-13 |
-| [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub. | Python | 194.8k | 2026-12-13 |
-| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. | Shell | 191.2k | 2026-12-13 |
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience | TypeScript | 164.1k | 2026-12-13 |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | Svelte | 160.9k | 2026-12-13 |
-| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | Display and control your Android device | C | 157.3k | 2026-12-13 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. | Python | 149.0k | 2026-12-13 |
-| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | C | 142.2k | 2026-12-13 |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | C++ | 139.1k | 2026-12-13 |
-| [openai/codex](https://github.com/openai/codex) | Lightweight coding agent that runs in your terminal | Rust | 138.2k | 2026-12-13 |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. | Rust | 135.0k | 2026-12-13 |
-| [electron/electron](https://github.com/electron/electron) | :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS | C++ | 124.3k | 2026-12-13 |
-| [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | JavaScript | 123.7k | 2026-12-13 |
-| [2dust/v2rayN](https://github.com/2dust/v2rayN) | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others | C# | 122.7k | 2026-12-13 |
-| [godotengine/godot](https://github.com/godotengine/godot) | Godot Engine – Multi-platform 2D and 3D game engine | C++ | 122.0k | 2026-12-13 |
-| [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | Rust | 113.6k | 2026-12-13 |
-| [nexu-io/open-design](https://github.com/nexu-io/open-design) | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. | TypeScript | 112.1k | 2026-12-13 |
-| [fatedier/frp](https://github.com/fatedier/frp) | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. | Go | 111.2k | 2026-12-13 |
-| [ruanyf/weekly](https://github.com/ruanyf/weekly) | 科技爱好者周刊，每周五发布 | — | 109.9k | 2026-12-13 |
-| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev | Python | 109.2k | 2026-12-13 |
-| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. | JavaScript | 109.2k | 2026-12-13 |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. | TypeScript | 101.0k | 2026-12-13 |
-| [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | The open-source CapCut alternative | TypeScript | 100.4k | 2026-12-13 |
-| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. | JavaScript | 97.8k | 2026-12-13 |
-| [3b1b/manim](https://github.com/3b1b/manim) | Animation engine for explanatory math videos | Python | 97.7k | 2026-12-13 |
-| [oven-sh/bun](https://github.com/oven-sh/bun) | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one | Rust | 97.3k | 2026-12-13 |
-| [zed-industries/zed](https://github.com/zed-industries/zed) | Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. | Rust | 96.7k | 2026-12-13 |
-| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. | TypeScript | 96.3k | 2026-12-13 |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. | TypeScript | 93.8k | 2026-12-13 |
-| [astral-sh/uv](https://github.com/astral-sh/uv) | An extremely fast Python package and project manager, written in Rust. | Rust | 93.2k | 2026-12-13 |
-| [syncthing/syncthing](https://github.com/syncthing/syncthing) | Open Source Continuous File Synchronization | Go | 91.6k | 2026-12-13 |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. | Python | 86.4k | 2026-12-13 |
-| [vitejs/vite](https://github.com/vitejs/vite) | Next generation frontend tooling. It's fast! | TypeScript | 84.5k | 2026-12-13 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. | Python | 84.0k | 2026-12-13 |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. | HTML | 81.8k | 2026-12-13 |
-| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | OBS Studio - Free and open source software for live streaming and screen recording | C | 80.9k | 2026-12-13 |
-| [coder/code-server](https://github.com/coder/code-server) | VS Code in the browser | TypeScript | 80.1k | 2026-12-13 |
-| [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | :zap: Dynamically generated stats for your github readmes | JavaScript | 79.8k | 2026-12-13 |
-| [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 | HTML | 79.1k | 2026-12-13 |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) | Python | 79.1k | 2026-12-13 |
-| [python/cpython](https://github.com/python/cpython) | The Python programming language | Python | 77.9k | 2026-12-13 |
-| [apache/superset](https://github.com/apache/superset) | Apache Superset is a Data Visualization and Data Exploration Platform | Python | 75.9k | 2026-12-13 |
-| [nektos/act](https://github.com/nektos/act) | Run your GitHub Actions locally 🚀 | Go | 72.9k | 2026-12-13 |
-| [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted. | — | 72.0k | 2026-12-13 |
-| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | Mirror of https://git.ffmpeg.org/ffmpeg.git | C | 69.3k | 2026-12-13 |
-| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | A V2Ray client for Android, support Xray core and v2fly core | Kotlin | 67.6k | 2026-12-13 |
-| [meta/docusaurus](https://github.com/meta/docusaurus) | Easy to maintain open source documentation websites. | TypeScript | 66.9k | 2026-12-13 |
-| [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) | The best way to write secure and reliable applications. Write nothing; deploy nowhere. | Dockerfile | 66.3k | 2026-12-13 |
-| [marktext/marktext](https://github.com/marktext/marktext) | 📝A simple and elegant markdown editor, available for Linux, macOS and Windows. | TypeScript | 64.9k | 2026-12-13 |
-| [penpot/penpot](https://github.com/penpot/penpot) | Penpot: The open-source design platform for Product teams that need scalable collaboration. | Clojure | 63.5k | 2026-12-13 |
-| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | The open-source AI voice studio. Clone, dictate, create. | Python | 62.7k | 2026-12-13 |
-| [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 | — | 62.7k | 2026-12-13 |
-| [rclone/rclone](https://github.com/rclone/rclone) | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files | Go | 61.7k | 2026-12-13 |
-| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 | Python | 61.4k | 2026-12-13 |
-| [starship/starship](https://github.com/starship/starship) | ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! | Rust | 61.2k | 2026-12-13 |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable. | Go | 60.3k | 2026-12-13 |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD | Go | 59.6k | 2026-12-13 |
-| [agalwood/Motrix](https://github.com/agalwood/Motrix) | A full-featured download manager. | TypeScript | 59.6k | 2026-12-13 |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. | Go | 59.3k | 2026-12-13 |
-| [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) | Open-Source Frontier Voice AI | Python | 57.8k | 2026-12-13 |
-| [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | 一个基于 Electron 的音乐软件 | TypeScript | 56.3k | 2026-12-13 |
-| [chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) | The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。 | JavaScript | 54.7k | 2026-12-13 |
-| [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞 | — | 54.2k | 2026-12-13 |
-| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. | JavaScript | 54.2k | 2026-12-13 |
-| [moeru-ai/airi](https://github.com/moeru-ai/airi) | 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported. | TypeScript | 52.3k | 2026-12-13 |
-| [skylot/jadx](https://github.com/skylot/jadx) | Dex to Java decompiler | Java | 52.3k | 2026-12-13 |
-| [MetaCubeX/ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMetaForAndroid) | A rule-based tunnel for Android. | Kotlin | 51.3k | 2026-12-13 |
-| [nlohmann/json](https://github.com/nlohmann/json) | JSON for Modern C++ | C++ | 51.2k | 2026-12-13 |
-| [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis. | C++ | 50.6k | 2026-12-13 |
-| [slidevjs/slidev](https://github.com/slidevjs/slidev) | Presentation Slides for Developers | TypeScript | 49.8k | 2026-12-13 |
-| [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。 | Python | 49.4k | 2026-12-13 |
-| [omacom/omarchy](https://github.com/omacom/omarchy) | Beautiful, Modern & Opinionated Linux | Shell | 48.5k | 2026-12-13 |
-| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨ | Python | 48.4k | 2026-12-13 |
-| [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | 🧡 Everything is RSSible | TypeScript | 47.7k | 2026-12-13 |
-| [zhongyang219/TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) | 这是一个用于显示当前网速、CPU及内存利用率的桌面悬浮窗软件，并支持任务栏显示，支持更换皮肤。 | C++ | 47.3k | 2026-12-13 |
-| [janhq/jan](https://github.com/janhq/jan) | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. | Rust | 46.6k | 2026-12-13 |
-| [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! | TypeScript | 46.6k | 2026-12-13 |
-| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 \| An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules | Kotlin | 46.3k | 2026-12-13 |
-| [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 | Dart | 46.0k | 2026-12-13 |
-| [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required. | TypeScript | 45.5k | 2026-12-13 |
-| [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | Comfortably monitor your network traffic 🕵️‍♂️ | Rust | 43.8k | 2026-12-13 |
-| [aria2/aria2](https://github.com/aria2/aria2) | aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink. | C++ | 43.8k | 2026-12-13 |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. | Python | 43.6k | 2026-12-13 |
-| [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘 | JavaScript | 43.3k | 2026-12-13 |
-| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS. | Rust | 43.1k | 2026-12-13 |
-| [soxoj/maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username from 6K websites | Python | 41.9k | 2026-12-13 |
-| [vim/vim](https://github.com/vim/vim) | The official Vim repository | Vim Script | 41.4k | 2026-12-13 |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts. | Rust | 41.3k | 2026-12-13 |
-| [SagerNet/sing-box](https://github.com/SagerNet/sing-box) | The universal proxy platform | Go | 40.9k | 2026-12-13 |
-| [umami-software/umami](https://github.com/umami-software/umami) | Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud. | TypeScript | 40.8k | 2026-12-13 |
-| [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | A generative speech model for daily dialogue. | Python | 40.1k | 2026-12-13 |
-| [RSSNext/Folo](https://github.com/RSSNext/Folo) | 🧡 Folo is the AI RSS Reader | TypeScript | 39.5k | 2026-12-13 |
-| [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) | Network-wide ads & trackers blocking DNS server | TypeScript | 39.3k | 2026-12-13 |
-| [doocs/leetcode](https://github.com/doocs/leetcode) | 🔥LeetCode solutions in any programming language \| 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解 | Java | 36.8k | 2026-12-13 |
-| [ryanhanwu/How-To-Ask-Questions-The-Smart-Way](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way) | 本文原文由知名 Hacker Eric S. Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。 | JavaScript | 36.2k | 2026-12-13 |
-| [nothings/stb](https://github.com/nothings/stb) | stb single-file public domain libraries for C/C++ | C | 35.2k | 2026-12-13 |
-| [fish-shell/fish-shell](https://github.com/fish-shell/fish-shell) | The user-friendly command line shell. | Rust | 34.7k | 2026-12-13 |
-| [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | This project aims to enhance the working environment on Windows | C | 34.6k | 2026-12-13 |
-| [nicolargo/glances](https://github.com/nicolargo/glances) | Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. | Python | 34.1k | 2026-12-13 |
-| [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more. | TypeScript | 33.9k | 2026-12-13 |
-| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服 | Rust | 33.7k | 2026-12-13 |
-| [numpy/numpy](https://github.com/numpy/numpy) | The fundamental package for scientific computing with Python. | Python | 33.6k | 2026-12-13 |
-| [ankitects/anki](https://github.com/ankitects/anki) | Anki is a smart spaced repetition flashcard program | Rust | 33.5k | 2026-12-13 |
-| [decolua/9router](https://github.com/decolua/9router) | Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits. | JavaScript | 33.4k | 2026-12-13 |
-| [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows. | Python | 33.2k | 2026-12-13 |
-| [deskflow/deskflow](https://github.com/deskflow/deskflow) | Share a single keyboard and mouse between multiple computers. | C++ | 32.5k | 2026-12-13 |
-| [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | 😎 A curated list of awesome GitHub Profile which updates in real time  | — | 31.8k | 2026-12-13 |
-| [the1812/Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved) | 强大的哔哩哔哩增强脚本 | TypeScript | 31.4k | 2026-12-13 |
-| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | An open-source AI coding agent that lives in your terminal. | TypeScript | 31.3k | 2026-12-13 |
-| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills. | Python | 31.2k | 2026-12-13 |
-| [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 🚀 AI 全自动短视频引擎 \| AI Fully Automated Short Video Engine | Python | 30.9k | 2026-12-13 |
-| [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) | 🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~ | Go | 30.6k | 2026-12-13 |
-| [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | :kissing_heart: 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装） | Python | 30.6k | 2026-12-13 |
-| [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) | ehviewer，用爱发电，快乐前行 | C | 30.4k | 2026-12-13 |
-| [subframe7536/maple-font](https://github.com/subframe7536/maple-font) | Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项 | Python | 30.2k | 2026-12-13 |
-| [pydantic/pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints | Python | 30.0k | 2026-12-13 |
-| [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) |   A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. | Go | 29.8k | 2026-12-13 |
-| [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android) | A private messenger for Android. | Kotlin | 29.8k | 2026-12-13 |
-| [maotoumao/MusicFree](https://github.com/maotoumao/MusicFree) | 插件化、定制化、无广告的免费音乐播放器 | TypeScript | 29.7k | 2026-12-13 |
-| [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support. | Python | 29.6k | 2026-12-13 |
-| [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools) | 🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。 | C# | 28.3k | 2026-12-13 |
-| [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) | UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers | C# | 27.7k | 2026-12-13 |
-| [microsoft/vcpkg](https://github.com/microsoft/vcpkg) | C++ Library Manager for Windows, Linux, and MacOS | CMake | 27.7k | 2026-12-12 |
-| [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo) | :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done. | TypeScript | 27.6k | 2026-12-13 |
-| [oldj/SwitchHosts](https://github.com/oldj/SwitchHosts) | Switch hosts quickly! | TypeScript | 27.6k | 2026-12-13 |
-| [badges/shields](https://github.com/badges/shields) | Concise, consistent, and legible badges in SVG and raster format | JavaScript | 27.5k | 2026-12-13 |
-| [lxgw/LxgwWenKai](https://github.com/lxgw/LxgwWenKai) | An open-source Chinese font derived from Fontworks' Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。   | Python | 27.5k | 2026-12-13 |
-| [titanwings/distilly](https://github.com/titanwings/distilly) | Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）. | Python | 27.1k | 2026-12-13 |
-| [microsoft/winget-cli](https://github.com/microsoft/winget-cli) | WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface). | C++ | 26.7k | 2026-12-13 |
-| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表 | JavaScript | 26.6k | 2026-12-13 |
-| [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) | Bring macOS “Quick Look” feature to Windows | C# | 26.3k | 2026-12-13 |
-| [OpenListTeam/OpenList](https://github.com/OpenListTeam/OpenList) | A new AList Fork to Anti Trust Crisis | Go | 26.2k | 2026-12-13 |
-| [feathericons/feather](https://github.com/feathericons/feather) | Simply beautiful open-source icons | JavaScript | 26.0k | 2026-12-12 |
-| [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) | A maintained, feature-rich and performance oriented, neofetch like system information tool. | C | 25.6k | 2026-12-13 |
-| [ayangweb/BongoCat](https://github.com/ayangweb/BongoCat) | 🐱 BongoCat — A cross-platform interactive desktop pet that brings fun to your desktop! | Rust | 25.2k | 2026-12-13 |
-| [timqian/chinese-independent-blogs](https://github.com/timqian/chinese-independent-blogs) | 中文独立博客列表 | JavaScript | 24.8k | 2026-12-13 |
-| [komi-store/komi-store](https://github.com/komi-store/komi-store) | 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store. | Kotlin | 24.6k | 2026-12-13 |
-| [rahuldkjain/github-profile-readme-generator](https://github.com/rahuldkjain/github-profile-readme-generator) | 🚀 Generate GitHub profile README easily with the latest add-ons like visitors count, GitHub stats, etc using minimal UI. | TypeScript | 24.5k | 2026-12-13 |
-| [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | The most customisable and low-latency cross platform/shell prompt renderer | Go | 23.9k | 2026-12-13 |
-| [MatsuriDayo/NekoBoxForAndroid](https://github.com/MatsuriDayo/NekoBoxForAndroid) | NekoBox for Android / sing-box / universal proxy toolchain for Android | Kotlin | 23.7k | 2026-12-13 |
-| [xifangczy/cat-catch](https://github.com/xifangczy/cat-catch) | 猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension | JavaScript | 23.6k | 2026-12-13 |
-| [andrewyng/openworker](https://github.com/andrewyng/openworker) | — | Python | 23.4k | 2026-12-13 |
-| [cat-milk/Anime-Girls-Holding-Programming-Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) | Anime Girls Holding Programming Books | — | 22.8k | 2026-12-13 |
-| [open-ani/animeko](https://github.com/open-ani/animeko) | 集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform | Kotlin | 22.5k | 2026-12-13 |
-| [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | PiliPlus | Dart | 22.1k | 2026-12-13 |
-| [w-okada/voice-changer](https://github.com/w-okada/voice-changer) | リアルタイムボイスチェンジャー Realtime Voice Changer | Python | 21.6k | 2026-12-13 |
-| [game1024/OpenSpeedy](https://github.com/game1024/OpenSpeedy) | 🎮 An open-source game speed modifier. | TypeScript | 21.6k | 2026-12-13 |
-| [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 🚀 Fast and lightweight sandboxes for your apps and AI agents | Rust | 21.3k | 2026-12-13 |
-| [iDvel/rime-ice](https://github.com/iDvel/rime-ice) | Rime 配置：雾凇拼音 \| 长期维护的简体词库 | Lua | 20.7k | 2026-12-13 |
-| [brunodev85/winlator](https://github.com/brunodev85/winlator) | Android application for running Windows applications with Wine and Box86/Box64 | C | 20.5k | 2026-12-13 |
-| [lively-community/lively](https://github.com/lively-community/lively) | Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3. | C# | 20.4k | 2026-12-13 |
-| [sandboxie-plus/Sandboxie](https://github.com/sandboxie-plus/Sandboxie) | Sandboxie Plus & Classic | C++ | 20.3k | 2026-12-13 |
-| [lyswhut/lx-music-mobile](https://github.com/lyswhut/lx-music-mobile) | 一个基于 React native 开发的音乐软件 | TypeScript | 20.1k | 2026-12-13 |
-| [amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager) | A Download Manager that speeds up your downloads | Kotlin | 19.9k | 2026-12-13 |
-| [pot-app/pot-desktop](https://github.com/pot-app/pot-desktop) | 🌈一个跨平台的划词翻译和OCR软件 \| A cross-platform software for text translation and recognition. | JavaScript | 19.3k | 2026-12-13 |
-| [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) | A cross-platform, safe, pure-Rust graphics API. | Rust | 18.8k | 2026-12-13 |
-| [hellzerg/optimizer](https://github.com/hellzerg/optimizer) | The finest Windows Optimizer | C# | 18.7k | 2026-12-13 |
-| [algerkong/AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer) | 一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制 | TypeScript | 18.3k | 2026-12-13 |
-| [laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free) | 免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。 | JavaScript | 18.3k | 2026-12-13 |
-| [rendercv/rendercv](https://github.com/rendercv/rendercv) | Resume builder for academics and engineers | Python | 18.1k | 2026-12-13 |
-| [upx/upx](https://github.com/upx/upx) | UPX - the Ultimate Packer for eXecutables | C++ | 18.1k | 2026-12-12 |
-| [netchx/netch](https://github.com/netchx/netch) | A simple proxy client | C# | 18.0k | 2026-12-13 |
-| [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. | Python | 18.0k | 2026-12-13 |
-| [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup. | Python | 18.0k | 2026-12-13 |
-| [getzola/zola](https://github.com/getzola/zola) | A fast static site generator in a single binary with everything built-in. https://www.getzola.org | Rust | 17.7k | 2026-12-13 |
-| [lowlighter/metrics](https://github.com/lowlighter/metrics) | 📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON! | JavaScript | 17.5k | 2026-12-13 |
-| [xiaye13579/BBLL](https://github.com/xiaye13579/BBLL) | 一个第三方哔哩哔哩客户端，A third-party bilibili client。 | — | 17.5k | 2026-12-13 |
-| [yhirose/cpp-httplib](https://github.com/yhirose/cpp-httplib) | A C++ header-only HTTP/HTTPS server and client library | C++ | 17.0k | 2026-12-12 |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. | Rust | 17.0k | 2026-12-13 |
-| [hicccc77/WeFlow](https://github.com/hicccc77/WeFlow) | WeFlow - 一个本地的微信聊天记录导出和年度报告应用 | TypeScript | 16.7k | 2026-12-13 |
-| [winsiderss/systeminformer](https://github.com/winsiderss/systeminformer) | A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. Brought to you by Winsider Seminars & Solutions, Inc. @ https://windows-internals.com | C | 16.7k | 2026-12-13 |
-| [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB) | 🇨🇳 Chinese sticker pack,More joy / 表情包的博物馆, Github最有毒的仓库, 中国表情包大集合, 聚欢乐~ | TypeScript | 16.7k | 2026-12-13 |
-| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages | C++ | 16.6k | 2026-12-13 |
-| [Snapchat/Valdi](https://github.com/Snapchat/Valdi) | Valdi is a cross-platform UI framework that delivers native performance without sacrificing developer velocity. | C++ | 16.4k | 2026-12-12 |
-| [zotero/zotero](https://github.com/zotero/zotero) | Zotero is a free, easy-to-use tool to help you collect, organize, annotate, cite, and share your research sources. | JavaScript | 16.2k | 2026-12-13 |
-| [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) | Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs. | Go | 16.1k | 2026-12-13 |
-| [Tichau/FileConverter](https://github.com/Tichau/FileConverter) | File Converter is a very simple tool which allows you to convert and compress files using the context menu in windows explorer. | C# | 15.9k | 2026-12-13 |
-| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI 构建你专属的新闻雷达 | Python | 15.9k | 2026-12-13 |
-| [521xueweihan/git-tips](https://github.com/521xueweihan/git-tips) | :trollface:Git的奇技淫巧 | — | 15.9k | 2026-12-13 |
-| [musescore/MuseScore](https://github.com/musescore/MuseScore) | MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests! | C++ | 15.6k | 2026-12-13 |
-| [oblien/openship](https://github.com/oblien/openship) | Self-hosted deployment platform | TypeScript | 15.6k | 2026-12-13 |
-| [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) | Codex Dream Skin | JavaScript | 15.6k | 2026-12-13 |
-| [soybeanjs/soybean-admin](https://github.com/soybeanjs/soybean-admin) | A clean, elegant, beautiful and powerful admin template, based on Vue3, Vite7, TypeScript, Pinia, NaiveUI and UnoCSS. 一个清新优雅、高颜值且功能强大的后台管理模板，基于最新的前端技术栈，包括 Vue3, Vite8, TypeScript, Pinia, NaiveUI 和 UnoCSS。 | TypeScript | 15.4k | 2026-12-12 |
-| [guofei9987/blind_watermark](https://github.com/guofei9987/blind_watermark) | Blind&Invisible Watermark ，图片盲水印，提取水印无须原图！ | Python | 14.9k | 2026-12-13 |
-| [YerongAI/Office-Tool](https://github.com/YerongAI/Office-Tool) | Office Tool Plus localization projects. | PowerShell | 14.9k | 2026-12-13 |
-| [dail8859/NotepadNext](https://github.com/dail8859/NotepadNext) | A cross-platform, reimplementation of Notepad++ | C++ | 14.9k | 2026-12-13 |
-| [HIllya51/LunaTranslator](https://github.com/HIllya51/LunaTranslator) | 视觉小说翻译器 / Visual Novel Translator | C++ | 14.6k | 2026-12-13 |
-| [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) | MiMo Code: Where Models and Agents Co-Evolve | TypeScript | 13.8k | 2026-12-13 |
-| [fishjar/kiss-translator](https://github.com/fishjar/kiss-translator) | A simple, open source bilingual translation extension & Greasemonkey script (一个简约、开源的 双语对照翻译扩展 & 油猴脚本) | JavaScript | 13.8k | 2026-12-13 |
-| [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | A lightweight, cross-platform remote desktop software with support for Web Client access \| 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 | C++ | 13.7k | 2026-12-13 |
-| [guozhigq/pilipala](https://github.com/guozhigq/pilipala) | PiliPala 是使用Flutter开发的BiliBili第三方客户端，感谢使用。 | Dart | 13.7k | 2026-12-13 |
-| [doocs/md](https://github.com/doocs/md) | ✍ WeChat Markdown Editor \| 一款高度简洁的微信 Markdown 编辑器：支持 Markdown 语法、自定义主题样式、内容管理、多图床、AI 助手等特性 | TypeScript | 13.6k | 2026-12-13 |
-| [ccfos/nightingale](https://github.com/ccfos/nightingale) | Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. | Go | 13.6k | 2026-12-13 |
-| [moesnow/March7thAssistant](https://github.com/moesnow/March7thAssistant) | 日常交给三月七，开拓留给你。《崩坏：星穹铁道》开源自动化助手。 | Python | 13.6k | 2026-12-13 |
-| [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons) | Showcase your skills on your Github readme or resumé with ease ✨ | SVG | 13.5k | 2026-12-13 |
-| [cesanta/mongoose](https://github.com/cesanta/mongoose) | Embedded web server, with TCP/IP network stack, MQTT and Websocket | C | 13.2k | 2026-12-13 |
-| [be5invis/Sarasa-Gothic](https://github.com/be5invis/Sarasa-Gothic) | Sarasa Gothic / 更纱黑体 / 更紗黑體 / 更紗ゴシック / 사라사 고딕 | JavaScript | 13.1k | 2026-12-13 |
-| [lz4/lz4](https://github.com/lz4/lz4) | Extremely Fast Compression algorithm | C | 13.0k | 2026-12-13 |
-| [NapNeko/NapCatQQ](https://github.com/NapNeko/NapCatQQ) | Modern protocol-side framework | — | 13.0k | 2026-12-13 |
-| [jiji262/douyin-downloader](https://github.com/jiji262/douyin-downloader) | A practical Douyin downloader for both single-item and profile batch downloads, with progress display, retries, SQLite deduplication, and browser fallback support. 抖音批量下载工具，支持视频、图集、合集、音乐(原声)。 | Python | 12.9k | 2026-12-13 |
-| [zyronon/TypeWords](https://github.com/zyronon/TypeWords) | Practice English, one strike, one step forward | Vue | 12.6k | 2026-12-13 |
-| [ankidroid/Anki-Android](https://github.com/ankidroid/Anki-Android) | AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention. | Kotlin | 12.5k | 2026-12-13 |
-| [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription) | GKD 第三方订阅规则 | TypeScript | 12.2k | 2026-12-13 |
-| [ibelick/ui-skills](https://github.com/ibelick/ui-skills) | Skills for Design Engineers | TypeScript | 12.2k | 2026-12-13 |
-| [FFmpeg-Builds/FFmpeg-Builds](https://github.com/FFmpeg-Builds/FFmpeg-Builds) | — | Shell | 12.2k | 2026-12-13 |
-| [ZCShou/GoGoGo](https://github.com/ZCShou/GoGoGo) | 一个基于 Android 调试 API + 百度地图实现的虚拟定位工具，并且同时实现了一个可以自由移动的摇杆 | Java | 12.1k | 2026-12-13 |
-| [notionnext-org/NotionNext](https://github.com/notionnext-org/NotionNext) | Turn your Notion workspace into a fast, customizable website. Built with Next.js + Notion API, with multi-platform deployment and no self-hosted server required. | JavaScript | 12.0k | 2026-12-13 |
-| [AnInsomniacy/rayburst](https://github.com/AnInsomniacy/rayburst) | Redefining the open-source download manager | TypeScript | 12.0k | 2026-12-13 |
-| [pymumu/smartdns](https://github.com/pymumu/smartdns) | A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。 | C | 11.5k | 2026-12-13 |
-| [sqlite/sqlite](https://github.com/sqlite/sqlite) | Official Git mirror of the SQLite source tree | C | 11.4k | 2026-12-13 |
-| [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) | A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai | JavaScript | 11.3k | 2026-12-13 |
-| [FongMi/TV](https://github.com/FongMi/TV) | — | Java | 11.1k | 2026-12-13 |
-| [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget) | 把萌萌哒的看板娘抱回家 (ノ≧∇≦)ノ \| Live2D widget for web platform | TypeScript | 11.0k | 2026-12-13 |
-| [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD) | 致力于成为中文区命中率最高的广告过滤列表，实现精确的广告屏蔽和隐私保护。anti-AD 现已支持 AdGuardHome，dnsmasq，Surge，Pi-Hole，Clash, mihomo，smartdns，sing-box 等网络组件。完全兼容常见的广告过滤工具所支持的各种广告过滤列表格式 | — | 11.0k | 2026-12-13 |
-| [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) | DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop | TypeScript | 10.8k | 2026-12-13 |
-| [hexgrad/kokoro](https://github.com/hexgrad/kokoro) | https://hf.co/hexgrad/Kokoro-82M | JavaScript | 10.8k | 2026-12-13 |
-| [ShareDropio/sharedrop](https://github.com/ShareDropio/sharedrop) | Easy P2P file transfer powered by WebRTC - inspired by Apple AirDrop | JavaScript | 10.8k | 2026-12-12 |
-| [CYQawa/YunX](https://github.com/CYQawa/YunX) | YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨ | Kotlin | 10.7k | 2026-12-13 |
-| [taojy123/KeymouseGo](https://github.com/taojy123/KeymouseGo) | 类似按键精灵的鼠标键盘录制和自动化操作 模拟点击和键入 \| automate mouse clicks and keyboard input | Python | 10.7k | 2026-12-13 |
-| [studyzy/imewlconverter](https://github.com/studyzy/imewlconverter) | ”深蓝词库转换“ 一款开源免费的输入法词库转换程序 | C# | 10.6k | 2026-12-13 |
-| [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) | Share files nearby and beyond.  | TypeScript | 10.5k | 2026-12-13 |
-| [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | 江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) \| Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes | JavaScript | 10.5k | 2026-12-13 |
-| [dicebear/dicebear](https://github.com/dicebear/dicebear) | DiceBear is an avatar library for designers and developers. 🌍 | TypeScript | 10.3k | 2026-12-13 |
-| [agefanscom/website](https://github.com/agefanscom/website) | AGE animation official website URL release page（AGE动漫官网网址发布页） | — | 10.1k | 2026-12-13 |
-| [Meloong-Git/PCL](https://github.com/Meloong-Git/PCL) | Minecraft 启动器 Plain Craft Launcher（PCL）。 | Visual Basic .NET | 10.0k | 2026-12-13 |
-| [ScottSloan/Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) | 开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。Open Source, Free, Cross-Platform Bilibili Video Downloader. | Python | 9.9k | 2026-12-13 |
-| [yang991178/fluent-reader](https://github.com/yang991178/fluent-reader) | Modern desktop RSS reader built with Electron, React, and Fluent UI | TypeScript | 9.8k | 2026-12-13 |
-| [zhanghai/MaterialFiles](https://github.com/zhanghai/MaterialFiles) | Material Design file manager for Android | Kotlin | 9.7k | 2026-12-13 |
-| [henrypp/simplewall](https://github.com/henrypp/simplewall) | Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer. | C | 9.5k | 2026-12-13 |
-| [maotoumao/MusicFreeDesktop](https://github.com/maotoumao/MusicFreeDesktop) | 插件化、定制化、无广告的免费音乐播放器 | TypeScript | 9.5k | 2026-12-13 |
-| [AssetRipper/AssetRipper](https://github.com/AssetRipper/AssetRipper) | GUI application to analyze game files | C# | 9.1k | 2026-12-13 |
-| [winfsp/winfsp](https://github.com/winfsp/winfsp) | Windows File System Proxy - FUSE for Windows | C | 9.1k | 2026-12-13 |
-| [hunshcn/gh-proxy](https://github.com/hunshcn/gh-proxy) | github release、archive以及项目文件的加速项目 | Python | 9.1k | 2026-12-13 |
-| [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装 | TypeScript | 9.0k | 2026-12-13 |
-| [STranslate/STranslate](https://github.com/STranslate/STranslate) | A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用即走的翻译、OCR工具 | C# | 8.9k | 2026-12-13 |
-| [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves) | 鸣潮 后台自动战斗 自动刷声骸 一键日常  Automation for Wuthering Waves | Python | 8.8k | 2026-12-13 |
-| [floccusaddon/floccus](https://github.com/floccusaddon/floccus) | :cloud: Sync your bookmarks privately across browsers and devices | JavaScript | 8.8k | 2026-12-13 |
-| [Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | 基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块 | Kotlin | 8.8k | 2026-12-13 |
-| [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) | The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS \| 聊天辅助决策工具：先看懂对方再回复，发不发由你。 | Kotlin | 8.7k | 2026-12-13 |
-| [rime/weasel](https://github.com/rime/weasel) | 【小狼毫】Rime for Windows | C++ | 8.5k | 2026-12-13 |
-| [d4rken-org/sdmaid-se](https://github.com/d4rken-org/sdmaid-se) | SD Maid 2/SE is Android's most thorough cleaning tool. | Kotlin | 8.5k | 2026-12-13 |
-| [std-microblock/chromatic](https://github.com/std-microblock/chromatic) | Universal modifier for Chromium/V8 \| 广谱注入 Chromium/V8 的通用修改器 | C++ | 8.5k | 2026-12-12 |
-| [qingjian-team/qingjian](https://github.com/qingjian-team/qingjian) | 青简 Qingjian：开源、跨平台的智能输入法。整句、纠错与学习都在你的设备上完成，支持拼音、双拼与五笔。 | Rust | 8.4k | 2026-12-13 |
-| [EstrellaXD/Auto_Bangumi](https://github.com/EstrellaXD/Auto_Bangumi) | AutoBangumi - 全自动追番工具 | Python | 8.4k | 2026-12-13 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone. | C# | 8.2k | 2026-12-13 |
-| [Lin-arm/GKD_subscription](https://github.com/Lin-arm/GKD_subscription) | 用于安卓 GKD 的第三方订阅规则 (👻Fork版) | TypeScript | 8.2k | 2026-12-13 |
-| [zhiyiYo/PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) | A fluent design widgets library based on C++ Qt/PyQt/PySide. Make Qt Great Again. | Python | 8.2k | 2026-12-12 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | Acode - powerful text/code editor for android/ios | JavaScript | 8.2k | 2026-12-13 |
-| [217heidai/adblockfilters](https://github.com/217heidai/adblockfilters) | 去广告合并规则，每8个小时更新一次。 | Python | 8.0k | 2026-12-12 |
-| [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) | Kernel-based Android Root Solution & KPM | Kotlin | 7.8k | 2026-12-13 |
-| [mackron/miniaudio](https://github.com/mackron/miniaudio) | Audio playback and capture library written in C, in a single source file. | C | 7.8k | 2026-12-13 |
-| [jianchang512/ChatTTS-ui](https://github.com/jianchang512/ChatTTS-ui) | 一个简单的本地网页界面，使用ChatTTS将文字合成为语音，同时支持对外提供API接口。A simple native web interface that uses ChatTTS to synthesize text into speech, along with support for external API interfaces. | Python | 7.7k | 2026-12-13 |
-| [guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-) | lxmusic(洛雪音乐)全网最新最全音源 | JavaScript | 7.6k | 2026-12-13 |
-| [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app) | The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone | Kotlin | 7.5k | 2026-12-13 |
-| [hect0x7/JMComic-APK](https://github.com/hect0x7/JMComic-APK) | 防迷路 \| 禁漫天堂APK \| 禁漫APP安卓安装包 \| jm天堂 \| 回家 \| GitHub Actions \| JMComic3 \| JMComic2 | Python | 7.5k | 2026-12-13 |
-| [plainhub/plain-app](https://github.com/plainhub/plain-app) | 🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop. | Kotlin | 7.4k | 2026-12-13 |
-| [LorisYounger/VPet](https://github.com/LorisYounger/VPet) | 虚拟桌宠模拟器 一个开源的桌宠软件, 可以内置到任何WPF应用程序 | C# | 7.4k | 2026-12-12 |
-| [jarun/buku](https://github.com/jarun/buku) | :bookmark: Personal mini-web in text | Python | 7.3k | 2026-12-11 |
-| [HaujetZhao/CapsWriter-Offline](https://github.com/HaujetZhao/CapsWriter-Offline) | PC 端语音输入工具，离线识别，高准确率、低延迟，支持热词、LLM润色。按住CapsLock或鼠标侧键X2说话，松开自动上屏。 | Python | 7.2k | 2026-12-13 |
-| [Mai-with-u/MaiBot](https://github.com/Mai-with-u/MaiBot) | MaiSaka, an LLM-based intelligent agent, is a digital lifeform devoted to understanding you and interacting in the style of a real human. She does not pursue perfection, nor does she seek efficiency; instead, she values warmth, authenticity, and genuine connection. | Python | 7.2k | 2026-12-13 |
-| [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物 | TypeScript | 7.2k | 2026-12-13 |
-| [Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor) | 一款轻量级、高度可定制的 Windows桌面和任务栏硬件性能监控工具，支持监测 CPU、GPU、内存、磁盘、网速、FPS 计数、插件扩展及内存清理。A lightweight, customizable hardware monitor for the Windows desktop & taskbar. Features CPU/GPU/RAM/Network monitoring, FPS counter, plugin support, and memory optimization. | C# | 7.1k | 2026-12-13 |
-| [espeak-ng/espeak-ng](https://github.com/espeak-ng/espeak-ng) | eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents. | C | 7.1k | 2026-12-13 |
-| [dimthink/PriceAI](https://github.com/dimthink/PriceAI) | AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。 | TypeScript | 7.1k | 2026-12-13 |
-| [luolangaga/tubatools](https://github.com/luolangaga/tubatools) | 这是基于图吧工具箱的使用WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用内置 fluent 风格的工具，更可满足高度自定义的个性化需求。 | C# | 7.0k | 2026-12-13 |
-| [PyCQA/isort](https://github.com/PyCQA/isort) | A Python utility / library to sort imports. | Python | 7.0k | 2026-12-11 |
-| [SAWARATSUKI/KawaiiLogos](https://github.com/SAWARATSUKI/KawaiiLogos) | — | — | 6.9k | 2026-12-12 |
-| [pawelsalawa/letos](https://github.com/pawelsalawa/letos) | A free, open source, multi-platform SQLite database manager. | C | 6.9k | 2026-12-13 |
-| [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) | Free Weather Forecast API for non-commercial use | Swift | 6.8k | 2026-12-13 |
-| [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit) | Windows/macOS/Linux GUI client for GIT users | C# | 6.7k | 2026-12-13 |
-| [therealXiaomanChu/ex-skill](https://github.com/therealXiaomanChu/ex-skill) | 把前任蒸馏成 AI Skill，用ta的方式跟你说话。 | Python | 6.7k | 2026-12-13 |
-| [hanydd/BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock) | — | — | 6.7k | 2026-12-13 |
-| [gsantner/markor](https://github.com/gsantner/markor) | Text editor - Notes, ToDo & Filemanager (for Android) - Markdown, todo.txt, plaintext, math, .. | Java | 6.6k | 2026-12-13 |
-| [pshenok/server-survival](https://github.com/pshenok/server-survival) | Tower defense game that teaches cloud architecture. Build infrastructure, survive traffic, learn scaling. | JavaScript | 6.5k | 2026-12-13 |
-| [Archmage83/tvapk](https://github.com/Archmage83/tvapk) | 收集各大AndroidTV的apk应用，可免费看vip和国外电影电视。如大家有也可以贡献一下。 | Java | 6.5k | 2026-12-13 |
-| [iodefog/VipVideo](https://github.com/iodefog/VipVideo) | 这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短剧，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等 | Objective-C | 6.4k | 2026-12-13 |
-| [czy0729/Bangumi](https://github.com/czy0729/Bangumi) | :electron: An unofficial https://bgm.tv ui first app client for Android and iOS, built with React Native. 一个无广告、以爱好为驱动、不以盈利为目的、专门做 ACG 的类似豆瓣的追番记录，bgm.tv 第三方客户端。为移动端重新设计，内置大量加强的网页端难以实现的功能，且提供了相当的自定义选项。 目前已适配 iOS / Android。 | TypeScript | 6.3k | 2026-12-12 |
-| [Aikoyori/ProgrammingVTuberLogos](https://github.com/Aikoyori/ProgrammingVTuberLogos) | High-quality PNGs for logos I made for fun  | CSS | 6.2k | 2026-12-12 |
-| [Platane/snk](https://github.com/Platane/snk) | 🟩⬜ Generates a snake game from a github user contributions graph and output a screen capture as animated svg or gif | TypeScript | 6.2k | 2026-12-13 |
-| [celzero/rethink-app](https://github.com/celzero/rethink-app) | DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android. | Kotlin | 6.1k | 2026-12-13 |
-| [donlon/cloudflare-error-page](https://github.com/donlon/cloudflare-error-page) | ✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial) | HTML | 6.1k | 2026-12-12 |
-| [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka) | 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡 | PHP | 6.1k | 2026-12-13 |
-| [fcitx5-android/fcitx5-android](https://github.com/fcitx5-android/fcitx5-android) | Fcitx5 input method framework and engines ported to Android | Kotlin | 6.0k | 2026-12-13 |
-| [xuejianxianzun/PixivBatchDownloader](https://github.com/xuejianxianzun/PixivBatchDownloader) | Powerful Pixiv batch downloader. Batch download artworks and novels, filter works, rename when downloading, convert animated images, and more. 浏览器扩展程序，批量下载 Pixiv 上的插画和小说。过滤作品、下载时重命名、转换动态图片等。 | TypeScript | 5.9k | 2026-12-13 |
-| [xfangfang/wiliwili](https://github.com/xfangfang/wiliwili) | 第三方B站客户端，目前可以运行在PC全平台、PSVita、PS4 、Xbox 和 Nintendo Switch上 | C++ | 5.9k | 2026-12-13 |
-| [ocsjs/ocsjs](https://github.com/ocsjs/ocsjs) | OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课  ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。 | TypeScript | 5.8k | 2026-12-13 |
-| [jay3-yy/BiliPai](https://github.com/jay3-yy/BiliPai) | 原生、纯净、可扩展 —— 重新定义你的 B 站体验 | Kotlin | 5.7k | 2026-12-13 |
-| [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 真正更好用的 DeepSeek Harness 侧边栏——开箱即用的全能开发工作台，高度可自定义 ｜ A genuinely better sidebar for DeepSeek Harness — an out-of-the-box, deeply customizable dev workbench. | TypeScript | 5.5k | 2026-12-13 |
-| [hpjansson/chafa](https://github.com/hpjansson/chafa) | 📺🗿 Terminal graphics for the 21st century. | C | 5.5k | 2026-12-13 |
-| [any-listen/any-listen](https://github.com/any-listen/any-listen) | A cross-platform private music playback service | TypeScript | 5.4k | 2026-12-13 |
-| [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) | 「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。 | Lua | 5.4k | 2026-12-13 |
-| [durgeshsamariya/awesome-github-profile-readme-templates](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates) | This repository contains best profile readme's for your reference.  | HTML | 5.3k | 2026-12-12 |
-| [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew) | A persistent workspace for development work that self-improves and continues beyond one session. | Python | 5.3k | 2026-12-13 |
-| [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue) | A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story. | Rust | 5.3k | 2026-12-13 |
-| [panda3d/panda3d](https://github.com/panda3d/panda3d) | Powerful, mature open-source cross-platform game engine for Python and C++, developed by Disney and CMU | C++ | 5.3k | 2026-12-13 |
-| [mikepenz/Android-Iconics](https://github.com/mikepenz/Android-Iconics) | Android-Iconics - Use any icon font, or vector (.svg) as drawable in your application. | Kotlin | 5.3k | 2026-12-09 |
-| [saicaca/fuwari](https://github.com/saicaca/fuwari) | ✨A static blog template built with Astro.  | Astro | 5.2k | 2026-12-13 |
-| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | MediaCMS is a modern, fully featured open source video and media CMS | Python | 5.2k | 2026-12-13 |
-| [liustack/modlens](https://github.com/liustack/modlens) | The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). \| 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。 | TypeScript | 5.2k | 2026-12-13 |
-| [BingyanStudio/LapisCV](https://github.com/BingyanStudio/LapisCV) | 📄 Easily create your resume with Markdown on VSCode / Typora / Obsidian | CSS | 5.2k | 2026-12-13 |
-| [taurusxin/ncmdump](https://github.com/taurusxin/ncmdump) | 转换网易云音乐 ncm 到 mp3 / flac. Convert Netease Cloud Music ncm files to mp3/flac files. | C++ | 5.1k | 2026-12-13 |
-| [unchihugo/FluentFlyout](https://github.com/unchihugo/FluentFlyout) | The modern Flyout app for Windows 11, built with Fluent 2 Design principles. Media Flyouts, Taskbar Widgets and more. | C# | 5.1k | 2026-12-13 |
-| [vladelaina/Catime](https://github.com/vladelaina/Catime) | 💌A tiny (995KB) but mighty timer in **pure C** ! — almost no memory usage!❤️‍🔥 Supports clock, countdown, stopwatch, Pomodoro, and fully customizable tray animations (GIFs, CPU/Mem%) 💘 Don't be shy, join here🧸: https://discord.com/invite/W3tW2gtp6g | C | 5.0k | 2026-12-13 |
-| [indiff/qttabbar](https://github.com/indiff/qttabbar) | QTTabBar is a small tool that allows you to use tab multi label function in Windows Explorer.   https://www.yuque.com/indiff/qttabbar | C# | 5.0k | 2026-12-13 |
-| [JabRef/jabref](https://github.com/JabRef/jabref) | Desktop app for managing BibTeX and BibLaTeX (.bib) libraries | Java | 5.0k | 2026-12-13 |
-| [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) | Double Commander is a free cross platform open source file manager with two panels side by side. | Pascal | 4.9k | 2026-12-13 |
-| [osfans/trime](https://github.com/osfans/trime) | 同文安卓輸入法平臺3.x/Android-rime/Rime Input Method Engine for Android | Kotlin | 4.9k | 2026-12-13 |
-| [MicYou-Dev/MicYou](https://github.com/MicYou-Dev/MicYou) | MicYou is a powerful tool that turns your mobile device into a high-quality microphone for your PC. | Rust | 4.7k | 2026-12-13 |
-| [UB-Mannheim/tesseract](https://github.com/UB-Mannheim/tesseract) | Tesseract Open Source OCR Engine (main repository) | C++ | 4.7k | 2026-12-12 |
-| [Ikaros-521/AI-Vtuber](https://github.com/Ikaros-521/AI-Vtuber) | AI Vtuber是一个由 【ChatterBot/ChatGPT/claude/langchain/chatglm/text-gen-webui/闻达/千问/kimi/ollama】 驱动的虚拟主播【Live2D/UE/xuniren】，可以在 【Bilibili/抖音/快手/微信视频号/拼多多/斗鱼/YouTube/twitch/TikTok】 直播中与观众实时互动 或 直接在本地进行聊天。它使用TTS技术【edge-tts/VITS/elevenlabs/bark/bert-vits2/睿声】生成回答并可以选择【so-vits-svc/DDSP-SVC】变声；指令协同SD画图。 | Python | 4.7k | 2026-12-13 |
-| [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop) | System-wide ad-blocker and privacy guard for Windows, macOS and Linux. | Go | 4.6k | 2026-12-13 |
-| [Scighost/Starward](https://github.com/Scighost/Starward) | Game Launcher for miHoYo  -  米家游戏启动器 | C# | 4.6k | 2026-12-13 |
-| [AlexanderZhou01/China-software-copyright](https://github.com/AlexanderZhou01/China-software-copyright) | Chinese software copyright application template document | — | 4.6k | 2026-12-12 |
-| [AhmadHassan-BTed/FormFilla](https://github.com/AhmadHassan-BTed/FormFilla) | About A local-first browser extension that fills job-application forms from local JSON profile data and files. Matches are computed deterministically via multi-signal scoring, structural repeated-block detection, and bipartite optimization. | TypeScript | 4.6k | 2026-12-13 |
-| [JZ-Darkal/AndroidHttpCapture](https://github.com/JZ-Darkal/AndroidHttpCapture) | AndroidHttpCapture网络诊断工具 是一款Android手机抓包软件 主要功能包括：手机端抓包、PING/DNS/TraceRoute诊断、抓包HAR数据上传分享。你也可以看成是Android版的"Fiddler" \(^o^)/~ | Java | 4.6k | 2026-12-10 |
-| [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. | Rust | 4.6k | 2026-12-13 |
-| [imsyy/home](https://github.com/imsyy/home) | 个人主页，我的个人主页，个人主页源码，主页模板，homepage | Vue | 4.5k | 2026-12-12 |
-| [muety/wakapi](https://github.com/muety/wakapi) | 📊 A minimalist, self-hosted WakaTime-compatible backend for coding statistics | Go | 4.5k | 2026-12-11 |
-| [mausimus/ShaderGlass](https://github.com/mausimus/ShaderGlass) | Overlay for running GPU shaders on top of Windows desktop and Wine | C++ | 4.4k | 2026-12-13 |
-| [hoothin/UserScripts](https://github.com/hoothin/UserScripts) | Greasemonkey scripts ( Pagetual / Picviewer CE+ / DownloadAllContent ) 油猴腳本集 ユーザースクリプト集 | JavaScript | 4.4k | 2026-12-12 |
-| [cavi-au/Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) | Browser extension that automatically fills out cookie popups based on your preferences | JavaScript | 4.4k | 2026-12-13 |
-| [xororz/local-dream](https://github.com/xororz/local-dream) | Run Stable Diffusion on Android Devices with Snapdragon NPU acceleration. Also supports CPU/GPU inference. | Kotlin | 4.3k | 2026-12-13 |
-| [Hypostasis-Cat/HypoMux](https://github.com/Hypostasis-Cat/HypoMux) | CN Windows 多网卡聚合与网络加速工具。一键融合有线、Wi-Fi、热点等连接，实现多路径传输与智能流量调度。 EN Windows multi-NIC network accelerator. Combine Ethernet, Wi-Fi, hotspots and more for multi-path transmission and smart traffic routing. | Go | 4.3k | 2026-12-13 |
-| [nining377/dolby_beta](https://github.com/nining377/dolby_beta) | 杜比大喇叭的β版迎来了重大的革新，合并了UnblockMusic Pro的所有功能且更加强大，同时UnblockMusicPro_Xposed项目将会停止维护，让我们欢送这位老朋友！ | Java | 4.3k | 2026-12-12 |
-| [tianma-if/edgeever](https://github.com/tianma-if/edgeever) | AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker. | TypeScript | 4.3k | 2026-12-13 |
-| [Pal-AI-Lab/Coopanion](https://github.com/Pal-AI-Lab/Coopanion) | Your tiny AI desktopet companion, built with Cortico 0 0) | TypeScript | 4.2k | 2026-12-13 |
-| [imsyy/DailyHotApi](https://github.com/imsyy/DailyHotApi) | 🔥 今日热榜 API，一个聚合热门数据的 API 接口，支持 RSS 模式 及 Vercel 部署 \| 前端页面：https://github.com/imsyy/DailyHot | TypeScript | 4.1k | 2026-12-12 |
-| [easybangumiorg/EasyBangumi](https://github.com/easybangumiorg/EasyBangumi) | 纯纯看番，使用 Compose 开发的 Android 看番软件，支持多番剧源 | Kotlin | 4.1k | 2026-12-12 |
-| [AmintaCCCP/GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) | AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking | TypeScript | 4.0k | 2026-12-12 |
-| [anmol098/waka-readme-stats](https://github.com/anmol098/waka-readme-stats) | This GitHub action helps to add cool dev metrics to your github profile Readme | Python | 4.0k | 2026-12-11 |
-| [shinyflvre/Mate-Engine](https://github.com/shinyflvre/Mate-Engine) | A free Desktop Mate alternative with a lightweight interface and custom VRM support, though with more features. | ShaderLab | 4.0k | 2026-12-13 |
-| [whiteguo233/OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) | 你的全网内容推荐 Personal Agent：开源、跑在你自己电脑上，持续理解你，替你从 B站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个平台和任意网站找值得看的内容（支持 DeepSeek Harness 插件）。\| Your personal agent for content recommendation across the web: open source, runs on your machine, learns who you are, and finds what's worth your time across 14 platforms. | Python | 3.9k | 2026-12-13 |
-| [gaboolic/rime-frost](https://github.com/gaboolic/rime-frost) | 白霜拼音：蒹葭苍苍，白露为霜。白霜拼音使用高质量语料，进行分词，重新统计字频、词频，归一化，打造纯净、词频准确、智能的词库。白霜词库是目前rime方案下最好的开源词库，经评测准确性已经不输于商业输入法。在墨奇输入法内置，欢迎使用。 | Lua | 3.9k | 2026-12-13 |
-| [notscuffed/repkg](https://github.com/notscuffed/repkg) | Wallpaper engine PKG extractor/TEX to image converter | C# | 3.9k | 2026-12-13 |
-| [EYHN/hexo-helper-live2d](https://github.com/EYHN/hexo-helper-live2d) | Add the Sseexxyyy live2d to your hexo! | JavaScript | 3.9k | 2026-12-11 |
-| [gurecn/YuyanIme-android](https://github.com/gurecn/YuyanIme-android) | 语燕输入法-一款基于Rime定制开发的九键、全拼、双拼、手写、火星文等方案、支持悬浮、单手、数字行等键盘模式的中文输入法 | Kotlin | 3.8k | 2026-12-12 |
-| [jurplel/qView](https://github.com/jurplel/qView) | Practical and minimal image viewer | C++ | 3.8k | 2026-12-13 |
-| [mumuy/relationship](https://github.com/mumuy/relationship) | 中国亲戚关系计算器 - 家庭称谓/亲戚称呼/称呼计算/辈分计算/亲戚关系算法/親戚稱呼計算機_Chinese kinship system. | JavaScript | 3.7k | 2026-12-11 |
-| [vn7n24fzkq/github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) | A tool to generate your GitHub summary card for profile README | TypeScript | 3.7k | 2026-12-10 |
-| [Cats-Team/AdRules](https://github.com/Cats-Team/AdRules) | List for blocking ads in the Chinese region. Block Ads, Trackers, Malware, HTTPDNS, PCDN. | Python | 3.7k | 2026-12-11 |
-| [DeepSourceCorp/good-first-issue](https://github.com/DeepSourceCorp/good-first-issue) | Make your first open-source contribution. | Python | 3.6k | 2026-12-13 |
-| [wushuo894/ani-rss](https://github.com/wushuo894/ani-rss) | 基于RSS自动追番、订阅、下载、刮削、洗版 | Java | 3.6k | 2026-12-12 |
-| [laserpants/qt-material-widgets](https://github.com/laserpants/qt-material-widgets) | :art: Qt widgets-based implementation of the Material Design specification. | C++ | 3.6k | 2026-12-13 |
-| [Eikanya/Live2d-model](https://github.com/Eikanya/Live2d-model) | Live2d model collection | Wolfram Language | 3.6k | 2026-12-13 |
-| [modoboa/modoboa](https://github.com/modoboa/modoboa) | Mail hosting made simple | Python | 3.5k | 2026-12-10 |
-| [vrm-c/UniVRM](https://github.com/vrm-c/UniVRM) | UniVRM is a gltf-based VRM format implementation for Unity. English is here https://vrm.dev/en/ . 日本語 はこちら https://vrm.dev/ | C# | 3.4k | 2026-12-12 |
-| [VOICEVOX/voicevox](https://github.com/VOICEVOX/voicevox) | 無料で使える中品質なテキスト読み上げソフトウェア、VOICEVOXのエディター | TypeScript | 3.3k | 2026-12-13 |
-| [Pixeval/Pixeval](https://github.com/Pixeval/Pixeval) | Wow. Yet another Pixiv client! | C# | 3.2k | 2026-12-12 |
-| [journey-ad/Moe-Counter](https://github.com/journey-ad/Moe-Counter) | Moe counter badge with multiple themes! - 多种风格可选的萌萌计数器 | TypeScript | 3.2k | 2026-12-13 |
-| [jimuzhe/tiez-clipboard](https://github.com/jimuzhe/tiez-clipboard) | TieZ 是一款基于 Tauri 的跨平台剪贴板管理器 / A cross-platform clipboard manager with history, tags, sync, privacy protection, and fast daily workflows. | Rust | 3.2k | 2026-12-13 |
-| [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | Whale Girl skin series for DeepSeek Harness. 适用于 DeepSeek Harness 的，鲸鱼娘系列皮肤。 | TypeScript | 3.2k | 2026-12-13 |
-| [Suxiaoqinx/Netease_url](https://github.com/Suxiaoqinx/Netease_url) | 网易云无损解析 | Python | 3.1k | 2026-12-13 |
-| [Veirt/weathr](https://github.com/Veirt/weathr) | a terminal weather app with ascii animation | Rust | 3.1k | 2026-12-13 |
-| [hardentools/hardentools](https://github.com/hardentools/hardentools) | Hardentools simply reduces the attack surface on Microsoft Windows computers by disabling low-hanging fruit risky features. | Go | 3.1k | 2026-12-10 |
-| [ColinDuquesnoy/QDarkStyleSheet](https://github.com/ColinDuquesnoy/QDarkStyleSheet) | A dark style sheet for QtWidgets application  | Python | 3.1k | 2026-12-11 |
-| [w4po/ExplorerTabUtility](https://github.com/w4po/ExplorerTabUtility) | 🚀 Supercharge Windows 11's File Explorer: Auto-convert windows to tabs, duplicate tabs, reopen closed ones, and more! | C# | 3.1k | 2026-12-13 |
-| [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage) | 表情包资源合集，张张都是经典 | — | 3.1k | 2026-12-13 |
-| [pass-with-high-score/blockads-android](https://github.com/pass-with-high-score/blockads-android) | Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection. | Kotlin | 3.0k | 2026-12-13 |
-| [zeas2/Kirikiroid2](https://github.com/zeas2/Kirikiroid2) | — | C++ | 3.0k | 2026-12-11 |
-| [richgel999/miniz](https://github.com/richgel999/miniz) | miniz: Single C source file zlib-replacement library, originally from code.google.com/p/miniz | C++ | 2.9k | 2026-12-13 |
-| [dtinth/comic-mono-font](https://github.com/dtinth/comic-mono-font) | A legible monospace font... the very typeface you’ve been trained to recognize since childhood | Python | 2.9k | 2026-12-10 |
-| [snownico0722/PaperTodo](https://github.com/snownico0722/PaperTodo) | A minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-dos and Markdown.——极简 Windows 桌面便签工具。让桌面上有几张安静、可用、不会打扰人的纸。WPF 原生，支持待办与 Markdown。 | C# | 2.9k | 2026-12-13 |
-| [modstart-lib/linkandroid](https://github.com/modstart-lib/linkandroid) | Link Android and PC easily! 全能手机连接助手！ | TypeScript | 2.9k | 2026-12-12 |
-| [martinrotter/rssguard](https://github.com/martinrotter/rssguard) | Feed reader (podcast player, basic XMPP client and also Gemini protocol client) which supports RSS/ATOM/JSON and many web-based feed services. | C++ | 2.9k | 2026-12-13 |
-| [wood3n/biu](https://github.com/wood3n/biu) | Bilibili音乐播放器 | TypeScript | 2.9k | 2026-12-13 |
-| [MuiseDestiny/zotero-reference](https://github.com/MuiseDestiny/zotero-reference) | PDF references add-on for Zotero. | JavaScript | 2.9k | 2026-12-13 |
-| [Predidit/KazumiRules](https://github.com/Predidit/KazumiRules) | Kazumi的规则托管仓库，欢迎贡献 ^•ﻌ•^ | Dart | 2.8k | 2026-12-13 |
-| [YusufB5/ASCILINE](https://github.com/YusufB5/ASCILINE) | A high-performance ASCII video rendering engine featuring real-time WebSocket binary streaming and an isolated compiler for serverless static generation. Built for low-latency 30 FPS playback on HTML5 Canvas. | Python | 2.8k | 2026-12-11 |
-| [AstrBotDevs/astrbot-launcher](https://github.com/AstrBotDevs/astrbot-launcher) | Desktop launcher for guided, isolated AstrBot setup and multi-instance management. / AstrBot 图形化启动器与多实例管理工具。 | Rust | 2.8k | 2026-12-12 |
-| [joelshepherd/tabliss](https://github.com/joelshepherd/tabliss) | A beautiful, customisable New Tab page for Firefox, Chrome, and Edge. | TypeScript | 2.8k | 2026-12-12 |
-| [civilblur/mazanoke](https://github.com/civilblur/mazanoke) | A self-hosted local image optimizer that runs in your browser. | CSS | 2.7k | 2026-12-12 |
-| [alefragnani/vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) | Project Manager Extension for Visual Studio Code | TypeScript | 2.7k | 2026-12-13 |
-| [UlionTse/translators](https://github.com/UlionTse/translators) | Translators is a library that aims to bring free, multiple, enjoyable translations to individuals and students in Python.  「翻译官」是一个旨在用Python为个人和学生带来免费、多样、愉快翻译的库。 | Python | 2.7k | 2026-12-10 |
-| [aardio/ImTip](https://github.com/aardio/ImTip) | IᵐTⁱᵖ  桌面助手：超级热键 · AI 集成 · 输入跟踪，仅 907 KB | — | 2.7k | 2026-12-11 |
-| [papyros/qml-material](https://github.com/papyros/qml-material) | :book: Material Design implemented in QtQuick | QML | 2.6k | 2026-12-12 |
-| [ViscousPot/GitSync](https://github.com/ViscousPot/GitSync) | Mobile Git client for syncing a repository between remote and a local directory | Dart | 2.6k | 2026-12-13 |
-| [ShirasawaSama/CefDetectorX](https://github.com/ShirasawaSama/CefDetectorX) | 【升级版-Electron】Check how many CEFs are on your computer. 检测你电脑上有几个CEF. | JavaScript | 2.6k | 2026-12-09 |
-| [CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly) | 🍀Firefly, fresh and aesthetic Astro blog theme template.  | Astro | 2.6k | 2026-12-13 |
-| [std-microblock/BetterNCM-Installer](https://github.com/std-microblock/BetterNCM-Installer) | 一键安装 Better 系软件 | Rust | 2.5k | 2026-12-12 |
-| [xinggsf/Adblock-Plus-Rule](https://github.com/xinggsf/Adblock-Plus-Rule) | uBlock Origin 乘风广告过滤规则 | Batchfile | 2.4k | 2026-12-05 |
-| [lxgw/kose-font](https://github.com/lxgw/kose-font) | A Chinese handwriting font derived from SetoFont. 一款衍生于「濑户字体」的中文手写字型。 | — | 2.4k | 2026-12-11 |
-| [Meekdai/Gmeek](https://github.com/Meekdai/Gmeek) | Gmeek is a Blog All in Github | Python | 2.4k | 2026-12-11 |
-| [ArtalkJS/Artalk](https://github.com/ArtalkJS/Artalk) | 🌌  Your Self-hosted Comment System. \| 自托管评论系统 | Go | 2.4k | 2026-12-12 |
-| [hainguyents13/mechvibes-electron](https://github.com/hainguyents13/mechvibes-electron) | Mechvibes Legacy: the original Electron version, no longer maintained. The official Mechvibes app is now at hainguyents13/mechvibes. | JavaScript | 2.4k | 2026-12-07 |
-| [NateScarlet/holiday-cn](https://github.com/NateScarlet/holiday-cn) | 📅🇨🇳中国法定节假日数据 自动每日抓取国务院公告 | Python | 2.3k | 2026-12-11 |
-| [ruankaodaren/ruankao](https://github.com/ruankaodaren/ruankao) | 软考达人 - 最新最全免费的软考题库。 高级：系统架构设计师、系统分析师、信息系统项目管理师、系统规划与管理师、网络规划设计师。 中级：软件设计师、网络工程师、系统集成项目管理工程师、数据库系统工程师、信息安全工程师、信息系统管理工程师、信息系统监理师、软件评测师、嵌入式系统设计师、电子商务设计师、多媒体应用设计师。 初级：信息系统运行管理员、信息处理技术员、网络管理员、程序员。 | — | 2.3k | 2026-12-13 |
-| [ayangweb/Awesome-BongoCat](https://github.com/ayangweb/Awesome-BongoCat) | 🚀 汇聚优质的第三方 BongoCat 模型！ | — | 2.3k | 2026-12-13 |
-| [jayfunc/BetterLyrics](https://github.com/jayfunc/BetterLyrics) | An elegant and deeply customizable lyrics visualizer & versatile music player, built with WinUI3/Win2D \| 一款优雅且高度自定义的歌词可视化与全能音乐播放应用，基于 WinUI3/Win2D 构建 | C# | 2.3k | 2026-12-13 |
-| [travisvn/openai-edge-tts](https://github.com/travisvn/openai-edge-tts) | Free, high-quality text-to-speech API endpoint to replace OpenAI, Azure, or ElevenLabs | Python | 2.2k | 2026-12-11 |
-| [LawnchairLauncher/lawnicons](https://github.com/LawnchairLauncher/lawnicons) | Monochrome outlined brand icons for Android launchers. | Kotlin | 2.2k | 2026-12-13 |
-| [lessweb/deepcode-cli](https://github.com/lessweb/deepcode-cli) | Deep Code 是专为 deepseek-v4 模型优化的终端 AI 编码助手，支持深度思考、推理强度控制以及 Agent Skills。 | TypeScript | 2.2k | 2026-12-12 |
-| [ActivityLauncher/ActivityLauncher](https://github.com/ActivityLauncher/ActivityLauncher) | Activity launcher creates shortcuts for any installed app and hidden activities to launch them with ease | Kotlin | 2.2k | 2026-12-13 |
-| [monkeyWie/gopeed-extension-baiduwp](https://github.com/monkeyWie/gopeed-extension-baiduwp) | Gopeed 百度网盘下载扩展。 | JavaScript | 2.1k | 2026-12-13 |
-| [timeshiftsauce/CeruMusic](https://github.com/timeshiftsauce/CeruMusic) | 澜音（Ceru Music）是开源桌面音乐播放器。播放本地与 NAS 音乐，通过插件连接 Navidrome 等自建曲库，或使用自己的音乐服务账号。 | TypeScript | 2.1k | 2026-12-13 |
-| [sudoevolve/EUI-NEO](https://github.com/sudoevolve/EUI-NEO) | EUI-NEO is a cross-platform, high-performance, low-overhead C++17 GPUI framework | C++ | 2.1k | 2026-12-13 |
-| [Jasonzhu1207/ZenConverter](https://github.com/Jasonzhu1207/ZenConverter) | Local Android file converter built with Kotlin and Jetpack Compose. Convert files on device, with no ads, accounts, or upload-based fallback. | Kotlin | 2.1k | 2026-12-13 |
-| [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more. | Kotlin | 2.1k | 2026-12-13 |
-| [ssnangua/ColorTxt](https://github.com/ssnangua/ColorTxt) | 「彩读 3.0 书源 × AI+」——一款会给内容上色的本地 TXT 小说阅读器，带给你不一样的阅读体验！（也支持打开常见的电子书格式，如 .epub）。还有章节识别、简繁互转、划线标注、记笔记、词典、翻译、多角色语音朗读、AI 阅读助手、书源找书等功能。支持 macOS、Windows 和 Linux。 | TypeScript | 2.1k | 2026-12-13 |
-| [zombieFox/nightTab](https://github.com/zombieFox/nightTab) | A neutral new tab page accented with a chosen colour. Customise the layout, style, background and bookmarks with nightTab. | JavaScript | 2.1k | 2026-12-10 |
-| [aj3423/SpamBlocker](https://github.com/aj3423/SpamBlocker) | Android Call/SMS blocker. | Kotlin | 2.1k | 2026-12-12 |
-| [zs1083339604/FaceWinUnlock-Tauri](https://github.com/zs1083339604/FaceWinUnlock-Tauri) | 一款基于 Tauri 框架开发的现代化 Windows 面容识别解锁增强软件。它通过自定义 Credential Provider (DLL) 注入 Windows 登录界面，结合前端 Vue 3 和后端 OpenCV 人脸识别算法，为用户提供类似 Windows Hello 的解锁体验。 | Vue | 2.0k | 2026-12-13 |
-| [mborgerding/kissfft](https://github.com/mborgerding/kissfft) | a Fast Fourier Transform (FFT) library that tries to Keep it Simple, Stupid | C | 2.0k | 2026-12-13 |
-| [8680/GOODBYEADS](https://github.com/8680/GOODBYEADS) | 适用于AdGuard、Quantumult X、SmartDNS的去广告规则，合并优质上游规则并去重整理排列。 | Python | 2.0k | 2026-12-12 |
-| [SMNETSTUDIO/WeChat-AI](https://github.com/SMNETSTUDIO/WeChat-AI) | WeChat AI - 自托管微信角色扮演对话服务 | TypeScript | 2.0k | 2026-12-12 |
-| [huanfeng/WindInput](https://github.com/huanfeng/WindInput) | 清风输入法 \| 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux） | Rust | 1.9k | 2026-12-13 |
-| [Inochi2D/inochi2d](https://github.com/Inochi2D/inochi2d) | Inochi2D SDK - Bring your characters to life | D | 1.9k | 2026-12-13 |
-| [deltachat/deltachat-android](https://github.com/deltachat/deltachat-android) | Decentralized private messenger with chat-shared tools and games for Android | Java | 1.9k | 2026-12-13 |
-| [chenhb23/lanzouyun-disk](https://github.com/chenhb23/lanzouyun-disk) | 蓝奏云网盘、客户端，实现了蓝奏云大部分功能并添加了许多增强型功能，可作为网盘的日常管理工具使用。项目用 electron 构建，支持 macos 和 windows。 | TypeScript | 1.9k | 2026-12-13 |
-| [kyechan99/capsule-render](https://github.com/kyechan99/capsule-render) | 🌈 Dynamic Coloful Image Render | TypeScript | 1.9k | 2026-12-10 |
-| [188080501/JQTools](https://github.com/188080501/JQTools) | JQTools 是一个基于 Qt/QML/C++ 的开源开发工具箱，集成文本处理、加密计算、图片优化、二维码与 Qt 辅助等常用功能。 | C++ | 1.8k | 2026-12-12 |
-| [stats-organization/github-stats-extended](https://github.com/stats-organization/github-stats-extended) | Dynamically generate GitHub stats for your READMEs. | TypeScript | 1.8k | 2026-12-13 |
-| [MMFoundation/WallpaperMachine](https://github.com/MMFoundation/WallpaperMachine) | Wallpaper Engine wallpapers on your Mac. A free, open-source app that plays scene, video and web wallpapers from the Steam Workshop. Apple silicon, macOS 15+. | Swift | 1.8k | 2026-12-13 |
-| [yoshi389111/github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib) | This GitHub Action creates a GitHub contribution calendar on a 3D profile image. | TypeScript | 1.8k | 2026-12-12 |
-| [damnever/pigar](https://github.com/damnever/pigar) | :coffee: A tool to generate requirements.txt for Python project, and more than that. (IT IS NOT A PACKAGE MANAGEMENT TOOL) | Python | 1.8k | 2026-12-09 |
-| [cclank/cell-architecture-studio](https://github.com/cclank/cell-architecture-studio) | Interactive 3D cell architecture gallery built with React and Three.js | TypeScript | 1.8k | 2026-12-13 |
-| [xiaomabenten/software_designer](https://github.com/xiaomabenten/software_designer) | 💯2026年 软件设计师 （软考中级）备考资源库+配套免费刷题软件。https://ruankaodaren.com | — | 1.7k | 2026-12-11 |
-| [yituorou/meatshell](https://github.com/yituorou/meatshell) | A lightweight, low-memory SSH / terminal client  \|  一个轻量级、低内存占用的 SSH / 终端客户端 | Rust | 1.7k | 2026-12-13 |
-| [Taiizor/Sucrose](https://github.com/Taiizor/Sucrose) | Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers. | C# | 1.7k | 2026-12-12 |
-| [GTRONICK/QSS](https://github.com/GTRONICK/QSS) | QT Style Sheets templates | — | 1.6k | 2026-12-11 |
-| [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | 去你妈的限速，百度网盘不限速下载！ | Go | 1.6k | 2026-12-13 |
-| [OpenListTeam/OpenList-Desktop](https://github.com/OpenListTeam/OpenList-Desktop) | A desktop application for OpenList | Vue | 1.6k | 2026-12-13 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones] | — | 555.3k | 2026-12-20 |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | A collective list of free APIs | Python | 505.5k | 2026-12-20 |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. | TypeScript | 460.4k | 2026-12-20 |
+| [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | A list of Free Software network services and web applications which can be hosted on your own servers | — | 347.8k | 2026-12-20 |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | DeepSeek Harness: Everything is a Plugin. | TypeScript | 297.6k | 2026-12-20 |
+| [996icu/996.ICU](https://github.com/996icu/996.ICU) | Repo for counting stars and contributing. Press F to pay respect to glorious developers. | — | 277.2k | 2026-12-19 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | Python | 274.6k | 2026-12-20 |
+| [react/react](https://github.com/react/react) | The library for web and native user interfaces. | JavaScript | 251.5k | 2026-12-20 |
+| [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. | — | 242.1k | 2026-12-20 |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | The open source coding agent. | Rust | 234.6k | 2026-12-20 |
+| [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | All Algorithms implemented in Python | Python | 226.9k | 2026-12-20 |
+| [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | Python | 216.8k | 2026-12-20 |
+| [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) | Free domain registration and practical DNS learning resources for everyone. | Markdown | 211.8k | 2026-12-20 |
+| [anthropics/skills](https://github.com/anthropics/skills) | Public repository for Agent Skills | Python | 209.9k | 2026-12-20 |
+| [microsoft/markitdown](https://github.com/microsoft/markitdown) | Python tool for converting files and office documents to Markdown. | Python | 202.9k | 2026-12-20 |
+| [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) | :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub. | Python | 196.5k | 2026-12-20 |
+| [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) | 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home. | Shell | 191.4k | 2026-12-20 |
+| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience | Rust | 166.0k | 2026-12-20 |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | Svelte | 161.5k | 2026-12-20 |
+| [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | Display and control your Android device | C | 158.6k | 2026-12-20 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. | Python | 149.9k | 2026-12-20 |
+| [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows | C | 142.6k | 2026-12-20 |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | C++ | 139.9k | 2026-12-20 |
+| [openai/codex](https://github.com/openai/codex) | Coding agent that runs in your terminal | Rust | 139.2k | 2026-12-20 |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer. | Rust | 136.4k | 2026-12-20 |
+| [electron/electron](https://github.com/electron/electron) | :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS | C++ | 124.4k | 2026-12-20 |
+| [2dust/v2rayN](https://github.com/2dust/v2rayN) | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others | C# | 123.2k | 2026-12-20 |
+| [nodejs/node](https://github.com/nodejs/node) | Node.js JavaScript runtime ✨🐢🚀✨ | JavaScript | 122.6k | 2026-12-20 |
+| [godotengine/godot](https://github.com/godotengine/godot) | Godot Engine – Multi-platform 2D and 3D game engine | C++ | 122.5k | 2026-12-20 |
+| [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | Rust | 113.9k | 2026-12-20 |
+| [nexu-io/open-design](https://github.com/nexu-io/open-design) | The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. | TypeScript | 112.8k | 2026-12-20 |
+| [tt-a1i/archify](https://github.com/tt-a1i/archify) | Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. | JavaScript | 112.4k | 2026-12-20 |
+| [fatedier/frp](https://github.com/fatedier/frp) | A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet. | Go | 111.2k | 2026-12-20 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. | TypeScript | 110.6k | 2026-12-20 |
+| [ruanyf/weekly](https://github.com/ruanyf/weekly) | 科技爱好者周刊，每周五发布 | — | 110.6k | 2026-12-20 |
+| [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev | Python | 110.0k | 2026-12-20 |
+| [OpenCut-app/OpenCut](https://github.com/OpenCut-app/OpenCut) | The open-source CapCut alternative | TypeScript | 100.7k | 2026-12-20 |
+| [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择 | JavaScript | 100.0k | 2026-12-20 |
+| [3b1b/manim](https://github.com/3b1b/manim) | Animation engine for explanatory math videos | Python | 97.9k | 2026-12-20 |
+| [oven-sh/bun](https://github.com/oven-sh/bun) | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one | Rust | 97.4k | 2026-12-20 |
+| [zed-industries/zed](https://github.com/zed-industries/zed) | Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. | Rust | 97.3k | 2026-12-20 |
+| [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) | Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more. | TypeScript | 97.1k | 2026-12-20 |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk. | TypeScript | 95.8k | 2026-12-20 |
+| [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) | ~11.8B free tokens a month. 541 providers, 78 with free access. 308 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. | TypeScript | 95.1k | 2026-12-20 |
+| [astral-sh/uv](https://github.com/astral-sh/uv) | An extremely fast Python package and project manager, written in Rust. | Rust | 93.5k | 2026-12-20 |
+| [syncthing/syncthing](https://github.com/syncthing/syncthing) | Open Source Continuous File Synchronization | Go | 91.9k | 2026-12-20 |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours. | Python | 86.6k | 2026-12-20 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. | Python | 85.9k | 2026-12-20 |
+| [vitejs/vite](https://github.com/vitejs/vite) | Next generation frontend tooling. It's fast! | TypeScript | 84.6k | 2026-12-20 |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. | HTML | 83.0k | 2026-12-20 |
+| [obsproject/obs-studio](https://github.com/obsproject/obs-studio) | OBS Studio - Free and open source software for live streaming and screen recording | C | 81.3k | 2026-12-20 |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) | Python | 81.1k | 2026-12-20 |
+| [coder/code-server](https://github.com/coder/code-server) | VS Code in the browser | TypeScript | 80.1k | 2026-12-20 |
+| [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats) | :zap: Dynamically generated stats for your github readmes | JavaScript | 79.8k | 2026-12-19 |
+| [eternity4719/HowToLiveBetter](https://github.com/eternity4719/HowToLiveBetter) | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 | HTML | 79.7k | 2026-12-20 |
+| [python/cpython](https://github.com/python/cpython) | The Python programming language | Python | 76.9k | 2026-12-19 |
+| [apache/superset](https://github.com/apache/superset) | Apache Superset is a Data Visualization and Data Exploration Platform | Python | 76.0k | 2026-12-20 |
+| [nektos/act](https://github.com/nektos/act) | Run your GitHub Actions locally 🚀 | Go | 73.0k | 2026-12-20 |
+| [NanmiCoder/MediaCrawler](https://github.com/NanmiCoder/MediaCrawler) | 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted. | — | 71.9k | 2026-12-20 |
+| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | Mirror of https://git.ffmpeg.org/ffmpeg.git | C | 69.9k | 2026-12-20 |
+| [2dust/v2rayNG](https://github.com/2dust/v2rayNG) | A V2Ray client for Android, support Xray core and v2fly core | Kotlin | 68.1k | 2026-12-20 |
+| [meta/docusaurus](https://github.com/meta/docusaurus) | Easy to maintain open source documentation websites. | TypeScript | 67.0k | 2026-12-20 |
+| [kelseyhightower/nocode](https://github.com/kelseyhightower/nocode) | The best way to write secure and reliable applications. Write nothing; deploy nowhere. | Dockerfile | 66.3k | 2026-12-20 |
+| [marktext/marktext](https://github.com/marktext/marktext) | 📝A simple and elegant markdown editor, available for Linux, macOS and Windows. | TypeScript | 65.1k | 2026-12-20 |
+| [penpot/penpot](https://github.com/penpot/penpot) | Penpot: The open-source design platform for Product teams that need scalable collaboration. | Clojure | 63.6k | 2026-12-20 |
+| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) | The open-source AI voice studio. Clone, dictate, create. | Python | 63.2k | 2026-12-20 |
+| [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer) | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 | — | 62.8k | 2026-12-20 |
+| [rclone/rclone](https://github.com/rclone/rclone) | "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files | Go | 61.8k | 2026-12-20 |
+| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 | Python | 61.8k | 2026-12-20 |
+| [starship/starship](https://github.com/starship/starship) | ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! | Rust | 61.3k | 2026-12-20 |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable. | Go | 61.0k | 2026-12-20 |
+| [agalwood/Motrix](https://github.com/agalwood/Motrix) | A full-featured download manager. | TypeScript | 59.8k | 2026-12-20 |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD | Go | 59.7k | 2026-12-20 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. | Go | 59.7k | 2026-12-20 |
+| [microsoft/VibeVoice](https://github.com/microsoft/VibeVoice) | Open-Source Frontier Voice AI | Python | 57.9k | 2026-12-20 |
+| [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) | 一个基于 Electron 的音乐软件 | TypeScript | 56.5k | 2026-12-20 |
+| [chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry) | The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗.  两宋时期1564位词人，21050首词。 | JavaScript | 54.9k | 2026-12-20 |
+| [DavidHDev/react-bits](https://github.com/DavidHDev/react-bits) | The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. | JavaScript | 54.6k | 2026-12-20 |
+| [VoltAgent/awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞 | — | 54.3k | 2026-12-19 |
+| [moeru-ai/airi](https://github.com/moeru-ai/airi) | 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported. | TypeScript | 52.5k | 2026-12-19 |
+| [skylot/jadx](https://github.com/skylot/jadx) | Dex to Java decompiler | Java | 52.4k | 2026-12-20 |
+| [MetaCubeX/ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMetaForAndroid) | A rule-based tunnel for Android. | Kotlin | 51.8k | 2026-12-20 |
+| [nlohmann/json](https://github.com/nlohmann/json) | JSON for Modern C++ | C++ | 51.1k | 2026-12-19 |
+| [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg) | An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis. | C++ | 50.6k | 2026-12-20 |
+| [slidevjs/slidev](https://github.com/slidevjs/slidev) | Presentation Slides for Developers | TypeScript | 49.9k | 2026-12-20 |
+| [hiroi-sora/Umi-OCR](https://github.com/hiroi-sora/Umi-OCR) | OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。 | Python | 49.6k | 2026-12-20 |
+| [omacom/omarchy](https://github.com/omacom/omarchy) | Beautiful, Modern & Opinionated Linux | Shell | 48.8k | 2026-12-20 |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨ | Python | 48.6k | 2026-12-20 |
+| [DIYgod/RSSHub](https://github.com/DIYgod/RSSHub) | 🧡 Everything is RSSible | TypeScript | 47.7k | 2026-12-20 |
+| [zhongyang219/TrafficMonitor](https://github.com/zhongyang219/TrafficMonitor) | 这是一个用于显示当前网速、CPU及内存利用率的桌面悬浮窗软件，并支持任务栏显示，支持更换皮肤。 | C++ | 47.4k | 2026-12-20 |
+| [streamlit/streamlit](https://github.com/streamlit/streamlit) | Streamlit — The agent-native framework for data apps and dashboards. | Python | 46.8k | 2026-12-20 |
+| [janhq/jan](https://github.com/janhq/jan) | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. | Rust | 46.8k | 2026-12-20 |
+| [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today! | TypeScript | 46.7k | 2026-12-20 |
+| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 \| An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules | Kotlin | 46.6k | 2026-12-20 |
+| [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。 | Dart | 46.5k | 2026-12-20 |
+| [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) | Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required. | TypeScript | 45.8k | 2026-12-20 |
+| [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet) | Comfortably monitor your network traffic 🕵️‍♂️ | Rust | 44.1k | 2026-12-20 |
+| [hmjz100/LinkSwift](https://github.com/hmjz100/LinkSwift) | 一个基于 JavaScript 的网盘文件下载地址获取工具。基于【网盘直链下载助手】修改 ，支持 百度网盘 / 阿里云盘 / 中国移动云盘 / 天翼云盘 / 迅雷云盘 / 夸克网盘 / UC网盘 / 123云盘 八大网盘 | JavaScript | 43.9k | 2026-12-20 |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. | Python | 43.9k | 2026-12-20 |
+| [aria2/aria2](https://github.com/aria2/aria2) | aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, SFTP, BitTorrent and Metalink. | C++ | 43.9k | 2026-12-19 |
+| [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) | The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS. | Rust | 43.2k | 2026-12-20 |
+| [soxoj/maigret](https://github.com/soxoj/maigret) | 🕵️‍♂️ Collect a dossier on a person by username from 6K websites | Python | 42.1k | 2026-12-20 |
+| [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese) | JavaScript | 41.6k | 2026-12-20 |
+| [vim/vim](https://github.com/vim/vim) | The official Vim repository | Vim Script | 41.5k | 2026-12-19 |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts. | Rust | 41.3k | 2026-12-20 |
+| [SagerNet/sing-box](https://github.com/SagerNet/sing-box) | The universal proxy platform | Go | 41.1k | 2026-12-20 |
+| [umami-software/umami](https://github.com/umami-software/umami) | Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud. | TypeScript | 40.9k | 2026-12-20 |
+| [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | A generative speech model for daily dialogue. | Python | 40.1k | 2026-12-19 |
+| [RSSNext/Folo](https://github.com/RSSNext/Folo) | 🧡 Folo is the AI RSS Reader | TypeScript | 39.5k | 2026-12-20 |
+| [AdguardTeam/AdGuardHome](https://github.com/AdguardTeam/AdGuardHome) | Network-wide ads & trackers blocking DNS server | TypeScript | 39.4k | 2026-12-20 |
+| [doocs/leetcode](https://github.com/doocs/leetcode) | 🔥LeetCode solutions in any programming language \| 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解 | Java | 36.8k | 2026-12-19 |
+| [ryanhanwu/How-To-Ask-Questions-The-Smart-Way](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way) | 本文原文由知名 Hacker Eric S. Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。 | JavaScript | 36.2k | 2026-12-20 |
+| [nothings/stb](https://github.com/nothings/stb) | stb single-file public domain libraries for C/C++ | C | 35.3k | 2026-12-20 |
+| [fish-shell/fish-shell](https://github.com/fish-shell/fish-shell) | The user-friendly command line shell. | Rust | 34.7k | 2026-12-19 |
+| [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | This project aims to enhance the working environment on Windows | C | 34.6k | 2026-12-20 |
+| [nicolargo/glances](https://github.com/nicolargo/glances) | Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. | Python | 34.1k | 2026-12-20 |
+| [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more. | TypeScript | 34.0k | 2026-12-20 |
+| [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus) | An enhanced tool for CodexApp, striving to make Codex better to use and more comfortable 一个CodexApp的增强工具，努力让Codex和其他 AI Agent变得更好用更舒服 | Rust | 33.8k | 2026-12-20 |
+| [numpy/numpy](https://github.com/numpy/numpy) | The fundamental package for scientific computing with Python. | Python | 33.7k | 2026-12-20 |
+| [ankitects/anki](https://github.com/ankitects/anki) | Anki is a smart spaced repetition flashcard program | Rust | 33.6k | 2026-12-20 |
+| [decolua/9router](https://github.com/decolua/9router) | Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits. | JavaScript | 33.6k | 2026-12-20 |
+| [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) | Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows. | Python | 33.2k | 2026-12-19 |
+| [deskflow/deskflow](https://github.com/deskflow/deskflow) | Share a single keyboard and mouse between multiple computers. | C++ | 32.7k | 2026-12-20 |
+| [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | 😎 A curated list of awesome GitHub Profile which updates in real time  | — | 31.9k | 2026-12-20 |
+| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK. | TypeScript | 31.5k | 2026-12-20 |
+| [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills. | Python | 31.4k | 2026-12-20 |
+| [the1812/Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved) | 强大的哔哩哔哩增强脚本 | TypeScript | 31.4k | 2026-12-20 |
+| [ATH-MaaS/Pixelle-Video](https://github.com/ATH-MaaS/Pixelle-Video) | 🚀 AI 全自动短视频引擎 \| AI Fully Automated Short Video Engine | Python | 31.0k | 2026-12-19 |
+| [521xueweihan/GitHub520](https://github.com/521xueweihan/GitHub520) | :kissing_heart: 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装） | Python | 30.7k | 2026-12-20 |
+| [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) | ehviewer，用爱发电，快乐前行 | C | 30.7k | 2026-12-20 |
+| [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) | 🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~ | Go | 30.7k | 2026-12-20 |
+| [subframe7536/maple-font](https://github.com/subframe7536/maple-font) | Maple Mono: Open source monospace font with round corner, ligatures and Nerd-Font icons for IDE and terminal, fine-grained customization options. 带连字和控制台图标的圆角等宽字体，中英文宽度完美2:1，细粒度的自定义选项 | Python | 30.4k | 2026-12-20 |
+| [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) |   A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. | Go | 30.2k | 2026-12-20 |
+| [maotoumao/MusicFree](https://github.com/maotoumao/MusicFree) | 插件化、定制化、无广告的免费音乐播放器 | TypeScript | 30.0k | 2026-12-20 |
+| [pydantic/pydantic](https://github.com/pydantic/pydantic) | Data validation using Python type hints | Python | 30.0k | 2026-12-19 |
+| [signalapp/Signal-Android](https://github.com/signalapp/Signal-Android) | A private messenger for Android. | Kotlin | 29.8k | 2026-12-20 |
+| [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support. | Python | 29.6k | 2026-12-20 |
+| [BeyondDimension/SteamTools](https://github.com/BeyondDimension/SteamTools) | 🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。 | C# | 28.5k | 2026-12-20 |
+| [Devolutions/UniGetUI](https://github.com/Devolutions/UniGetUI) | UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers | C# | 27.9k | 2026-12-20 |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. | Rust | 27.7k | 2026-12-20 |
+| [microsoft/vcpkg](https://github.com/microsoft/vcpkg) | C++ Library Manager for Windows, Linux, and MacOS | CMake | 27.7k | 2026-12-19 |
+| [lxgw/LxgwWenKai](https://github.com/lxgw/LxgwWenKai) | An open-source Chinese font derived from Fontworks' Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One 衍生。   | Python | 27.6k | 2026-12-19 |
+| [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo) | :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3, GitHub, Cloudflare R2, Imgur, Aliyun OSS...). Paste, upload, done. | TypeScript | 27.6k | 2026-12-20 |
+| [oldj/SwitchHosts](https://github.com/oldj/SwitchHosts) | Switch hosts quickly! | TypeScript | 27.6k | 2026-12-20 |
+| [badges/shields](https://github.com/badges/shields) | Concise, consistent, and legible badges in SVG and raster format | JavaScript | 27.5k | 2026-12-19 |
+| [titanwings/distilly](https://github.com/titanwings/distilly) | Distilly — Distill how they think into reusable Skills for any Agent or Bot. Formerly Colleague Skill（原同事 Skill）. | Python | 27.3k | 2026-12-20 |
+| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表 | JavaScript | 26.9k | 2026-12-19 |
+| [microsoft/winget-cli](https://github.com/microsoft/winget-cli) | WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface). | C++ | 26.7k | 2026-12-19 |
+| [QL-Win/QuickLook](https://github.com/QL-Win/QuickLook) | Bring macOS “Quick Look” feature to Windows | C# | 26.4k | 2026-12-20 |
+| [OpenListTeam/OpenList](https://github.com/OpenListTeam/OpenList) | A new AList Fork to Anti Trust Crisis | Go | 26.3k | 2026-12-20 |
+| [feathericons/feather](https://github.com/feathericons/feather) | Simply beautiful open-source icons | JavaScript | 26.0k | 2026-12-18 |
+| [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) | A maintained, feature-rich and performance oriented, neofetch like system information tool. | C | 25.7k | 2026-12-20 |
+| [komi-store/komi-store](https://github.com/komi-store/komi-store) | 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store. | Kotlin | 25.6k | 2026-12-20 |
+| [ayangweb/BongoCat](https://github.com/ayangweb/BongoCat) | 🐱 BongoCat — A cross-platform interactive desktop pet that brings fun to your desktop! | Rust | 25.3k | 2026-12-19 |
+| [timqian/chinese-independent-blogs](https://github.com/timqian/chinese-independent-blogs) | 中文独立博客列表 | JavaScript | 24.8k | 2026-12-19 |
+| [rahuldkjain/github-profile-readme-generator](https://github.com/rahuldkjain/github-profile-readme-generator) | 🚀 Generate GitHub profile README easily with the latest add-ons like visitors count, GitHub stats, etc using minimal UI. | TypeScript | 24.5k | 2026-12-20 |
+| [andrewyng/openworker](https://github.com/andrewyng/openworker) | — | Rust | 24.0k | 2026-12-20 |
+| [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | The most customisable and low-latency cross platform/shell prompt renderer | Go | 23.9k | 2026-12-20 |
+| [MatsuriDayo/NekoBoxForAndroid](https://github.com/MatsuriDayo/NekoBoxForAndroid) | NekoBox for Android / sing-box / universal proxy toolchain for Android | Kotlin | 23.7k | 2026-12-20 |
+| [xifangczy/cat-catch](https://github.com/xifangczy/cat-catch) | 猫抓 浏览器资源嗅探扩展 / cat-catch Browser Resource Sniffing Extension | JavaScript | 23.7k | 2026-12-19 |
+| [cat-milk/Anime-Girls-Holding-Programming-Books](https://github.com/cat-milk/Anime-Girls-Holding-Programming-Books) | Anime Girls Holding Programming Books | — | 22.8k | 2026-12-19 |
+| [open-ani/animeko](https://github.com/open-ani/animeko) | 集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform | Kotlin | 22.7k | 2026-12-20 |
+| [bggRGjQaUbCoE/PiliPlus](https://github.com/bggRGjQaUbCoE/PiliPlus) | PiliPlus | Dart | 22.3k | 2026-12-20 |
+| [game1024/OpenSpeedy](https://github.com/game1024/OpenSpeedy) | 🎮 An open-source game speed modifier. | TypeScript | 21.7k | 2026-12-19 |
+| [w-okada/voice-changer](https://github.com/w-okada/voice-changer) | リアルタイムボイスチェンジャー Realtime Voice Changer | Python | 21.6k | 2026-12-20 |
+| [wasmerio/wasmer](https://github.com/wasmerio/wasmer) | 🚀 Fast and lightweight sandboxes for your apps and AI agents | Rust | 21.3k | 2026-12-20 |
+| [iDvel/rime-ice](https://github.com/iDvel/rime-ice) | Rime 配置：雾凇拼音 \| 长期维护的简体词库 | Lua | 20.8k | 2026-12-20 |
+| [brunodev85/winlator](https://github.com/brunodev85/winlator) | Android application for running Windows applications with Wine and Box86/Box64 | C | 20.6k | 2026-12-19 |
+| [lively-community/lively](https://github.com/lively-community/lively) | Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3. | C# | 20.5k | 2026-12-19 |
+| [sandboxie-plus/Sandboxie](https://github.com/sandboxie-plus/Sandboxie) | Sandboxie Plus & Classic | C++ | 20.3k | 2026-12-20 |
+| [lyswhut/lx-music-mobile](https://github.com/lyswhut/lx-music-mobile) | 一个基于 React native 开发的音乐软件 | TypeScript | 20.3k | 2026-12-20 |
+| [amir1376/ab-download-manager](https://github.com/amir1376/ab-download-manager) | A Download Manager that speeds up your downloads | Kotlin | 20.0k | 2026-12-20 |
+| [pot-app/pot-desktop](https://github.com/pot-app/pot-desktop) | 🌈一个跨平台的划词翻译和OCR软件 \| A cross-platform software for text translation and recognition. | JavaScript | 19.3k | 2026-12-20 |
+| [laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free) | 免费无广告的追剧资源指南，人工精选资源、每天检测资源有效性。收录在线影视、影视APP、网盘搜索、磁力BT、字幕、TVBox / 影视仓空壳软件/配置地址、IPTV直播源、会员拼团、影视相关开源项目。开源，社区共同维护。 | JavaScript | 18.9k | 2026-12-20 |
+| [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) | A cross-platform, safe, pure-Rust graphics API. | Rust | 18.9k | 2026-12-20 |
+| [hellzerg/optimizer](https://github.com/hellzerg/optimizer) | The finest Windows Optimizer | C# | 18.9k | 2026-12-20 |
+| [algerkong/AlgerMusicPlayer](https://github.com/algerkong/AlgerMusicPlayer) | 一个第三方音乐播放器、本地服务、桌面歌词、音乐下载、远程控制 | TypeScript | 18.4k | 2026-12-19 |
+| [rendercv/rendercv](https://github.com/rendercv/rendercv) | Resume builder for academics and engineers | Python | 18.2k | 2026-12-20 |
+| [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup. | Python | 18.1k | 2026-12-20 |
+| [FlashML-org/FreeToken](https://github.com/FlashML-org/FreeToken) | FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently. | Python | 18.1k | 2026-12-20 |
+| [upx/upx](https://github.com/upx/upx) | UPX - the Ultimate Packer for eXecutables | C++ | 18.1k | 2026-12-20 |
+| [netchx/netch](https://github.com/netchx/netch) | A simple proxy client | C# | 18.0k | 2026-12-19 |
+| [getzola/zola](https://github.com/getzola/zola) | A fast static site generator in a single binary with everything built-in. https://www.getzola.org | Rust | 17.7k | 2026-12-19 |
+| [lowlighter/metrics](https://github.com/lowlighter/metrics) | 📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown, PDF or JSON! | JavaScript | 17.6k | 2026-12-19 |
+| [xiaye13579/BBLL](https://github.com/xiaye13579/BBLL) | 一个第三方哔哩哔哩客户端，A third-party bilibili client。 | — | 17.5k | 2026-12-19 |
+| [yhirose/cpp-httplib](https://github.com/yhirose/cpp-httplib) | A C++ header-only HTTP/HTTPS server and client library | C++ | 17.1k | 2026-12-19 |
+| [hicccc77/WeFlow](https://github.com/hicccc77/WeFlow) | WeFlow - 一个本地的微信聊天记录导出和年度报告应用 | TypeScript | 16.9k | 2026-12-20 |
+| [winsiderss/systeminformer](https://github.com/winsiderss/systeminformer) | A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware. Brought to you by Winsider Seminars & Solutions, Inc. @ https://windows-internals.com | C | 16.8k | 2026-12-20 |
+| [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages | C++ | 16.7k | 2026-12-20 |
+| [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB) | 🇨🇳 Chinese sticker pack,More joy / 表情包的博物馆, Github最有毒的仓库, 中国表情包大集合, 聚欢乐~ | TypeScript | 16.7k | 2026-12-20 |
+| [Snapchat/Valdi](https://github.com/Snapchat/Valdi) | Valdi is a cross-platform UI framework that delivers native performance without sacrificing developer velocity. | C++ | 16.4k | 2026-12-20 |
+| [zotero/zotero](https://github.com/zotero/zotero) | Zotero is a free, easy-to-use tool to help you collect, organize, annotate, cite, and share your research sources. | JavaScript | 16.2k | 2026-12-19 |
+| [crowdsecurity/crowdsec](https://github.com/crowdsecurity/crowdsec) | Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs. | Go | 16.2k | 2026-12-20 |
+| [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI 构建你专属的新闻雷达 | Python | 16.1k | 2026-12-20 |
+| [Tichau/FileConverter](https://github.com/Tichau/FileConverter) | File Converter is a very simple tool which allows you to convert and compress files using the context menu in windows explorer. | C# | 16.0k | 2026-12-20 |
+| [521xueweihan/git-tips](https://github.com/521xueweihan/git-tips) | :trollface:Git的奇技淫巧 | — | 15.9k | 2026-12-19 |
+| [musescore/MuseScore](https://github.com/musescore/MuseScore) | MuseScore is an open source and free music notation software. For support, contribution, bug reports, visit MuseScore.org. Fork and make pull requests! | C++ | 15.6k | 2026-12-20 |
+| [oblien/openship](https://github.com/oblien/openship) | Self-hosted deployment platform | TypeScript | 15.6k | 2026-12-20 |
+| [Fei-Away/Codex-Dream-Skin](https://github.com/Fei-Away/Codex-Dream-Skin) | Codex Dream Skin | JavaScript | 15.6k | 2026-12-20 |
+| [soybeanjs/soybean-admin](https://github.com/soybeanjs/soybean-admin) | A clean, elegant, beautiful and powerful admin template, based on Vue3, Vite7, TypeScript, Pinia, NaiveUI and UnoCSS. 一个清新优雅、高颜值且功能强大的后台管理模板，基于最新的前端技术栈，包括 Vue3, Vite8, TypeScript, Pinia, NaiveUI 和 UnoCSS。 | TypeScript | 15.4k | 2026-12-19 |
+| [YerongAI/Office-Tool](https://github.com/YerongAI/Office-Tool) | Office Tool Plus localization projects. | PowerShell | 15.0k | 2026-12-19 |
+| [pytest-dev/pytest](https://github.com/pytest-dev/pytest) | The pytest framework makes it easy to write small tests, yet scales to support complex functional testing | Python | 14.9k | 2026-12-20 |
+| [guofei9987/blind_watermark](https://github.com/guofei9987/blind_watermark) | Blind&Invisible Watermark ，图片盲水印，提取水印无须原图！ | Python | 14.9k | 2026-12-19 |
+| [dail8859/NotepadNext](https://github.com/dail8859/NotepadNext) | A cross-platform, reimplementation of Notepad++ | C++ | 14.9k | 2026-12-19 |
+| [HIllya51/LunaTranslator](https://github.com/HIllya51/LunaTranslator) | 视觉小说翻译器 / Visual Novel Translator | C++ | 14.7k | 2026-12-20 |
+| [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | A lightweight, cross-platform remote desktop software with support for Web Client access \| 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。 | C++ | 14.4k | 2026-12-20 |
+| [fishjar/kiss-translator](https://github.com/fishjar/kiss-translator) | A simple, open source bilingual translation extension & Greasemonkey script (一个简约、开源的 双语对照翻译扩展 & 油猴脚本) | JavaScript | 13.8k | 2026-12-20 |
+| [XiaomiMiMo/MiMo-Code](https://github.com/XiaomiMiMo/MiMo-Code) | MiMo Code: Where Models and Agents Co-Evolve | TypeScript | 13.8k | 2026-12-19 |
+| [moesnow/March7thAssistant](https://github.com/moesnow/March7thAssistant) | 日常交给三月七，开拓留给你。《崩坏：星穹铁道》开源自动化助手。 | Python | 13.8k | 2026-12-20 |
+| [guozhigq/pilipala](https://github.com/guozhigq/pilipala) | PiliPala 是使用Flutter开发的BiliBili第三方客户端，感谢使用。 | Dart | 13.7k | 2026-12-20 |
+| [doocs/md](https://github.com/doocs/md) | ✍ WeChat Markdown Editor \| 一款高度简洁的微信 Markdown 编辑器：支持 Markdown 语法、自定义主题样式、内容管理、多图床、AI 助手等特性 | TypeScript | 13.6k | 2026-12-19 |
+| [ccfos/nightingale](https://github.com/ccfos/nightingale) | Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server. | Go | 13.6k | 2026-12-20 |
+| [tandpfun/skill-icons](https://github.com/tandpfun/skill-icons) | Showcase your skills on your Github readme or resumé with ease ✨ | SVG | 13.5k | 2026-12-19 |
+| [JetBrains/JetBrainsMono](https://github.com/JetBrains/JetBrainsMono) | JetBrains Mono – the free and open-source typeface for developers | Shell | 13.3k | 2026-12-19 |
+| [cesanta/mongoose](https://github.com/cesanta/mongoose) | Embedded web server, with TCP/IP network stack, MQTT and Websocket | C | 13.2k | 2026-12-19 |
+| [be5invis/Sarasa-Gothic](https://github.com/be5invis/Sarasa-Gothic) | Sarasa Gothic / 更纱黑体 / 更紗黑體 / 更紗ゴシック / 사라사 고딕 | JavaScript | 13.2k | 2026-12-19 |
+| [lz4/lz4](https://github.com/lz4/lz4) | Extremely Fast Compression algorithm | C | 13.0k | 2026-12-19 |
+| [NapNeko/NapCatQQ](https://github.com/NapNeko/NapCatQQ) | Modern protocol-side framework | — | 13.0k | 2026-12-19 |
+| [jiji262/douyin-downloader](https://github.com/jiji262/douyin-downloader) | A practical Douyin downloader for both single-item and profile batch downloads, with progress display, retries, SQLite deduplication, and browser fallback support. 抖音批量下载工具，支持视频、图集、合集、音乐(原声)。 | Python | 12.9k | 2026-12-20 |
+| [zyronon/TypeWords](https://github.com/zyronon/TypeWords) | Practice English, one strike, one step forward | Vue | 12.7k | 2026-12-20 |
+| [ankidroid/Anki-Android](https://github.com/ankidroid/Anki-Android) | AnkiDroid: Anki flashcards on Android. Your secret trick to achieve superhuman information retention. | Kotlin | 12.5k | 2026-12-19 |
+| [ibelick/ui-skills](https://github.com/ibelick/ui-skills) | Skills for Design Engineers | TypeScript | 12.4k | 2026-12-19 |
+| [AIsouler/GKD_subscription](https://github.com/AIsouler/GKD_subscription) | GKD 第三方订阅规则 | TypeScript | 12.3k | 2026-12-20 |
+| [FFmpeg-Builds/FFmpeg-Builds](https://github.com/FFmpeg-Builds/FFmpeg-Builds) | — | Shell | 12.2k | 2026-12-20 |
+| [ZCShou/GoGoGo](https://github.com/ZCShou/GoGoGo) | 一个基于 Android 调试 API + 百度地图实现的虚拟定位工具，并且同时实现了一个可以自由移动的摇杆 | Java | 12.2k | 2026-12-20 |
+| [AnInsomniacy/rayburst](https://github.com/AnInsomniacy/rayburst) | Redefining the open-source download manager | TypeScript | 12.1k | 2026-12-20 |
+| [notionnext-org/NotionNext](https://github.com/notionnext-org/NotionNext) | Turn your Notion workspace into a fast, customizable website. Built with Next.js + Notion API, with multi-platform deployment and no self-hosted server required. | JavaScript | 12.0k | 2026-12-20 |
+| [pymumu/smartdns](https://github.com/pymumu/smartdns) | A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。 | C | 11.5k | 2026-12-19 |
+| [sqlite/sqlite](https://github.com/sqlite/sqlite) | Official Git mirror of the SQLite source tree | C | 11.4k | 2026-12-19 |
+| [awesome-opencode/awesome-opencode](https://github.com/awesome-opencode/awesome-opencode) | A curated list of awesome plugins, themes, agents, projects, and resources for https://opencode.ai | JavaScript | 11.4k | 2026-12-20 |
+| [CYQawa/YunX](https://github.com/CYQawa/YunX) | YunX云析 ✨一个安卓 网盘解析 + 视频平台解析 下载app✨ | Kotlin | 11.2k | 2026-12-20 |
+| [FongMi/TV](https://github.com/FongMi/TV) | — | Java | 11.2k | 2026-12-20 |
+| [stevenjoezhang/live2d-widget](https://github.com/stevenjoezhang/live2d-widget) | 把萌萌哒的看板娘抱回家 (ノ≧∇≦)ノ \| Live2D widget for web platform | TypeScript | 11.1k | 2026-12-19 |
+| [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD) | 致力于成为中文区命中率最高的广告过滤列表，实现精确的广告屏蔽和隐私保护。anti-AD 现已支持 AdGuardHome，dnsmasq，Surge，Pi-Hole，Clash, mihomo，smartdns，sing-box 等网络组件。完全兼容常见的广告过滤工具所支持的各种广告过滤列表格式 | — | 11.1k | 2026-12-19 |
+| [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | 江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) \| Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes | JavaScript | 11.0k | 2026-12-20 |
+| [hexgrad/kokoro](https://github.com/hexgrad/kokoro) | https://hf.co/hexgrad/Kokoro-82M | JavaScript | 10.9k | 2026-12-20 |
+| [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) | DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop | TypeScript | 10.9k | 2026-12-19 |
+| [ShareDropio/sharedrop](https://github.com/ShareDropio/sharedrop) | Easy P2P file transfer powered by WebRTC - inspired by Apple AirDrop | JavaScript | 10.8k | 2026-12-19 |
+| [taojy123/KeymouseGo](https://github.com/taojy123/KeymouseGo) | 类似按键精灵的鼠标键盘录制和自动化操作 模拟点击和键入 \| automate mouse clicks and keyboard input | Python | 10.7k | 2026-12-19 |
+| [Eynnzerr/TelemetryCleaner](https://github.com/Eynnzerr/TelemetryCleaner) | 基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块 | Kotlin | 10.7k | 2026-12-20 |
+| [studyzy/imewlconverter](https://github.com/studyzy/imewlconverter) | ”深蓝词库转换“ 一款开源免费的输入法词库转换程序 | C# | 10.7k | 2026-12-19 |
+| [tonyantony300/dashbeam](https://github.com/tonyantony300/dashbeam) | Share files nearby and beyond.  | Rust | 10.5k | 2026-12-20 |
+| [dicebear/dicebear](https://github.com/dicebear/dicebear) | DiceBear is an avatar library for designers and developers. 🌍 | TypeScript | 10.3k | 2026-12-19 |
+| [Meloong-Git/PCL](https://github.com/Meloong-Git/PCL) | Minecraft 启动器 Plain Craft Launcher（PCL）。 | Visual Basic .NET | 10.1k | 2026-12-20 |
+| [agefanscom/website](https://github.com/agefanscom/website) | AGE animation official website URL release page（AGE动漫官网网址发布页） | — | 10.1k | 2026-12-19 |
+| [ScottSloan/Bili23-Downloader](https://github.com/ScottSloan/Bili23-Downloader) | 开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。Open Source, Free, Cross-Platform Bilibili Video Downloader. | Python | 10.1k | 2026-12-19 |
+| [yang991178/fluent-reader](https://github.com/yang991178/fluent-reader) | Modern desktop RSS reader built with Electron, React, and Fluent UI | TypeScript | 9.8k | 2026-12-20 |
+| [zhanghai/MaterialFiles](https://github.com/zhanghai/MaterialFiles) | Material Design file manager for Android | Kotlin | 9.8k | 2026-12-20 |
+| [maotoumao/MusicFreeDesktop](https://github.com/maotoumao/MusicFreeDesktop) | 插件化、定制化、无广告的免费音乐播放器 | TypeScript | 9.5k | 2026-12-19 |
+| [henrypp/simplewall](https://github.com/henrypp/simplewall) | Simple tool to configure Windows Filtering Platform (WFP) which can configure network activity on your computer. | C | 9.5k | 2026-12-19 |
+| [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装 | TypeScript | 9.2k | 2026-12-20 |
+| [AssetRipper/AssetRipper](https://github.com/AssetRipper/AssetRipper) | GUI application to analyze game files | C# | 9.2k | 2026-12-19 |
+| [winfsp/winfsp](https://github.com/winfsp/winfsp) | Windows File System Proxy - FUSE for Windows | C | 9.1k | 2026-12-20 |
+| [hunshcn/gh-proxy](https://github.com/hunshcn/gh-proxy) | github release、archive以及项目文件的加速项目 | Python | 9.1k | 2026-12-20 |
+| [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) | Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and macOS, with annotation, scrolling screenshots, offline OCR and image pinning. 免费开源截图软件，支持截图标注、滚动长截图、离线 OCR、贴图与录屏。 | C++ | 9.0k | 2026-12-20 |
+| [STranslate/STranslate](https://github.com/STranslate/STranslate) | A ready-to-go translation ocr tool developed with WPF/WPF 开发的一款即用即走的翻译、OCR工具 | C# | 9.0k | 2026-12-19 |
+| [ok-oldking/ok-wuthering-waves](https://github.com/ok-oldking/ok-wuthering-waves) | 鸣潮 后台自动战斗 自动刷声骸 一键日常  Automation for Wuthering Waves | Python | 8.9k | 2026-12-20 |
+| [floccusaddon/floccus](https://github.com/floccusaddon/floccus) | :cloud: Sync your bookmarks privately across browsers and devices | JavaScript | 8.8k | 2026-12-19 |
+| [d4rken-org/sdmaid-se](https://github.com/d4rken-org/sdmaid-se) | SD Maid 2/SE is Android's most thorough cleaning tool. | Kotlin | 8.7k | 2026-12-20 |
+| [jev-chat/jev-chat-jarvis](https://github.com/jev-chat/jev-chat-jarvis) | The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS \| 聊天辅助决策工具：先看懂对方再回复，发不发由你。 | Kotlin | 8.7k | 2026-12-20 |
+| [egoist/mygo](https://github.com/egoist/mygo) | Develop desktop apps with native UI or web frontend in Go | Go | 8.6k | 2026-12-20 |
+| [rime/weasel](https://github.com/rime/weasel) | 【小狼毫】Rime for Windows | C++ | 8.6k | 2026-12-19 |
+| [std-microblock/chromatic](https://github.com/std-microblock/chromatic) | Universal modifier for Chromium/V8 \| 广谱注入 Chromium/V8 的通用修改器 | C++ | 8.5k | 2026-12-19 |
+| [qingjian-team/qingjian](https://github.com/qingjian-team/qingjian) | 青简 Qingjian：开源、跨平台的智能输入法。整句、纠错与学习都在你的设备上完成，支持拼音、双拼与五笔。 | Rust | 8.5k | 2026-12-20 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone. | C# | 8.4k | 2026-12-20 |
+| [EstrellaXD/Auto_Bangumi](https://github.com/EstrellaXD/Auto_Bangumi) | AutoBangumi - 全自动追番工具 | Python | 8.4k | 2026-12-19 |
+| [Lin-arm/GKD_subscription](https://github.com/Lin-arm/GKD_subscription) | 用于安卓 GKD 的第三方订阅规则 (👻Fork版) | TypeScript | 8.3k | 2026-12-20 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | Acode - powerful text/code editor for android/ios | JavaScript | 8.3k | 2026-12-20 |
+| [zhiyiYo/PyQt-Fluent-Widgets](https://github.com/zhiyiYo/PyQt-Fluent-Widgets) | A fluent design widgets library based on C++ Qt/PyQt/PySide. Make Qt Great Again. | Python | 8.2k | 2026-12-19 |
+| [217heidai/adblockfilters](https://github.com/217heidai/adblockfilters) | 去广告合并规则，每8个小时更新一次。 | Python | 8.0k | 2026-12-19 |
+| [dimthink/PriceAI](https://github.com/dimthink/PriceAI) | AI 订阅卡网渠道比价工具：聚合100+卡网渠道包含 ChatGPT、Claude、Gemini、Grok 等多渠道报价，展示有货最低价、库存状态和原站购买链接。 | TypeScript | 7.9k | 2026-12-20 |
+| [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) | Kernel-based Android Root Solution & KPM | Kotlin | 7.9k | 2026-12-20 |
+| [mackron/miniaudio](https://github.com/mackron/miniaudio) | Audio playback and capture library written in C, in a single source file. | C | 7.8k | 2026-12-20 |
+| [guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-) | lxmusic(洛雪音乐)全网最新最全音源 | JavaScript | 7.7k | 2026-12-19 |
+| [jianchang512/ChatTTS-ui](https://github.com/jianchang512/ChatTTS-ui) | 一个简单的本地网页界面，使用ChatTTS将文字合成为语音，同时支持对外提供API接口。A simple native web interface that uses ChatTTS to synthesize text into speech, along with support for external API interfaces. | Python | 7.7k | 2026-12-18 |
+| [hect0x7/JMComic-APK](https://github.com/hect0x7/JMComic-APK) | 防迷路 \| 禁漫天堂APK \| 禁漫APP安卓安装包 \| jm天堂 \| 回家 \| GitHub Actions \| JMComic3 \| JMComic2 | Python | 7.6k | 2026-12-19 |
+| [shiaho777/web-to-app](https://github.com/shiaho777/web-to-app) | The most full featured web-to-app toolkit on Android, a complete APK workshop that runs entirely on your phone | Kotlin | 7.6k | 2026-12-20 |
+| [plainhub/plain-app](https://github.com/plainhub/plain-app) | 🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop. | Kotlin | 7.4k | 2026-12-19 |
+| [LorisYounger/VPet](https://github.com/LorisYounger/VPet) | 虚拟桌宠模拟器 一个开源的桌宠软件, 可以内置到任何WPF应用程序 | C# | 7.4k | 2026-12-19 |
+| [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物 | TypeScript | 7.3k | 2026-12-20 |
+| [jarun/buku](https://github.com/jarun/buku) | :bookmark: Personal mini-web in text | Python | 7.3k | 2026-12-19 |
+| [HaujetZhao/CapsWriter-Offline](https://github.com/HaujetZhao/CapsWriter-Offline) | PC 端语音输入工具，离线识别，高准确率、低延迟，支持热词、LLM润色。按住CapsLock或鼠标侧键X2说话，松开自动上屏。 | Python | 7.3k | 2026-12-20 |
+| [Mai-with-u/MaiBot](https://github.com/Mai-with-u/MaiBot) | MaiSaka, an LLM-based intelligent agent, is a digital lifeform devoted to understanding you and interacting in the style of a real human. She does not pursue perfection, nor does she seek efficiency; instead, she values warmth, authenticity, and genuine connection. | Python | 7.3k | 2026-12-19 |
+| [Diorser/LiteMonitor](https://github.com/Diorser/LiteMonitor) | 一款轻量级、高度可定制的 Windows桌面和任务栏硬件性能监控工具，支持监测 CPU、GPU、内存、磁盘、网速、FPS 计数、插件扩展及内存清理。A lightweight, customizable hardware monitor for the Windows desktop & taskbar. Features CPU/GPU/RAM/Network monitoring, FPS counter, plugin support, and memory optimization. | C# | 7.2k | 2026-12-20 |
+| [espeak-ng/espeak-ng](https://github.com/espeak-ng/espeak-ng) | eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents. | C | 7.1k | 2026-12-19 |
+| [luolangaga/tubatools](https://github.com/luolangaga/tubatools) | 这是基于图吧工具箱的使用WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用内置 fluent 风格的工具，更可满足高度自定义的个性化需求。 | C# | 7.1k | 2026-12-19 |
+| [PyCQA/isort](https://github.com/PyCQA/isort) | A Python utility / library to sort imports. | Python | 7.0k | 2026-12-19 |
+| [SAWARATSUKI/KawaiiLogos](https://github.com/SAWARATSUKI/KawaiiLogos) | — | — | 6.9k | 2026-12-18 |
+| [pawelsalawa/letos](https://github.com/pawelsalawa/letos) | A free, open source, multi-platform SQLite database manager. | C | 6.9k | 2026-12-19 |
+| [sourcegit-org/sourcegit](https://github.com/sourcegit-org/sourcegit) | Windows/macOS/Linux GUI client for GIT users | C# | 6.8k | 2026-12-20 |
+| [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo) | Free Weather Forecast API for non-commercial use | Swift | 6.8k | 2026-12-20 |
+| [Lemxy/WinRust](https://github.com/Lemxy/WinRust) | Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe. | Rust | 6.8k | 2026-12-20 |
+| [therealXiaomanChu/ex-skill](https://github.com/therealXiaomanChu/ex-skill) | 把前任蒸馏成 AI Skill，用ta的方式跟你说话。 | Python | 6.7k | 2026-12-19 |
+| [hanydd/BilibiliSponsorBlock](https://github.com/hanydd/BilibiliSponsorBlock) | — | — | 6.7k | 2026-12-19 |
+| [gsantner/markor](https://github.com/gsantner/markor) | Text editor - Notes, ToDo & Filemanager (for Android) - Markdown, todo.txt, plaintext, math, .. | Java | 6.6k | 2026-12-19 |
+| [pshenok/server-survival](https://github.com/pshenok/server-survival) | Tower defense game that teaches cloud architecture. Build infrastructure, survive traffic, learn scaling. | JavaScript | 6.5k | 2026-12-18 |
+| [Archmage83/tvapk](https://github.com/Archmage83/tvapk) | 收集各大AndroidTV的apk应用，可免费看vip和国外电影电视。如大家有也可以贡献一下。 | Java | 6.5k | 2026-12-19 |
+| [iodefog/VipVideo](https://github.com/iodefog/VipVideo) | 这是一个Mac/Windows聚合App，聚合常见电视/视频/音乐/小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短剧，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等 | Objective-C | 6.5k | 2026-12-20 |
+| [czy0729/Bangumi](https://github.com/czy0729/Bangumi) | :electron: An unofficial https://bgm.tv ui first app client for Android and iOS, built with React Native. 一个无广告、以爱好为驱动、不以盈利为目的、专门做 ACG 的类似豆瓣的追番记录，bgm.tv 第三方客户端。为移动端重新设计，内置大量加强的网页端难以实现的功能，且提供了相当的自定义选项。 目前已适配 iOS / Android。 | TypeScript | 6.4k | 2026-12-20 |
+| [Aikoyori/ProgrammingVTuberLogos](https://github.com/Aikoyori/ProgrammingVTuberLogos) | High-quality PNGs for logos I made for fun  | CSS | 6.2k | 2026-12-19 |
+| [ocsjs/ocsjs](https://github.com/ocsjs/ocsjs) | OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课  ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。 | TypeScript | 6.2k | 2026-12-20 |
+| [Platane/snk](https://github.com/Platane/snk) | 🟩⬜ Generates a snake game from a github user contributions graph and output a screen capture as animated svg or gif | TypeScript | 6.2k | 2026-12-19 |
+| [celzero/rethink-app](https://github.com/celzero/rethink-app) | DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android. | Kotlin | 6.2k | 2026-12-20 |
+| [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka) | 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡 | PHP | 6.1k | 2026-12-20 |
+| [donlon/cloudflare-error-page](https://github.com/donlon/cloudflare-error-page) | ✅Browser ❌Cloudflare ✅Host — Generator for customized Cloudflare error pages. (unofficial) | HTML | 6.1k | 2026-12-19 |
+| [fcitx5-android/fcitx5-android](https://github.com/fcitx5-android/fcitx5-android) | Fcitx5 input method framework and engines ported to Android | Kotlin | 6.0k | 2026-12-20 |
+| [xuejianxianzun/PixivBatchDownloader](https://github.com/xuejianxianzun/PixivBatchDownloader) | Powerful Pixiv batch downloader. Batch download artworks and novels, filter works, rename when downloading, convert animated images, and more. 浏览器扩展程序，批量下载 Pixiv 上的插画和小说。过滤作品、下载时重命名、转换动态图片等。 | TypeScript | 5.9k | 2026-12-20 |
+| [xfangfang/wiliwili](https://github.com/xfangfang/wiliwili) | 第三方B站客户端，目前可以运行在PC全平台、PSVita、PS4 、Xbox 和 Nintendo Switch上 | C++ | 5.9k | 2026-12-19 |
+| [jay3-yy/BiliPai](https://github.com/jay3-yy/BiliPai) | 原生、纯净、可扩展 —— 重新定义你的 B 站体验 | Kotlin | 5.8k | 2026-12-20 |
+| [any-listen/any-listen](https://github.com/any-listen/any-listen) | A cross-platform private music playback service | TypeScript | 5.5k | 2026-12-19 |
+| [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 真正更好用的 DeepSeek Harness 侧边栏——开箱即用的全能开发工作台，高度可自定义 ｜ A genuinely better sidebar for DeepSeek Harness — an out-of-the-box, deeply customizable dev workbench. | TypeScript | 5.5k | 2026-12-19 |
+| [hpjansson/chafa](https://github.com/hpjansson/chafa) | 📺🗿 Terminal graphics for the 21st century. | C | 5.5k | 2026-12-19 |
+| [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew) | A persistent workspace for development work that self-improves and continues beyond one session. | Python | 5.4k | 2026-12-20 |
+| [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) | 「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。 | Lua | 5.4k | 2026-12-20 |
+| [durgeshsamariya/awesome-github-profile-readme-templates](https://github.com/durgeshsamariya/awesome-github-profile-readme-templates) | This repository contains best profile readme's for your reference.  | HTML | 5.3k | 2026-12-19 |
+| [unhappychoice/gitlogue](https://github.com/unhappychoice/gitlogue) | A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story. | Rust | 5.3k | 2026-12-19 |
+| [panda3d/panda3d](https://github.com/panda3d/panda3d) | Powerful, mature open-source cross-platform game engine for Python and C++, developed by Disney and CMU | C++ | 5.3k | 2026-12-19 |
+| [mikepenz/Android-Iconics](https://github.com/mikepenz/Android-Iconics) | Android-Iconics - Use any icon font, or vector (.svg) as drawable in your application. | Kotlin | 5.3k | 2026-12-18 |
+| [saicaca/fuwari](https://github.com/saicaca/fuwari) | ✨A static blog template built with Astro.  | Astro | 5.2k | 2026-12-19 |
+| [mediacms-io/mediacms](https://github.com/mediacms-io/mediacms) | MediaCMS is a modern, fully featured open source video and media CMS | Python | 5.2k | 2026-12-19 |
+| [liustack/modlens](https://github.com/liustack/modlens) | The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). \| 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。 | TypeScript | 5.2k | 2026-12-20 |
+| [BingyanStudio/LapisCV](https://github.com/BingyanStudio/LapisCV) | 📄 Easily create your resume with Markdown on VSCode / Typora / Obsidian | CSS | 5.2k | 2026-12-18 |
+| [taurusxin/ncmdump](https://github.com/taurusxin/ncmdump) | 转换网易云音乐 ncm 到 mp3 / flac. Convert Netease Cloud Music ncm files to mp3/flac files. | C++ | 5.1k | 2026-12-19 |
+| [unchihugo/FluentFlyout](https://github.com/unchihugo/FluentFlyout) | The modern Flyout app for Windows 11, built with Fluent 2 Design principles. Media Flyouts, Taskbar Widgets and more. | C# | 5.1k | 2026-12-20 |
+| [vladelaina/Catime](https://github.com/vladelaina/Catime) | 💌A tiny (995KB) but mighty timer in **pure C** ! — almost no memory usage!❤️‍🔥 Supports clock, countdown, stopwatch, Pomodoro, and fully customizable tray animations (GIFs, CPU/Mem%) 💘 Don't be shy, join here🧸: https://discord.com/invite/W3tW2gtp6g | C | 5.1k | 2026-12-18 |
+| [indiff/qttabbar](https://github.com/indiff/qttabbar) | QTTabBar is a small tool that allows you to use tab multi label function in Windows Explorer.   https://www.yuque.com/indiff/qttabbar | C# | 5.0k | 2026-12-19 |
+| [JabRef/jabref](https://github.com/JabRef/jabref) | Desktop app for managing BibTeX and BibLaTeX (.bib) libraries | Java | 5.0k | 2026-12-20 |
+| [doublecmd/doublecmd](https://github.com/doublecmd/doublecmd) | Double Commander is a free cross platform open source file manager with two panels side by side. | Pascal | 5.0k | 2026-12-20 |
+| [osfans/trime](https://github.com/osfans/trime) | 同文安卓輸入法平臺3.x/Android-rime/Rime Input Method Engine for Android | Kotlin | 4.9k | 2026-12-20 |
+| [MicYou-Dev/MicYou](https://github.com/MicYou-Dev/MicYou) | MicYou is a powerful tool that turns your mobile device into a high-quality microphone for your PC. | Rust | 4.8k | 2026-12-19 |
+| [UB-Mannheim/tesseract](https://github.com/UB-Mannheim/tesseract) | Tesseract Open Source OCR Engine (main repository) | C++ | 4.7k | 2026-12-18 |
+| [Ikaros-521/AI-Vtuber](https://github.com/Ikaros-521/AI-Vtuber) | AI Vtuber是一个由 【ChatterBot/ChatGPT/claude/langchain/chatglm/text-gen-webui/闻达/千问/kimi/ollama】 驱动的虚拟主播【Live2D/UE/xuniren】，可以在 【Bilibili/抖音/快手/微信视频号/拼多多/斗鱼/YouTube/twitch/TikTok】 直播中与观众实时互动 或 直接在本地进行聊天。它使用TTS技术【edge-tts/VITS/elevenlabs/bark/bert-vits2/睿声】生成回答并可以选择【so-vits-svc/DDSP-SVC】变声；指令协同SD画图。 | Python | 4.7k | 2026-12-19 |
+| [irbis-sh/zen-desktop](https://github.com/irbis-sh/zen-desktop) | System-wide ad-blocker and privacy guard for Windows, macOS and Linux. | Go | 4.7k | 2026-12-20 |
+| [Scighost/Starward](https://github.com/Scighost/Starward) | Game Launcher for miHoYo  -  米家游戏启动器 | C# | 4.6k | 2026-12-19 |
+| [AlexanderZhou01/China-software-copyright](https://github.com/AlexanderZhou01/China-software-copyright) | Chinese software copyright application template document | — | 4.6k | 2026-12-19 |
+| [AhmadHassan-BTed/FormFilla](https://github.com/AhmadHassan-BTed/FormFilla) | About A local-first browser extension that fills job-application forms from local JSON profile data and files. Matches are computed deterministically via multi-signal scoring, structural repeated-block detection, and bipartite optimization. | TypeScript | 4.6k | 2026-12-19 |
+| [JZ-Darkal/AndroidHttpCapture](https://github.com/JZ-Darkal/AndroidHttpCapture) | AndroidHttpCapture网络诊断工具 是一款Android手机抓包软件 主要功能包括：手机端抓包、PING/DNS/TraceRoute诊断、抓包HAR数据上传分享。你也可以看成是Android版的"Fiddler" \(^o^)/~ | Java | 4.6k | 2026-12-19 |
+| [imsyy/home](https://github.com/imsyy/home) | 个人主页，我的个人主页，个人主页源码，主页模板，homepage | Vue | 4.5k | 2026-12-19 |
+| [muety/wakapi](https://github.com/muety/wakapi) | 📊 A minimalist, self-hosted WakaTime-compatible backend for coding statistics | Go | 4.5k | 2026-12-18 |
+| [tianma-if/edgeever](https://github.com/tianma-if/edgeever) | AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker. | TypeScript | 4.5k | 2026-12-20 |
+| [mausimus/ShaderGlass](https://github.com/mausimus/ShaderGlass) | Overlay for running GPU shaders on top of Windows desktop and Wine | C++ | 4.5k | 2026-12-20 |
+| [hoothin/UserScripts](https://github.com/hoothin/UserScripts) | Greasemonkey scripts ( Pagetual / Picviewer CE+ / DownloadAllContent ) 油猴腳本集 ユーザースクリプト集 | JavaScript | 4.4k | 2026-12-20 |
+| [xororz/local-dream](https://github.com/xororz/local-dream) | Run Stable Diffusion on Android Devices with Snapdragon NPU acceleration. Also supports CPU/GPU inference. | Kotlin | 4.4k | 2026-12-20 |
+| [Hypostasis-Cat/HypoMux](https://github.com/Hypostasis-Cat/HypoMux) | CN Windows 多网卡聚合与网络加速工具。一键融合有线、Wi-Fi、热点等连接，实现多路径传输与智能流量调度。 EN Windows multi-NIC network accelerator. Combine Ethernet, Wi-Fi, hotspots and more for multi-path transmission and smart traffic routing. | Go | 4.4k | 2026-12-20 |
+| [cavi-au/Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) | Browser extension that automatically fills out cookie popups based on your preferences | JavaScript | 4.4k | 2026-12-18 |
+| [nining377/dolby_beta](https://github.com/nining377/dolby_beta) | 杜比大喇叭的β版迎来了重大的革新，合并了UnblockMusic Pro的所有功能且更加强大，同时UnblockMusicPro_Xposed项目将会停止维护，让我们欢送这位老朋友！ | Java | 4.3k | 2026-12-19 |
+| [Pal-AI-Lab/Coopanion](https://github.com/Pal-AI-Lab/Coopanion) | Your tiny AI desktopet companion, built with Cortico 0 0) | TypeScript | 4.3k | 2026-12-20 |
+| [imsyy/DailyHotApi](https://github.com/imsyy/DailyHotApi) | 🔥 今日热榜 API，一个聚合热门数据的 API 接口，支持 RSS 模式 及 Vercel 部署 \| 前端页面：https://github.com/imsyy/DailyHot | TypeScript | 4.1k | 2026-12-19 |
+| [easybangumiorg/EasyBangumi](https://github.com/easybangumiorg/EasyBangumi) | 纯纯看番，使用 Compose 开发的 Android 看番软件，支持多番剧源 | Kotlin | 4.1k | 2026-12-19 |
+| [AmintaCCCP/GithubStarsManager](https://github.com/AmintaCCCP/GithubStarsManager) | AI-powered GitHub stars manager with semantic search, auto-categorization, and release tracking | TypeScript | 4.1k | 2026-12-19 |
+| [shinyflvre/Mate-Engine](https://github.com/shinyflvre/Mate-Engine) | A free Desktop Mate alternative with a lightweight interface and custom VRM support, though with more features. | ShaderLab | 4.0k | 2026-12-19 |
+| [anmol098/waka-readme-stats](https://github.com/anmol098/waka-readme-stats) | This GitHub action helps to add cool dev metrics to your github profile Readme | Python | 4.0k | 2026-12-19 |
+| [whiteguo233/OpenBiliClaw](https://github.com/whiteguo233/OpenBiliClaw) | 你的全网内容推荐 Personal Agent：开源、跑在你自己电脑上，持续理解你，替你从 B站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个平台和任意网站找值得看的内容（支持 DeepSeek Harness 插件）。\| Your personal agent for content recommendation across the web: open source, runs on your machine, learns who you are, and finds what's worth your time across 14 platforms. | Python | 4.0k | 2026-12-19 |
+| [gaboolic/rime-frost](https://github.com/gaboolic/rime-frost) | 白霜拼音：蒹葭苍苍，白露为霜。白霜拼音使用高质量语料，进行分词，重新统计字频、词频，归一化，打造纯净、词频准确、智能的词库。白霜词库是目前rime方案下最好的开源词库，经评测准确性已经不输于商业输入法。在墨奇输入法内置，欢迎使用。 | Python | 3.9k | 2026-12-19 |
+| [notscuffed/repkg](https://github.com/notscuffed/repkg) | Wallpaper engine PKG extractor/TEX to image converter | C# | 3.9k | 2026-12-19 |
+| [EYHN/hexo-helper-live2d](https://github.com/EYHN/hexo-helper-live2d) | Add the Sseexxyyy live2d to your hexo! | JavaScript | 3.9k | 2026-12-16 |
+| [gurecn/YuyanIme-android](https://github.com/gurecn/YuyanIme-android) | 语燕输入法-一款基于Rime定制开发的九键、全拼、双拼、手写、火星文等方案、支持悬浮、单手、数字行等键盘模式的中文输入法 | Kotlin | 3.9k | 2026-12-20 |
+| [jurplel/qView](https://github.com/jurplel/qView) | Practical and minimal image viewer | C++ | 3.8k | 2026-12-20 |
+| [mumuy/relationship](https://github.com/mumuy/relationship) | 中国亲戚关系计算器 - 家庭称谓/亲戚称呼/称呼计算/辈分计算/亲戚关系算法/親戚稱呼計算機_Chinese kinship system. | JavaScript | 3.7k | 2026-12-19 |
+| [vn7n24fzkq/github-profile-summary-cards](https://github.com/vn7n24fzkq/github-profile-summary-cards) | A tool to generate your GitHub summary card for profile README | TypeScript | 3.7k | 2026-12-18 |
+| [Cats-Team/AdRules](https://github.com/Cats-Team/AdRules) | List for blocking ads in the Chinese region. Block Ads, Trackers, Malware, HTTPDNS, PCDN. | Python | 3.7k | 2026-12-19 |
+| [wushuo894/ani-rss](https://github.com/wushuo894/ani-rss) | 基于RSS自动追番、订阅、下载、刮削、洗版 | Java | 3.6k | 2026-12-19 |
+| [DeepSourceCorp/good-first-issue](https://github.com/DeepSourceCorp/good-first-issue) | Make your first open-source contribution. | Python | 3.6k | 2026-12-19 |
+| [laserpants/qt-material-widgets](https://github.com/laserpants/qt-material-widgets) | :art: Qt widgets-based implementation of the Material Design specification. | C++ | 3.6k | 2026-12-15 |
+| [Eikanya/Live2d-model](https://github.com/Eikanya/Live2d-model) | Live2d model collection | Wolfram Language | 3.6k | 2026-12-19 |
+| [modoboa/modoboa](https://github.com/modoboa/modoboa) | Mail hosting made simple | Python | 3.5k | 2026-12-17 |
+| [vrm-c/UniVRM](https://github.com/vrm-c/UniVRM) | UniVRM is a gltf-based VRM format implementation for Unity. English is here https://vrm.dev/en/ . 日本語 はこちら https://vrm.dev/ | C# | 3.5k | 2026-12-20 |
+| [VOICEVOX/voicevox](https://github.com/VOICEVOX/voicevox) | 無料で使える中品質なテキスト読み上げソフトウェア、VOICEVOXのエディター | TypeScript | 3.3k | 2026-12-18 |
+| [Pixeval/Pixeval](https://github.com/Pixeval/Pixeval) | Wow. Yet another Pixiv client! | C# | 3.2k | 2026-12-20 |
+| [jimuzhe/tiez-clipboard](https://github.com/jimuzhe/tiez-clipboard) | TieZ 是一款基于 Tauri 的跨平台剪贴板管理器 / A cross-platform clipboard manager with history, tags, sync, privacy protection, and fast daily workflows. | Rust | 3.2k | 2026-12-20 |
+| [journey-ad/Moe-Counter](https://github.com/journey-ad/Moe-Counter) | Moe counter badge with multiple themes! - 多种风格可选的萌萌计数器 | TypeScript | 3.2k | 2026-12-19 |
+| [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | Whale Girl skin series for DeepSeek Harness. 适用于 DeepSeek Harness 的，鲸鱼娘系列皮肤。 | TypeScript | 3.2k | 2026-12-19 |
+| [Suxiaoqinx/Netease_url](https://github.com/Suxiaoqinx/Netease_url) | 网易云无损解析 | Python | 3.2k | 2026-12-19 |
+| [Veirt/weathr](https://github.com/Veirt/weathr) | a terminal weather app with ascii animation | Rust | 3.1k | 2026-12-19 |
+| [hardentools/hardentools](https://github.com/hardentools/hardentools) | Hardentools simply reduces the attack surface on Microsoft Windows computers by disabling low-hanging fruit risky features. | Go | 3.1k | 2026-12-16 |
+| [pass-with-high-score/blockads-android](https://github.com/pass-with-high-score/blockads-android) | Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection. | Kotlin | 3.1k | 2026-12-20 |
+| [w4po/ExplorerTabUtility](https://github.com/w4po/ExplorerTabUtility) | 🚀 Supercharge Windows 11's File Explorer: Auto-convert windows to tabs, duplicate tabs, reopen closed ones, and more! | C# | 3.1k | 2026-12-19 |
+| [ColinDuquesnoy/QDarkStyleSheet](https://github.com/ColinDuquesnoy/QDarkStyleSheet) | A dark style sheet for QtWidgets application  | Python | 3.1k | 2026-12-15 |
+| [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage) | 表情包资源合集，张张都是经典 | — | 3.1k | 2026-12-20 |
+| [zeas2/Kirikiroid2](https://github.com/zeas2/Kirikiroid2) | — | C++ | 3.0k | 2026-12-19 |
+| [snownico0722/PaperTodo](https://github.com/snownico0722/PaperTodo) | A minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-dos and Markdown.——极简 Windows 桌面便签工具。让桌面上有几张安静、可用、不会打扰人的纸。WPF 原生，支持待办与 Markdown。 | C# | 3.0k | 2026-12-19 |
+| [richgel999/miniz](https://github.com/richgel999/miniz) | miniz: Single C source file zlib-replacement library, originally from code.google.com/p/miniz | C++ | 2.9k | 2026-12-19 |
+| [1lck/Lithe-IDEA](https://github.com/1lck/Lithe-IDEA) | A lightweight, cross-platform IDE for the AI era, with on-demand tools and services. | Go | 2.9k | 2026-12-20 |
+| [dtinth/comic-mono-font](https://github.com/dtinth/comic-mono-font) | A legible monospace font... the very typeface you’ve been trained to recognize since childhood | Python | 2.9k | 2026-12-19 |
+| [modstart-lib/linkandroid](https://github.com/modstart-lib/linkandroid) | Link Android and PC easily! 全能手机连接助手！ | TypeScript | 2.9k | 2026-12-19 |
+| [martinrotter/rssguard](https://github.com/martinrotter/rssguard) | Feed reader (podcast player, basic XMPP client and also Gemini protocol client) which supports RSS/ATOM/JSON and many web-based feed services. | C++ | 2.9k | 2026-12-18 |
+| [wood3n/biu](https://github.com/wood3n/biu) | Bilibili音乐播放器 | TypeScript | 2.9k | 2026-12-19 |
+| [Predidit/KazumiRules](https://github.com/Predidit/KazumiRules) | Kazumi的规则托管仓库，欢迎贡献 ^•ﻌ•^ | Dart | 2.9k | 2026-12-20 |
+| [MuiseDestiny/zotero-reference](https://github.com/MuiseDestiny/zotero-reference) | PDF references add-on for Zotero. | JavaScript | 2.9k | 2026-12-19 |
+| [YusufB5/ASCILINE](https://github.com/YusufB5/ASCILINE) | A high-performance ASCII video rendering engine featuring real-time WebSocket binary streaming and an isolated compiler for serverless static generation. Built for low-latency 30 FPS playback on HTML5 Canvas. | Python | 2.8k | 2026-12-18 |
+| [AstrBotDevs/astrbot-launcher](https://github.com/AstrBotDevs/astrbot-launcher) | Desktop launcher for guided, isolated AstrBot setup and multi-instance management. / AstrBot 图形化启动器与多实例管理工具。 | Rust | 2.8k | 2026-12-19 |
+| [joelshepherd/tabliss](https://github.com/joelshepherd/tabliss) | A beautiful, customisable New Tab page for Firefox, Chrome, and Edge. | TypeScript | 2.8k | 2026-12-19 |
+| [civilblur/mazanoke](https://github.com/civilblur/mazanoke) | A self-hosted local image optimizer that runs in your browser. | CSS | 2.8k | 2026-12-19 |
+| [alefragnani/vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) | Project Manager Extension for Visual Studio Code | TypeScript | 2.7k | 2026-12-19 |
+| [UlionTse/translators](https://github.com/UlionTse/translators) | Translators is a library that aims to bring free, multiple, enjoyable translations to individuals and students in Python.  「翻译官」是一个旨在用Python为个人和学生带来免费、多样、愉快翻译的库。 | Python | 2.7k | 2026-12-19 |
+| [aardio/ImTip](https://github.com/aardio/ImTip) | IᵐTⁱᵖ  桌面助手：超级热键 · AI 集成 · 输入跟踪，仅 907 KB | — | 2.7k | 2026-12-19 |
+| [Smart-Paocai/VioletToolBox](https://github.com/Smart-Paocai/VioletToolBox) | 一款面向安卓开发的多功能玩机工具箱 | C# | 2.7k | 2026-12-20 |
+| [ViscousPot/GitSync](https://github.com/ViscousPot/GitSync) | Mobile Git client for syncing a repository between remote and a local directory | Dart | 2.6k | 2026-12-20 |
+| [papyros/qml-material](https://github.com/papyros/qml-material) | :book: Material Design implemented in QtQuick | QML | 2.6k | 2026-12-14 |
+| [ShirasawaSama/CefDetectorX](https://github.com/ShirasawaSama/CefDetectorX) | 【升级版-Electron】Check how many CEFs are on your computer. 检测你电脑上有几个CEF. | JavaScript | 2.6k | 2026-12-19 |
+| [CuteLeaf/Firefly](https://github.com/CuteLeaf/Firefly) | 🍀Firefly, fresh and aesthetic Astro blog theme template.  | Astro | 2.6k | 2026-12-20 |
+| [std-microblock/BetterNCM-Installer](https://github.com/std-microblock/BetterNCM-Installer) | 一键安装 Better 系软件 | Rust | 2.5k | 2026-12-19 |
+| [xinggsf/Adblock-Plus-Rule](https://github.com/xinggsf/Adblock-Plus-Rule) | uBlock Origin 乘风广告过滤规则 | Batchfile | 2.4k | 2026-12-17 |
+| [lxgw/kose-font](https://github.com/lxgw/kose-font) | A Chinese handwriting font derived from SetoFont. 一款衍生于「濑户字体」的中文手写字型。 | — | 2.4k | 2026-12-19 |
+| [Meekdai/Gmeek](https://github.com/Meekdai/Gmeek) | Gmeek is a Blog All in Github | Python | 2.4k | 2026-12-17 |
+| [ArtalkJS/Artalk](https://github.com/ArtalkJS/Artalk) | 🌌  Your Self-hosted Comment System. \| 自托管评论系统 | Go | 2.4k | 2026-12-17 |
+| [hainguyents13/mechvibes-electron](https://github.com/hainguyents13/mechvibes-electron) | Mechvibes Legacy: the original Electron version, no longer maintained. The official Mechvibes app is now at hainguyents13/mechvibes. | JavaScript | 2.4k | 2026-12-14 |
+| [NateScarlet/holiday-cn](https://github.com/NateScarlet/holiday-cn) | 📅🇨🇳中国法定节假日数据 自动每日抓取国务院公告 | Python | 2.3k | 2026-12-19 |
+| [ruankaodaren/ruankao](https://github.com/ruankaodaren/ruankao) | 软考达人 - 最新最全免费的软考题库。 高级：系统架构设计师、系统分析师、信息系统项目管理师、系统规划与管理师、网络规划设计师。 中级：软件设计师、网络工程师、系统集成项目管理工程师、数据库系统工程师、信息安全工程师、信息系统管理工程师、信息系统监理师、软件评测师、嵌入式系统设计师、电子商务设计师、多媒体应用设计师。 初级：信息系统运行管理员、信息处理技术员、网络管理员、程序员。 | — | 2.3k | 2026-12-19 |
+| [ayangweb/Awesome-BongoCat](https://github.com/ayangweb/Awesome-BongoCat) | 🚀 汇聚优质的第三方 BongoCat 模型！ | — | 2.3k | 2026-12-19 |
+| [jayfunc/BetterLyrics](https://github.com/jayfunc/BetterLyrics) | An elegant and deeply customizable lyrics visualizer & versatile music player, built with WinUI3/Win2D \| 一款优雅且高度自定义的歌词可视化与全能音乐播放应用，基于 WinUI3/Win2D 构建 | C# | 2.3k | 2026-12-20 |
+| [thejaustin/ShizukuPlus](https://github.com/thejaustin/ShizukuPlus) | Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more. | Kotlin | 2.2k | 2026-12-20 |
+| [LawnchairLauncher/lawnicons](https://github.com/LawnchairLauncher/lawnicons) | Monochrome outlined brand icons for Android launchers. | Kotlin | 2.2k | 2026-12-18 |
+| [travisvn/openai-edge-tts](https://github.com/travisvn/openai-edge-tts) | Free, high-quality text-to-speech API endpoint to replace OpenAI, Azure, or ElevenLabs | Python | 2.2k | 2026-12-17 |
+| [lessweb/deepcode-cli](https://github.com/lessweb/deepcode-cli) | Deep Code 是专为 deepseek-v4 模型优化的终端 AI 编码助手，支持深度思考、推理强度控制以及 Agent Skills。 | TypeScript | 2.2k | 2026-12-18 |
+| [ActivityLauncher/ActivityLauncher](https://github.com/ActivityLauncher/ActivityLauncher) | Activity launcher creates shortcuts for any installed app and hidden activities to launch them with ease | Kotlin | 2.2k | 2026-12-20 |
+| [Jasonzhu1207/ZenConverter](https://github.com/Jasonzhu1207/ZenConverter) | Local Android file converter built with Kotlin and Jetpack Compose. Convert files on device, with no ads, accounts, or upload-based fallback. | Kotlin | 2.1k | 2026-12-20 |
+| [monkeyWie/gopeed-extension-baiduwp](https://github.com/monkeyWie/gopeed-extension-baiduwp) | Gopeed 百度网盘下载扩展。 | JavaScript | 2.1k | 2026-12-19 |
+| [timeshiftsauce/CeruMusic](https://github.com/timeshiftsauce/CeruMusic) | 澜音（Ceru Music）是开源桌面音乐播放器。播放本地与 NAS 音乐，通过插件连接 Navidrome 等自建曲库，或使用自己的音乐服务账号。 | TypeScript | 2.1k | 2026-12-19 |
+| [sudoevolve/EUI-NEO](https://github.com/sudoevolve/EUI-NEO) | EUI-NEO is a cross-platform, high-performance, low-overhead C++17 GPUI framework | C++ | 2.1k | 2026-12-17 |
+| [ssnangua/ColorTxt](https://github.com/ssnangua/ColorTxt) | 「彩读 3.0 书源 × AI+」——一款会给内容上色的本地 TXT 小说阅读器，带给你不一样的阅读体验！（也支持打开常见的电子书格式，如 .epub）。还有章节识别、简繁互转、划线标注、记笔记、词典、翻译、多角色语音朗读、AI 阅读助手、书源找书等功能。支持 macOS、Windows 和 Linux。 | TypeScript | 2.1k | 2026-12-19 |
+| [zombieFox/nightTab](https://github.com/zombieFox/nightTab) | A neutral new tab page accented with a chosen colour. Customise the layout, style, background and bookmarks with nightTab. | JavaScript | 2.1k | 2026-12-16 |
+| [aj3423/SpamBlocker](https://github.com/aj3423/SpamBlocker) | Android Call/SMS blocker. | Kotlin | 2.1k | 2026-12-19 |
+| [FaceWinUnlock/FaceWinUnlock-Tauri](https://github.com/FaceWinUnlock/FaceWinUnlock-Tauri) | 一款基于 Tauri 框架开发的现代化 Windows 面容识别解锁增强软件。它通过自定义 Credential Provider (DLL) 注入 Windows 登录界面，结合前端 Vue 3 和后端 OpenCV 人脸识别算法，为用户提供类似 Windows Hello 的解锁体验。 | Vue | 2.0k | 2026-12-19 |
+| [Ciao1019/ArcMD](https://github.com/Ciao1019/ArcMD) | Proof that native MyGo apps can be works of art. ArcMD is an open-source Markdown editor delivering 120Hz fluid responsiveness—bringing Arc-inspired elegance and seamless performance to local writing. | Go | 2.0k | 2026-12-19 |
+| [SMNETSTUDIO/WeChat-AI](https://github.com/SMNETSTUDIO/WeChat-AI) | WeChat AI - 自托管微信角色扮演对话服务 | TypeScript | 2.0k | 2026-12-19 |
+| [mborgerding/kissfft](https://github.com/mborgerding/kissfft) | a Fast Fourier Transform (FFT) library that tries to Keep it Simple, Stupid | C | 2.0k | 2026-12-19 |
+| [huanfeng/WindInput](https://github.com/huanfeng/WindInput) | 清风输入法 \| 轻量、快速、可定制的开源中文输入法，专为五笔和码表输入方案设计，支持全拼/双拼（Windows / macOS / Linux） | Rust | 2.0k | 2026-12-20 |
+| [8680/GOODBYEADS](https://github.com/8680/GOODBYEADS) | 适用于AdGuard、Quantumult X、SmartDNS的去广告规则，合并优质上游规则并去重整理排列。 | Python | 2.0k | 2026-12-17 |
+| [Inochi2D/inochi2d](https://github.com/Inochi2D/inochi2d) | Inochi2D SDK - Bring your characters to life | D | 1.9k | 2026-12-19 |
+| [deltachat/deltachat-android](https://github.com/deltachat/deltachat-android) | Decentralized private messenger with chat-shared tools and games for Android | Java | 1.9k | 2026-12-19 |
+| [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | 我将如闪电般空降！ | TypeScript | 1.9k | 2026-12-20 |
+| [chenhb23/lanzouyun-disk](https://github.com/chenhb23/lanzouyun-disk) | 蓝奏云网盘、客户端，实现了蓝奏云大部分功能并添加了许多增强型功能，可作为网盘的日常管理工具使用。项目用 electron 构建，支持 macos 和 windows。 | TypeScript | 1.9k | 2026-12-17 |
+| [kyechan99/capsule-render](https://github.com/kyechan99/capsule-render) | 🌈 Dynamic Coloful Image Render | TypeScript | 1.9k | 2026-12-19 |
+| [stats-organization/github-stats-extended](https://github.com/stats-organization/github-stats-extended) | Dynamically generate GitHub stats for your READMEs. | TypeScript | 1.9k | 2026-12-19 |
+| [MMFoundation/WallpaperMachine](https://github.com/MMFoundation/WallpaperMachine) | Wallpaper Engine wallpapers on your Mac. A free, open-source app that plays scene, video and web wallpapers from the Steam Workshop. Apple silicon, macOS 15+. | Swift | 1.9k | 2026-12-19 |
+| [188080501/JQTools](https://github.com/188080501/JQTools) | JQTools 是一个基于 Qt/QML/C++ 的开源开发工具箱，集成文本处理、加密计算、图片优化、二维码与 Qt 辅助等常用功能。 | C++ | 1.8k | 2026-12-18 |
+| [yoshi389111/github-profile-3d-contrib](https://github.com/yoshi389111/github-profile-3d-contrib) | This GitHub Action creates a GitHub contribution calendar on a 3D profile image. | TypeScript | 1.8k | 2026-12-19 |
+| [damnever/pigar](https://github.com/damnever/pigar) | :coffee: A tool to generate requirements.txt for Python project, and more than that. (IT IS NOT A PACKAGE MANAGEMENT TOOL) | Python | 1.8k | 2026-12-17 |
+| [cclank/cell-architecture-studio](https://github.com/cclank/cell-architecture-studio) | Interactive 3D cell architecture gallery built with React and Three.js | TypeScript | 1.8k | 2026-12-19 |
+| [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | 去你妈的限速，百度网盘不限速下载！ | Go | 1.8k | 2026-12-19 |
+| [xiaomabenten/software_designer](https://github.com/xiaomabenten/software_designer) | 💯2026年 软件设计师 （软考中级）备考资源库+配套免费刷题软件。https://ruankaodaren.com | — | 1.8k | 2026-12-19 |
+| [yituorou/meatshell](https://github.com/yituorou/meatshell) | A lightweight, low-memory SSH / terminal client  \|  一个轻量级、低内存占用的 SSH / 终端客户端 | Rust | 1.7k | 2026-12-20 |
+| [liixini/skwd-wall](https://github.com/liixini/skwd-wall) | An aesthetics-first wallpaper selector, engine and theming application with extreme performance that supports images, videos and Wallpaper Engine Scenes. Wallpaper-based theming with Matugen and granular colour fixing as well! Also has a built in Wallhaven.cc & Steam browser because why not. Join us on discord - https://discord.gg/cgxy8EEVmz | Rust | 1.7k | 2026-12-20 |
+| [Taiizor/Sucrose](https://github.com/Taiizor/Sucrose) | Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers. | C# | 1.7k | 2026-12-20 |
+| [GTRONICK/QSS](https://github.com/GTRONICK/QSS) | QT Style Sheets templates | — | 1.7k | 2026-12-18 |
+| [OpenListTeam/OpenList-Desktop](https://github.com/OpenListTeam/OpenList-Desktop) | A desktop application for OpenList | Vue | 1.6k | 2026-12-19 |
 | [leo-editor/leo-editor](https://github.com/leo-editor/leo-editor) | Leo is an outline-oriented editor written in 100% Python. | Python | 1.6k | 2026-12-08 |
-| [liixini/skwd-wall](https://github.com/liixini/skwd-wall) | An aesthetics-first wallpaper selector, engine and theming application with extreme performance that supports images, videos and Wallpaper Engine Scenes. Wallpaper-based theming with Matugen and granular colour fixing as well! Also has a built in Wallhaven.cc & Steam browser because why not. Join us on discord - https://discord.gg/cgxy8EEVmz | Rust | 1.6k | 2026-12-13 |
-| [JakubMelka/PDF4QT](https://github.com/JakubMelka/PDF4QT) | PDF4QT is an open-source PDF toolkit for Windows and Linux, combining powerful desktop applications, command-line tools and a modern MIT-licensed C++/Qt PDF engine. | C++ | 1.6k | 2026-12-12 |
-| [ciddwd/overlay-translator](https://github.com/ciddwd/overlay-translator) | 无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS). | Kotlin | 1.6k | 2026-12-13 |
-| [snltty/linker](https://github.com/snltty/linker) | 极具特色的，P2P打洞(UDP+TCP、IPV4+IPV6) + 服务器转发，实现的异地组网、内网穿透。让你那些散落在世界各地的联网设备就像在隔壁房间一样轻松访问。 | C# | 1.6k | 2026-12-12 |
-| [ayaka14732/awesome-rime](https://github.com/ayaka14732/awesome-rime) | A curated list of Rime IME schemata and configs \| Rime 輸入方案和配置列表 | — | 1.6k | 2026-12-11 |
-| [bbplayer-app/BBPlayer](https://github.com/bbplayer-app/BBPlayer) | 一款简约、好用的 BiliBili 媒体播放器。 | TypeScript | 1.5k | 2026-12-13 |
-| [debugtheworldbot/keyStats](https://github.com/debugtheworldbot/keyStats) | Keyboard & Mouse Stats for macOS/Windows | Swift | 1.5k | 2026-12-13 |
-| [ximeiorg/Xime](https://github.com/ximeiorg/Xime) | My personal Android keyboard, built on Rime, with some features powered by a local AI model I designed, supports Wubi/Pinyin/custom layouts.我的自用安卓输入法，基于Rime 构建，部分功能由本人设计的本地AI模型驱动，支持五笔/拼音/自定义方案。 | Kotlin | 1.5k | 2026-12-13 |
+| [ciddwd/overlay-translator](https://github.com/ciddwd/overlay-translator) | 无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS). | Kotlin | 1.6k | 2026-12-20 |
+| [JakubMelka/PDF4QT](https://github.com/JakubMelka/PDF4QT) | PDF4QT is an open-source PDF toolkit for Windows and Linux, combining powerful desktop applications, command-line tools and a modern MIT-licensed C++/Qt PDF engine. | C++ | 1.6k | 2026-12-19 |
+| [snltty/linker](https://github.com/snltty/linker) | 极具特色的，P2P打洞(UDP+TCP、IPV4+IPV6) + 服务器转发，实现的异地组网、内网穿透。让你那些散落在世界各地的联网设备就像在隔壁房间一样轻松访问。 | C# | 1.6k | 2026-12-19 |
+| [ayaka14732/awesome-rime](https://github.com/ayaka14732/awesome-rime) | A curated list of Rime IME schemata and configs \| Rime 輸入方案和配置列表 | — | 1.6k | 2026-12-18 |
+| [ximeiorg/Xime](https://github.com/ximeiorg/Xime) | My personal Android keyboard, built on Rime, with some features powered by a local AI model I designed, supports Wubi/Pinyin/custom layouts.我的自用安卓输入法，基于Rime 构建，部分功能由本人设计的本地AI模型驱动，支持五笔/拼音/自定义方案。 | Kotlin | 1.5k | 2026-12-20 |
+| [bbplayer-app/BBPlayer](https://github.com/bbplayer-app/BBPlayer) | 一款简约、好用的 BiliBili 媒体播放器。 | TypeScript | 1.5k | 2026-12-20 |
+| [Monica-Pass/Monica](https://github.com/Monica-Pass/Monica) |  Monica Pass，Password Management, 2FA Generator | Kotlin | 1.5k | 2026-12-20 |
+| [debugtheworldbot/keyStats](https://github.com/debugtheworldbot/keyStats) | Keyboard & Mouse Stats for macOS/Windows | Swift | 1.5k | 2026-12-19 |
 | [jaredtao/TaoQuick](https://github.com/jaredtao/TaoQuick) | a cool QtQuick component library (一套酷炫的QtQuick基础库) | QML | 1.5k | 2026-12-07 |
-| [Rainbow-Dreamer/musicpy](https://github.com/Rainbow-Dreamer/musicpy) | Musicpy is a music programming language in Python designed to write music in very handy syntax through music theory and algorithms. | Python | 1.5k | 2026-12-13 |
-| [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | 我将如闪电般空降！ | TypeScript | 1.5k | 2026-12-13 |
-| [hustlei/QssStylesheetEditor](https://github.com/hustlei/QssStylesheetEditor) | Editor for qt stylesheet (qss).  Real-time preview, and user can define varibles in qss. | Python | 1.5k | 2026-12-09 |
-| [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) | Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks. | Python | 1.5k | 2026-12-13 |
-| [czyt1988/SARibbon](https://github.com/czyt1988/SARibbon) | Ribbon Control for Qt | C++ | 1.5k | 2026-12-12 |
+| [Rainbow-Dreamer/musicpy](https://github.com/Rainbow-Dreamer/musicpy) | Musicpy is a music programming language in Python designed to write music in very handy syntax through music theory and algorithms. | Python | 1.5k | 2026-12-17 |
+| [hustlei/QssStylesheetEditor](https://github.com/hustlei/QssStylesheetEditor) | Editor for qt stylesheet (qss).  Real-time preview, and user can define varibles in qss. | Python | 1.5k | 2026-12-19 |
+| [czyt1988/SARibbon](https://github.com/czyt1988/SARibbon) | Ribbon Control for Qt | C++ | 1.5k | 2026-12-19 |
+| [sdex/ActivityManager](https://github.com/sdex/ActivityManager) | Launch any application activity | Kotlin | 1.5k | 2026-12-19 |
+| [GanyuanRan/Aegis](https://github.com/GanyuanRan/Aegis) | Make AI coding agents architecture-aware: baseline-first, evidence-verified, drift-checked, and safe across long tasks. | Python | 1.5k | 2026-12-18 |
+| [DavidVentura/offline-translator](https://github.com/DavidVentura/offline-translator) | Use Firefox Translation Models for on-device translation on Android | Kotlin | 1.5k | 2026-12-20 |
 | [xiazeyu/live2d-widget-models](https://github.com/xiazeyu/live2d-widget-models) | Model library for live2d-widget.js | — | 1.5k | 2026-12-01 |
-| [HyPlayer/HyPlayer](https://github.com/HyPlayer/HyPlayer) | 仅供学习交流使用 \| 第三方网易云音乐播放器 \| A Netease Cloud Music Player | C# | 1.5k | 2026-12-13 |
-| [sdex/ActivityManager](https://github.com/sdex/ActivityManager) | Launch any application activity | Kotlin | 1.5k | 2026-12-13 |
-| [DavidVentura/offline-translator](https://github.com/DavidVentura/offline-translator) | Use Firefox Translation Models for on-device translation on Android | Kotlin | 1.4k | 2026-12-12 |
-| [Monica-Pass/Monica](https://github.com/Monica-Pass/Monica) |  Monica Pass，Password Management, 2FA Generator | Kotlin | 1.4k | 2026-12-13 |
-| [apk-editor/APK-Explorer-Editor](https://github.com/apk-editor/APK-Explorer-Editor) | Source code of APK Explorer & Editor (AEE),  an open-source tool to explore the contents of an installed APK! | Java | 1.4k | 2026-12-13 |
-| [bszapp/android-wifi-pojie](https://github.com/bszapp/android-wifi-pojie) | Android使用密码本暴力破解wifi密码工具 | Kotlin | 1.4k | 2026-12-13 |
-| [lovegaoshi/azusa-player-mobile](https://github.com/lovegaoshi/azusa-player-mobile) | 移动端的抽象b站音乐播放器 | TypeScript | 1.4k | 2026-12-12 |
-| [cneben/QuickQanava](https://github.com/cneben/QuickQanava) | :link: C++17 network / graph visualization library - Qt6 / QML node editor. | C++ | 1.4k | 2026-12-10 |
-| [neodevpro/neodevhost](https://github.com/neodevpro/neodevhost) |  The Powerful Friendly Uptodate AD Blocking Hosts  最新强大而友善的去广告 | Python | 1.4k | 2026-12-09 |
-| [shinnpuru/VoiceTransl](https://github.com/shinnpuru/VoiceTransl) | VoiceTransl 聆译 是一站式离线AI视频字幕生成和翻译软件。功能包括视频下载，音频提取，听写打轴，字幕翻译，视频合成，字幕总结。 | Python | 1.3k | 2026-12-13 |
-| [eallion/uBlacklist-subscription-compilation](https://github.com/eallion/uBlacklist-subscription-compilation) | 🚫 uBlacklist subscription 订阅合集 | Go | 1.3k | 2026-12-11 |
-| [Chunyu33/viap](https://github.com/Chunyu33/viap) | Windows application management and data migration tool. | Rust | 1.3k | 2026-12-13 |
+| [HyPlayer/HyPlayer](https://github.com/HyPlayer/HyPlayer) | 仅供学习交流使用 \| 第三方网易云音乐播放器 \| A Netease Cloud Music Player | C# | 1.5k | 2026-12-19 |
+| [bszapp/android-wifi-pojie](https://github.com/bszapp/android-wifi-pojie) | Android使用密码本暴力破解wifi密码工具 | Kotlin | 1.4k | 2026-12-19 |
+| [apk-editor/APK-Explorer-Editor](https://github.com/apk-editor/APK-Explorer-Editor) | Source code of APK Explorer & Editor (AEE),  an open-source tool to explore the contents of an installed APK! | Java | 1.4k | 2026-12-18 |
+| [lovegaoshi/azusa-player-mobile](https://github.com/lovegaoshi/azusa-player-mobile) | 移动端的抽象b站音乐播放器 | TypeScript | 1.4k | 2026-12-18 |
+| [cneben/QuickQanava](https://github.com/cneben/QuickQanava) | :link: C++17 network / graph visualization library - Qt6 / QML node editor. | C++ | 1.4k | 2026-12-19 |
+| [neodevpro/neodevhost](https://github.com/neodevpro/neodevhost) |  The Powerful Friendly Uptodate AD Blocking Hosts  最新强大而友善的去广告 | Python | 1.4k | 2026-12-19 |
+| [shinnpuru/VoiceTransl](https://github.com/shinnpuru/VoiceTransl) | VoiceTransl 聆译 是一站式离线AI视频字幕生成和翻译软件。功能包括视频下载，音频提取，听写打轴，字幕翻译，视频合成，字幕总结。 | Python | 1.3k | 2026-12-19 |
+| [Chunyu33/viap](https://github.com/Chunyu33/viap) | Windows application management and data migration tool. | Rust | 1.3k | 2026-12-19 |
+| [eallion/uBlacklist-subscription-compilation](https://github.com/eallion/uBlacklist-subscription-compilation) | 🚫 uBlacklist subscription 订阅合集 | Go | 1.3k | 2026-12-17 |
 | [BlitzKraft/saythanks.io](https://github.com/BlitzKraft/saythanks.io) | Spreading Thankfulness in Open Source.  | Python | 1.3k | 2026-12-12 |
 | [fghrsh/live2d_api](https://github.com/fghrsh/live2d_api) | Live2D 看板娘插件 后端 API | PHP | 1.3k | 2026-12-04 |
-| [ifer47/markeron](https://github.com/ifer47/markeron) | Lightweight (~1.5 MB) open-source screen annotation with click-through mode and keyboard-first shortcuts. For demos, teaching, meetings & screen recording. Windows, macOS. | TypeScript | 1.3k | 2026-12-12 |
-| [setube/stackprism](https://github.com/setube/stackprism) | StackPrism is a browser extension for detecting website technology stacks. | TypeScript | 1.3k | 2026-12-13 |
-| [bangumi/api](https://github.com/bangumi/api) | Build your app on Bangumi | HTML | 1.3k | 2026-12-11 |
-| [he55/DreamScene2](https://github.com/he55/DreamScene2) | 一个小而快并且功能强大的 Windows 动态桌面软件 | C# | 1.3k | 2026-12-09 |
-| [WirelessAlien/ZipXtract](https://github.com/WirelessAlien/ZipXtract) | A fully open source app to extract rar, zip, tar, bz2, gz, 7z, xz, jar and z etc (encrypted .zip & .7z supported) | Kotlin | 1.3k | 2026-12-13 |
+| [setube/stackprism](https://github.com/setube/stackprism) | StackPrism is a browser extension for detecting website technology stacks. | TypeScript | 1.3k | 2026-12-19 |
+| [ifer47/markeron](https://github.com/ifer47/markeron) | Lightweight (~1.5 MB) open-source screen annotation with click-through mode and keyboard-first shortcuts. For demos, teaching, meetings & screen recording. Windows, macOS. | TypeScript | 1.3k | 2026-12-19 |
+| [WirelessAlien/ZipXtract](https://github.com/WirelessAlien/ZipXtract) | A fully open source app to extract rar, zip, tar, bz2, gz, 7z, xz, jar and z etc (encrypted .zip & .7z supported) | Kotlin | 1.3k | 2026-12-19 |
+| [bangumi/api](https://github.com/bangumi/api) | Build your app on Bangumi | HTML | 1.3k | 2026-12-18 |
+| [he55/DreamScene2](https://github.com/he55/DreamScene2) | 一个小而快并且功能强大的 Windows 动态桌面软件 | C# | 1.3k | 2026-12-16 |
 | [Jorgen-VikingGod/Qt-Frameless-Window-DarkStyle](https://github.com/Jorgen-VikingGod/Qt-Frameless-Window-DarkStyle) | simple MainWindow class implementation with frameless window and custom dark style. It adds also support for titlebar and buttons (minimize, maximize, close) | C++ | 1.2k | 2026-11-25 |
-| [aardio/wubi-lex](https://github.com/aardio/wubi-lex) | WIN10/11 自带微软五笔码表与短语替换与管理工具( 可将系统五笔一键替换为郑码、小鹤音形、表形码等 )，软件仅792KB( 绿色免安装 )，已自带郑码、小鹤音形、表形码、五笔86、98、091、新世纪等输入法的各种流行码表。 | — | 1.2k | 2026-12-12 |
-| [imuncle/live2d](https://github.com/imuncle/live2d) | live2d模型收集+展示，可直接用于静态网站 | JavaScript | 1.2k | 2026-12-11 |
-| [doki-theme/doki-theme-vscode](https://github.com/doki-theme/doki-theme-vscode) | Cute anime character themes for VS-Code. | TypeScript | 1.2k | 2026-12-09 |
-| [aoguai/subscription](https://github.com/aoguai/subscription) | 由 aoguai 维护的 GKD 第三方订阅规则 | TypeScript | 1.2k | 2026-12-10 |
-| [KroMiose/nekro-agent](https://github.com/KroMiose/nekro-agent) | NekroAgent 是一个面向多人互动场景的跨平台 Agent 框架，集 Claude Code 沙盒执行、工作区编排、长期记忆、结构化 MCP 管理与可视化控制台于一体，兼具高扩展性、多模态交互、实时状态推送和自动化运行能力。项目支持 QQ、Discord、Telegram、Minecraft、BilibiliLive、WeChat、Email、SSE(SDK) 等多种平台接入，应用于构建高智能聊天机器人，可扩展为具备代码执行、工具调用、插件协作和复杂任务处理能力的通用 Agent 系统 | Python | 1.2k | 2026-12-10 |
-| [pmh1314520/MCTier](https://github.com/pmh1314520/MCTier) | A virtual LAN gaming tool built for gamers, compatible with all LAN games. Easily bypass network restrictions to play with friends online. \| 一款专为玩家打造的虚拟局域网联机工具，支持所有局域网游戏联机使用，让您可以轻松与好友跨越网络限制，享受联机游戏的乐趣。【QQ交流群：1075096452】 | TypeScript | 1.2k | 2026-12-11 |
-| [VOICEVOX/voicevox_core](https://github.com/VOICEVOX/voicevox_core) | 無料で使える中品質なテキスト読み上げソフトウェア、VOICEVOXのコア | Rust | 1.2k | 2026-12-13 |
-| [SivanLaai/rime-pure](https://github.com/SivanLaai/rime-pure) | 基于 Rime（小狼毫 / 同文）的极简、优雅、好用的中英文输入方案整合包。 包含：四叶草九宫格拼音 / 四叶草拼音 / 小鹤双拼 / 极品五笔 / QQ五笔 / 徐码 / 郑码 等主流方案。 | Lua | 1.2k | 2026-12-11 |
-| [lolishinshi/imsearch](https://github.com/lolishinshi/imsearch) | 基于特征点匹配的大规模相似图片搜索 | Rust | 1.1k | 2026-12-12 |
-| [tianxingleo/ACGTI](https://github.com/tianxingleo/ACGTI) | ACG Type Indicator - MBTI inspired anime persona quiz | TypeScript | 1.1k | 2026-12-11 |
-| [AstrBotDevs/AstrBot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | Rust | 1.1k | 2026-12-12 |
-| [pynicolas/FairScan](https://github.com/pynicolas/FairScan) | An Android app to scan your documents — simple and respectful | Kotlin | 1.1k | 2026-12-13 |
-| [zetaloop/keyviz](https://github.com/zetaloop/keyviz) | 免费开源按键可视化工具 Keyviz 的汉化版。Keyviz Chinese l10n fork. | TypeScript | 1.1k | 2026-12-12 |
-| [0xlau/biliplus](https://github.com/0xlau/biliplus) | 🧩 A Chrome/Edge extension to feel better in bilibili.com | JavaScript | 1.1k | 2026-12-12 |
-| [ywmoyue/biliuwp-lite](https://github.com/ywmoyue/biliuwp-lite) | 哔哩哔哩UWP Lite | C# | 1.1k | 2026-12-12 |
-| [jkriege2/JKQtPlotter](https://github.com/jkriege2/JKQtPlotter) | an extensive Qt5 & Qt6 Plotter framework (including a feature-richt plotter widget, a speed-optimized, but limited variant and a LaTeX equation renderer!), written fully in C/C++ and without external dependencies | C++ | 1.1k | 2026-12-06 |
-| [ShiGuangSchedule/shiguangschedule](https://github.com/ShiGuangSchedule/shiguangschedule) | 一款开源、无广告、极简的课程表 APP，支持教务导入 | Kotlin | 1.1k | 2026-12-13 |
-| [Bill-Haku/kawaii-gcc](https://github.com/Bill-Haku/kawaii-gcc) | GCCコンパイラーを可愛くしましょう！Make your GCC compiler kawaii. | Makefile | 1.1k | 2026-12-07 |
-| [SIRENA-Core/Tyranor-Next](https://github.com/SIRENA-Core/Tyranor-Next) | 多引擎视觉小说（Galgame）Android模拟器。支持 Kirikiri / ONScripter / Tyrano / Artemis / Siglus / BGI / CMVS / MAGES. / Ruffle / FVP / AliceSoft System 3.x-4 / SystemNNN / Ren'Py / RPG Maker / YU-RIS / LiveMaker / CatSystem2 / ShiinaRio / EasyRPG 多引擎运行环境，可识别和启动多类游戏，提供游戏管理、画面超分、游玩同步、时长记录、封面刮削、存档镜像、引擎调节、解封包工具、第三方模块开发、等一体化体验。 | Kotlin | 1.1k | 2026-12-13 |
+| [aardio/wubi-lex](https://github.com/aardio/wubi-lex) | WIN10/11 自带微软五笔码表与短语替换与管理工具( 可将系统五笔一键替换为郑码、小鹤音形、表形码等 )，软件仅792KB( 绿色免安装 )，已自带郑码、小鹤音形、表形码、五笔86、98、091、新世纪等输入法的各种流行码表。 | — | 1.2k | 2026-12-19 |
+| [imuncle/live2d](https://github.com/imuncle/live2d) | live2d模型收集+展示，可直接用于静态网站 | JavaScript | 1.2k | 2026-12-20 |
+| [aoguai/subscription](https://github.com/aoguai/subscription) | 由 aoguai 维护的 GKD 第三方订阅规则 | TypeScript | 1.2k | 2026-12-19 |
+| [doki-theme/doki-theme-vscode](https://github.com/doki-theme/doki-theme-vscode) | Cute anime character themes for VS-Code. | TypeScript | 1.2k | 2026-12-17 |
+| [KroMiose/nekro-agent](https://github.com/KroMiose/nekro-agent) | NekroAgent 是一个面向多人互动场景的跨平台 Agent 框架，集 Claude Code 沙盒执行、工作区编排、长期记忆、结构化 MCP 管理与可视化控制台于一体，兼具高扩展性、多模态交互、实时状态推送和自动化运行能力。项目支持 QQ、Discord、Telegram、Minecraft、BilibiliLive、WeChat、Email、SSE(SDK) 等多种平台接入，应用于构建高智能聊天机器人，可扩展为具备代码执行、工具调用、插件协作和复杂任务处理能力的通用 Agent 系统 | Python | 1.2k | 2026-12-17 |
+| [pmh1314520/MCTier](https://github.com/pmh1314520/MCTier) | A virtual LAN gaming tool built for gamers, compatible with all LAN games. Easily bypass network restrictions to play with friends online. \| 一款专为玩家打造的虚拟局域网联机工具，支持所有局域网游戏联机使用，让您可以轻松与好友跨越网络限制，享受联机游戏的乐趣。【QQ交流群：1075096452】 | TypeScript | 1.2k | 2026-12-19 |
+| [VOICEVOX/voicevox_core](https://github.com/VOICEVOX/voicevox_core) | 無料で使える中品質なテキスト読み上げソフトウェア、VOICEVOXのコア | Rust | 1.2k | 2026-12-17 |
+| [SivanLaai/rime-pure](https://github.com/SivanLaai/rime-pure) | 基于 Rime（小狼毫 / 同文）的极简、优雅、好用的中英文输入方案整合包。 包含：四叶草九宫格拼音 / 四叶草拼音 / 小鹤双拼 / 极品五笔 / QQ五笔 / 徐码 / 郑码 等主流方案。 | Lua | 1.2k | 2026-12-19 |
+| [AstrBotDevs/AstrBot-desktop](https://github.com/AstrBotDevs/AstrBot-desktop) | The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins. | Rust | 1.2k | 2026-12-19 |
+| [lolishinshi/imsearch](https://github.com/lolishinshi/imsearch) | 基于特征点匹配的大规模相似图片搜索 | Rust | 1.2k | 2026-12-19 |
+| [pynicolas/FairScan](https://github.com/pynicolas/FairScan) | An Android app to scan your documents — simple and respectful | Kotlin | 1.1k | 2026-12-19 |
+| [tianxingleo/ACGTI](https://github.com/tianxingleo/ACGTI) | ACG Type Indicator - MBTI inspired anime persona quiz | TypeScript | 1.1k | 2026-12-18 |
+| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。 | C++ | 1.1k | 2026-12-19 |
+| [SIRENA-Core/Tyranor-Next](https://github.com/SIRENA-Core/Tyranor-Next) | 多引擎视觉小说（Galgame）Android模拟器。支持 Krkr/ ONS / Tyrano / Artemis / Siglus / BGI / CMVS / MAGES. / Ruffle / FVP / AliceSoft System 3.x-4 / SystemNNN / Ren'Py / RPG Maker / YU-RIS / LiveMaker3 / CatSystem2 / ShiinaRio / EasyRPG / AGE /  Minori 多引擎运行环境，可识别和启动多类游戏，提供游戏管理、画面超分、游玩同步、时长记录、封面刮削、存档镜像、引擎调节、解封包工具、第三方模块开发、等一体化体验。 | Kotlin | 1.1k | 2026-12-20 |
+| [zetaloop/keyviz](https://github.com/zetaloop/keyviz) | 免费开源按键可视化工具 Keyviz 的汉化版。Keyviz Chinese l10n fork. | TypeScript | 1.1k | 2026-12-18 |
+| [0xlau/biliplus](https://github.com/0xlau/biliplus) | 🧩 A Chrome/Edge extension to feel better in bilibili.com | JavaScript | 1.1k | 2026-12-19 |
+| [jkriege2/JKQtPlotter](https://github.com/jkriege2/JKQtPlotter) | an extensive Qt5 & Qt6 Plotter framework (including a feature-richt plotter widget, a speed-optimized, but limited variant and a LaTeX equation renderer!), written fully in C/C++ and without external dependencies | C++ | 1.1k | 2026-12-18 |
+| [ywmoyue/biliuwp-lite](https://github.com/ywmoyue/biliuwp-lite) | 哔哩哔哩UWP Lite | C# | 1.1k | 2026-12-19 |
+| [ShiGuangSchedule/shiguangschedule](https://github.com/ShiGuangSchedule/shiguangschedule) | 一款开源、无广告、极简的课程表 APP，支持教务导入 | Kotlin | 1.1k | 2026-12-19 |
+| [Bill-Haku/kawaii-gcc](https://github.com/Bill-Haku/kawaii-gcc) | GCCコンパイラーを可愛くしましょう！Make your GCC compiler kawaii. | Makefile | 1.1k | 2026-12-17 |
+| [wzh15802/lxmusic](https://github.com/wzh15802/lxmusic) | 支持洛雪的部分音源；支持MusicFree的音源 | JavaScript | 1.1k | 2026-12-19 |
 | [YYC572652645/QCoolPage](https://github.com/YYC572652645/QCoolPage) | Qt炫酷界面 | C++ | 1.1k | 2026-11-01 |
-| [Henglie/Evihcra](https://github.com/Henglie/Evihcra) | 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。 | C++ | 1.1k | 2026-12-13 |
-| [wzh15802/lxmusic](https://github.com/wzh15802/lxmusic) | 支持洛雪的部分音源；支持MusicFree的音源 | JavaScript | 1.1k | 2026-12-13 |
-| [zhongyang219/TrafficMonitorPlugins](https://github.com/zhongyang219/TrafficMonitorPlugins) | 用于TrafficMonitor的插件 | C++ | 1.0k | 2026-12-13 |
-| [jal-co/shieldcn](https://github.com/jal-co/shieldcn) | Beautiful README badges, inspired by shields.io and styled like shadcn/ui. | TypeScript | 972 | 2026-12-12 |
-| [IngoZenz/personaldnsfilter](https://github.com/IngoZenz/personaldnsfilter) | See http://www.zenz-solutions.de/personaldnsfilter for details | Java | 970 | 2026-12-12 |
-| [dmego/home.github.io](https://github.com/dmego/home.github.io) | 个人主页 | CSS | 948 | 2026-12-09 |
-| [catpuppyapp/PuppyGit](https://github.com/catpuppyapp/PuppyGit) | An android git client | Kotlin | 938 | 2026-12-13 |
-| [czl9707/gh-space-shooter](https://github.com/czl9707/gh-space-shooter) | Visualizes GitHub contribution graphs as Space Shooter! | Python | 936 | 2026-12-02 |
-| [99percentpeople/weblink](https://github.com/99percentpeople/weblink) | Control your desktop from a browser, with P2P chat, file sharing, voice, video, and screen sharing powered by WebRTC. | TypeScript | 935 | 2026-12-11 |
-| [tumashu/pyim](https://github.com/tumashu/pyim) | 一个 emacs 中文输入法，支持全拼，双拼，五笔，仓颉和Rime，pyim 是 GNU elpa 包。 | Emacs Lisp | 917 | 2026-12-02 |
-| [Shasnow/StarRailAssistant](https://github.com/Shasnow/StarRailAssistant) | 崩坏星穹铁道自动化助手，帮你完成从启动到退出的崩铁日常 \| 多账号托管 \| 货币战争自动化 | Python | 917 | 2026-12-13 |
-| [makipom/BlueArchive-Cursors](https://github.com/makipom/BlueArchive-Cursors) | Custom mouse cursor theme based on the school RPG Blue Archive. | — | 917 | 2026-12-12 |
-| [RachelForster/Shinsekai](https://github.com/RachelForster/Shinsekai) | AI RPG maker | Python | 915 | 2026-12-12 |
-| [KunMoe/kun-touchgal-next](https://github.com/KunMoe/kun-touchgal-next) | TouchGal 是一个一站式 Galgame 文化社区。提供Galgame 论坛、Galgame 下载等服务。承诺永久免费, 高质量。为Galgame 爱好者提供一片净土！ | TypeScript | 913 | 2026-12-13 |
-| [HSSkyBoy/AppMarket](https://github.com/HSSkyBoy/AppMarket) | 开源多源的应用商店 | Kotlin | 911 | 2026-12-13 |
-| [TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl) | 由社区共同维护的鲸鱼娘二创资源库，整理角色参考图、生成提示词、社区作品与相关项目，为创作者提供方便易用的参考与灵感。本项目为非官方社区项目，不代表 DeepSeek 官方立场。 | HTML | 910 | 2026-12-12 |
-| [sqmw/MFCMouseEffect](https://github.com/sqmw/MFCMouseEffect) | 跨平台鼠标特效与输入可视化引擎：点击/轨迹/滚轮/悬停等效果，输入指示器叠加层，手势→快捷键自动化映射，可扩展 WASM 插件。 Cross-platform mouse effects & input visualization engine: click/trail/scroll/hover effects, indicator overlays, gesture→hotkey automation, extensible WASM plugins. | C++ | 908 | 2026-12-11 |
-| [dengcao/ncre](https://github.com/dengcao/ncre) | 全国计算机等级考试题库和复习资料，包括计算机一级、二级、三级和四级等，提供所有等级和科目的题库和复习资料，助您逢考必过！ | Python | 901 | 2026-12-12 |
-| [SamToki/Sam-Toki-Mouse-Cursors](https://github.com/SamToki/Sam-Toki-Mouse-Cursors) | 原创极简风格鼠标指针，适用于 Windows 系统。／ Original mouse cursors (pointers) for Windows, with minimalistic design. ／ 孤独摇滚 Bocchi the Rock 原神 Genshin 沉默魔女 Silent Witch | — | 898 | 2026-12-13 |
+| [zhongyang219/TrafficMonitorPlugins](https://github.com/zhongyang219/TrafficMonitorPlugins) | 用于TrafficMonitor的插件 | C++ | 1.0k | 2026-12-17 |
+| [HSSkyBoy/AppMarket](https://github.com/HSSkyBoy/AppMarket) | 开源多源的应用商店 | Kotlin | 987 | 2026-12-20 |
+| [IngoZenz/personaldnsfilter](https://github.com/IngoZenz/personaldnsfilter) | See http://www.zenz-solutions.de/personaldnsfilter for details | Java | 977 | 2026-12-20 |
+| [jal-co/shieldcn](https://github.com/jal-co/shieldcn) | Beautiful README badges, inspired by shields.io and styled like shadcn/ui. | TypeScript | 977 | 2026-12-20 |
+| [forguse/ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill) | Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill | Python | 961 | 2026-12-20 |
+| [dmego/home.github.io](https://github.com/dmego/home.github.io) | 个人主页 | CSS | 947 | 2026-12-17 |
+| [catpuppyapp/PuppyGit](https://github.com/catpuppyapp/PuppyGit) | An android git client | Kotlin | 944 | 2026-12-19 |
+| [czl9707/gh-space-shooter](https://github.com/czl9707/gh-space-shooter) | Visualizes GitHub contribution graphs as Space Shooter! | Python | 938 | 2026-12-20 |
+| [99percentpeople/weblink](https://github.com/99percentpeople/weblink) | Control your desktop from a browser, with P2P chat, file sharing, voice, video, and screen sharing powered by WebRTC. | TypeScript | 935 | 2026-12-18 |
+| [RachelForster/Shinsekai](https://github.com/RachelForster/Shinsekai) | AI RPG maker | Python | 928 | 2026-12-20 |
+| [KunMoe/kun-touchgal-next](https://github.com/KunMoe/kun-touchgal-next) | TouchGal 是一个一站式 Galgame 文化社区。提供Galgame 论坛、Galgame 下载等服务。承诺永久免费, 高质量。为Galgame 爱好者提供一片净土！ | TypeScript | 923 | 2026-12-19 |
+| [TreapGoGo/deepseek-whale-girl](https://github.com/TreapGoGo/deepseek-whale-girl) | 由社区共同维护的鲸鱼娘二创资源库，整理角色参考图、生成提示词、社区作品与相关项目，为创作者提供方便易用的参考与灵感。本项目为非官方社区项目，不代表 DeepSeek 官方立场。 | HTML | 920 | 2026-12-19 |
+| [Shasnow/StarRailAssistant](https://github.com/Shasnow/StarRailAssistant) | 崩坏星穹铁道自动化助手，帮你完成从启动到退出的崩铁日常 \| 多账号托管 \| 货币战争自动化 | Python | 919 | 2026-12-19 |
+| [tumashu/pyim](https://github.com/tumashu/pyim) | 一个 emacs 中文输入法，支持全拼，双拼，五笔，仓颉和Rime，pyim 是 GNU elpa 包。 | Emacs Lisp | 918 | 2026-12-14 |
+| [makipom/BlueArchive-Cursors](https://github.com/makipom/BlueArchive-Cursors) | Custom mouse cursor theme based on the school RPG Blue Archive. | — | 917 | 2026-12-17 |
+| [sqmw/MFCMouseEffect](https://github.com/sqmw/MFCMouseEffect) | 跨平台鼠标特效与输入可视化引擎：点击/轨迹/滚轮/悬停等效果，输入指示器叠加层，手势→快捷键自动化映射，可扩展 WASM 插件。 Cross-platform mouse effects & input visualization engine: click/trail/scroll/hover effects, indicator overlays, gesture→hotkey automation, extensible WASM plugins. | C++ | 907 | 2026-12-18 |
+| [dengcao/ncre](https://github.com/dengcao/ncre) | 全国计算机等级考试题库和复习资料，包括计算机一级、二级、三级和四级等，提供所有等级和科目的题库和复习资料，助您逢考必过！ | Python | 904 | 2026-12-19 |
+| [SamToki/Sam-Toki-Mouse-Cursors](https://github.com/SamToki/Sam-Toki-Mouse-Cursors) | 原创极简风格鼠标指针，适用于 Windows 系统。／ Original mouse cursors (pointers) for Windows, with minimalistic design. ／ 孤独摇滚 Bocchi the Rock 原神 Genshin 沉默魔女 Silent Witch | — | 900 | 2026-12-18 |
+| [daisukiKaffuChino/Han1meViewer](https://github.com/daisukiKaffuChino/Han1meViewer) | [继续维护] hanime1的三方客户端，提高了一些播放体验 | Kotlin | 898 | 2026-12-20 |
 | [lirios/fluid](https://github.com/lirios/fluid) | Material Design for QtQuick and Qml | QML | 893 | 2026-12-11 |
-| [daisukiKaffuChino/Han1meViewer](https://github.com/daisukiKaffuChino/Han1meViewer) | [继续维护] hanime1的三方客户端，提高了一些播放体验 | Kotlin | 885 | 2026-12-13 |
-| [cddqssc/Caption-Trans](https://github.com/cddqssc/Caption-Trans) | A one-stop video subtitle translation tool | Dart | 864 | 2026-12-11 |
-| [forguse/ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill) | Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill | Python | 863 | 2026-12-13 |
-| [cyprieng/github-breakout](https://github.com/cyprieng/github-breakout) | Generate a Breakout game SVG from a GitHub user's contributions graph | TypeScript | 855 | 2026-12-08 |
-| [ANYNC/TaskbarLyrics](https://github.com/ANYNC/TaskbarLyrics) |  Windows 任务栏歌词工具 | C# | 849 | 2026-12-13 |
-| [OpenListTeam/OpenList-Mobile](https://github.com/OpenListTeam/OpenList-Mobile) | Flutter-based mobile app for managing files with OpenList. | Dart | 838 | 2026-12-13 |
-| [Zalafina/QKeyMapper](https://github.com/Zalafina/QKeyMapper) | [按键映射工具] QKeyMapper，Qt开发Win10&Win11可用，不修改注册表、不需重新启动系统，可立即生效和停止。支持游戏手柄映射到键鼠，手柄摇杆控制鼠标移动，键鼠映射到虚拟游戏手柄，鼠标控制虚拟手柄移动摇杆等功能。 | C++ | 812 | 2026-12-13 |
-| [DoomVoss/BASpark](https://github.com/DoomVoss/BASpark) | A Windows mouse effect tool reconstructing Blue Archive UI style using HTML5/Canvas \|\| 基于 HTML5/Canvas 深度复刻《蔚蓝档案》UI 风格动效的 Windows 鼠标特效工具 | C# | 810 | 2026-12-12 |
-| [prem-k-r/MaterialYouNewTab](https://github.com/prem-k-r/MaterialYouNewTab) | MY NewTab: A Simple New Tab (browser's home page) inspired with Google's 'Material You' design  | JavaScript | 794 | 2026-12-13 |
-| [MajoSissi/animeko-source](https://github.com/MajoSissi/animeko-source) | Animeko 聚合订阅源/数据源 | JavaScript | 793 | 2026-12-13 |
-| [505e06b2/Image-to-Braille](https://github.com/505e06b2/Image-to-Braille) | Give it an image, and it will become unicode braille | JavaScript | 782 | 2026-11-30 |
-| [huoshen80/ReinaManager](https://github.com/huoshen80/ReinaManager) | A lightweight galgame/visual-novel manager,Under development... | TypeScript | 766 | 2026-12-13 |
-| [stefankueng/BowPad](https://github.com/stefankueng/BowPad) | A simple and fast text editor with a ribbon UI | C++ | 758 | 2026-12-03 |
+| [ITachiLab/hotkey-detective](https://github.com/ITachiLab/hotkey-detective) | A small program for investigating stolen key combinations under Windows 7 and later. | C++ | 887 | 2026-12-19 |
+| [ANYNC/TaskbarLyrics](https://github.com/ANYNC/TaskbarLyrics) |  Windows 任务栏歌词工具 | C# | 870 | 2026-12-20 |
+| [cddqssc/Caption-Trans](https://github.com/cddqssc/Caption-Trans) | A one-stop video subtitle translation tool | Dart | 864 | 2026-12-18 |
+| [cyprieng/github-breakout](https://github.com/cyprieng/github-breakout) | Generate a Breakout game SVG from a GitHub user's contributions graph | TypeScript | 854 | 2026-12-13 |
+| [OpenListTeam/OpenList-Mobile](https://github.com/OpenListTeam/OpenList-Mobile) | Flutter-based mobile app for managing files with OpenList. | Dart | 851 | 2026-12-19 |
+| [Zalafina/QKeyMapper](https://github.com/Zalafina/QKeyMapper) | [按键映射工具] QKeyMapper，Qt开发Win10&Win11可用，不修改注册表、不需重新启动系统，可立即生效和停止。支持游戏手柄映射到键鼠，手柄摇杆控制鼠标移动，键鼠映射到虚拟游戏手柄，鼠标控制虚拟手柄移动摇杆等功能。 | C++ | 817 | 2026-12-19 |
+| [DoomVoss/BASpark](https://github.com/DoomVoss/BASpark) | A Windows mouse effect tool reconstructing Blue Archive UI style using HTML5/Canvas \|\| 基于 HTML5/Canvas 深度复刻《蔚蓝档案》UI 风格动效的 Windows 鼠标特效工具 | C# | 813 | 2026-12-19 |
+| [MajoSissi/animeko-source](https://github.com/MajoSissi/animeko-source) | Animeko 聚合订阅源/数据源 | JavaScript | 797 | 2026-12-19 |
+| [prem-k-r/MaterialYouNewTab](https://github.com/prem-k-r/MaterialYouNewTab) | MY NewTab: A Simple New Tab (browser's home page) inspired with Google's 'Material You' design  | JavaScript | 796 | 2026-12-19 |
+| [505e06b2/Image-to-Braille](https://github.com/505e06b2/Image-to-Braille) | Give it an image, and it will become unicode braille | JavaScript | 784 | 2026-12-17 |
+| [huoshen80/ReinaManager](https://github.com/huoshen80/ReinaManager) | A lightweight galgame/visual-novel manager,Under development... | Rust | 770 | 2026-12-19 |
+| [stefankueng/BowPad](https://github.com/stefankueng/BowPad) | A simple and fast text editor with a ribbon UI | C++ | 759 | 2026-12-19 |
 | [Greedysky/TTKWidgetTools](https://github.com/Greedysky/TTKWidgetTools) | QWidget 自定义控件集合  持续更新中...... | C++ | 754 | 2026-12-05 |
 | [MewCo-AI/mewco_ai_assistant_comm](https://github.com/MewCo-AI/mewco_ai_assistant_comm) | 枫云AI助手社区版 | Python | 753 | 2026-12-10 |
-| [widget-js/widgets](https://github.com/widget-js/widgets) | Desktop widgets for windows. built with react | TypeScript | 738 | 2026-12-10 |
-| [abdularis/LAN-Share](https://github.com/abdularis/LAN-Share) | Cross platform LAN File transfer application built with Qt C++ framework | C++ | 736 | 2026-12-05 |
+| [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) | world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。 | JavaScript | 746 | 2026-12-19 |
+| [sobranie2406/modureader](https://github.com/sobranie2406/modureader) | An open-source, cross-platform ebook and PDF reader. | Dart | 745 | 2026-12-19 |
+| [abdularis/LAN-Share](https://github.com/abdularis/LAN-Share) | Cross platform LAN File transfer application built with Qt C++ framework | C++ | 737 | 2026-12-20 |
+| [widget-js/widgets](https://github.com/widget-js/widgets) | Desktop widgets for windows. built with react | TypeScript | 736 | 2026-12-17 |
 | [zxdrive/imouto.host](https://github.com/zxdrive/imouto.host) | 为你而战，哥哥大人。 | — | 730 | 2026-12-12 |
-| [sobranie2406/modureader](https://github.com/sobranie2406/modureader) | An open-source, cross-platform ebook and PDF reader. | Dart | 716 | 2026-12-13 |
-| [FerryYoungFan/VirtualCockroach](https://github.com/FerryYoungFan/VirtualCockroach) | 一只蟑螂桌面“宠物” Cockroach Desktop "Pet" | ActionScript | 716 | 2026-12-02 |
-| [rlv-dan/Snap2HTML](https://github.com/rlv-dan/Snap2HTML) | Generates directory listings contained in a single, app-like HTML file | HTML | 714 | 2026-12-09 |
-| [yaoyao2mm/cheatreader](https://github.com/yaoyao2mm/cheatreader) | A floating desktop reader with transparent text-only mode for low-distraction reading. | Dart | 699 | 2026-12-13 |
+| [FerryYoungFan/VirtualCockroach](https://github.com/FerryYoungFan/VirtualCockroach) | 一只蟑螂桌面“宠物” Cockroach Desktop "Pet" | ActionScript | 717 | 2026-12-15 |
+| [rlv-dan/Snap2HTML](https://github.com/rlv-dan/Snap2HTML) | Generates directory listings contained in a single, app-like HTML file | HTML | 715 | 2026-12-19 |
+| [yaoyao2mm/cheatreader](https://github.com/yaoyao2mm/cheatreader) | A floating desktop reader with transparent text-only mode for low-distraction reading. | Dart | 712 | 2026-12-18 |
 | [gnibuoz/QRibbon](https://github.com/gnibuoz/QRibbon) | Qt 实现的 Ribbon 风格菜单栏，基本思路是定制QTabWidget，通过QSS（样式表）实现显示样式的调整，QRibbon的原则是尽量不侵入正常业务逻辑的开发，所以在开发基于QMainWindow的程序时，可以按照正常的开发流程创建界面，创建普通的菜单栏以及菜单项及其信号槽关联，最后调用QRibbon::install(&mainWindow)函数即可自动创建出与QMainWindow原有QMenuBar相对应的Ribbon... | C++ | 690 | 2026-11-29 |
 | [Skycoder42/QHotkey](https://github.com/Skycoder42/QHotkey) | A global shortcut/hotkey for Desktop Qt-Applications | C++ | 678 | 2026-11-25 |
+| [Alexhuszagh/BreezeStyleSheets](https://github.com/Alexhuszagh/BreezeStyleSheets) | Breeze/BreezeDark-like Qt StyleSheets  | Python | 664 | 2026-12-18 |
 | [EsunR/Blog-Index](https://github.com/EsunR/Blog-Index) | 一个通用的个人网站的引导页、导航页模板 | Vue | 662 | 2026-12-12 |
-| [Alexhuszagh/BreezeStyleSheets](https://github.com/Alexhuszagh/BreezeStyleSheets) | Breeze/BreezeDark-like Qt StyleSheets  | Python | 662 | 2026-12-11 |
-| [hacxy/l2d-widget](https://github.com/hacxy/l2d-widget) | Drop a Live2D character onto any web page. One function call, zero framework dependencies. | TypeScript | 658 | 2026-12-12 |
-| [Nyankomintsu/world-execute-me-lyric-mv](https://github.com/Nyankomintsu/world-execute-me-lyric-mv) | world.execute(me); — an unofficial fan-made lyric MV told as a chat with Claude, rendered frame by frame from code. Prompts included; no music or lyrics. 非官方同人歌詞 MV:以程式碼逐幀渲染,附完整提示詞,不含歌曲與歌詞。 | JavaScript | 652 | 2026-12-13 |
-| [yume-chan/VolumeManager](https://github.com/yume-chan/VolumeManager) | Control each app's volume independently. | Kotlin | 639 | 2026-12-12 |
-| [V-IOLE-T/tab-harbor](https://github.com/V-IOLE-T/tab-harbor) | 一个更安静的新标签页工作台，把打开中的标签、快捷链接、待读和轻量待办收进同一个顺手的空间里。 | JavaScript | 637 | 2026-12-12 |
-| [xm486/YukiHub](https://github.com/xm486/YukiHub) | YukiHub is a Galgame management tool for Android that supports synchronization of local games, shortcuts, and play records. The project uses the GPL-3.0 open-source license. | Java | 626 | 2026-12-11 |
-| [87owo/PYAS](https://github.com/87owo/PYAS) | A hybrid Windows endpoint security platform powered by machine learning, YARA rules, cloud analysis, and kernel-level behavioral protection. | Python | 617 | 2026-12-11 |
-| [kwhat/libuiohook](https://github.com/kwhat/libuiohook) | A multi-platform C library to provide global keyboard and mouse hooks from userland. | C | 615 | 2026-12-09 |
-| [yin-yizhen/sonic-topography](https://github.com/yin-yizhen/sonic-topography) | 随音乐产生交互的棋盘式海浪，支持网易云搜索 | TypeScript | 591 | 2026-12-12 |
-| [EasyLive2D/live2d-py](https://github.com/EasyLive2D/live2d-py) | Live2D Library for Python (C++ impl): Supports model loading, lip-sync, basic face rigging, and precise click test. | C++ | 587 | 2026-12-01 |
-| [anka-afk/astrbot_plugin_meme_manager](https://github.com/anka-afk/astrbot_plugin_meme_manager) | 一个功能强大的 AstrBot 表情包管理插件，支持 🤖 AI 智能发送与自动收集表情、🖥️ WebUI 管理界面、☁️ 云端同步等特性。 | Python | 585 | 2026-12-12 |
-| [Razviar/assetstudio](https://github.com/Razviar/assetstudio) | 2026 updated AssetStudio for Unity assets extraction | C# | 576 | 2026-12-13 |
-| [LuciNyan/pixel-profile](https://github.com/LuciNyan/pixel-profile) | Generate a pixel art style profile card from your GitHub data! ✨ | TypeScript | 571 | 2026-12-06 |
-| [malaybaku/VMagicMirror](https://github.com/malaybaku/VMagicMirror) | VRM Software for Windows to move avatar with minimal devices. | C# | 554 | 2026-12-09 |
+| [hacxy/l2d-widget](https://github.com/hacxy/l2d-widget) | Drop a Live2D character onto any web page. One function call, zero framework dependencies. | TypeScript | 659 | 2026-12-17 |
+| [yume-chan/VolumeManager](https://github.com/yume-chan/VolumeManager) | Control each app's volume independently. | Kotlin | 641 | 2026-12-19 |
+| [V-IOLE-T/tab-harbor](https://github.com/V-IOLE-T/tab-harbor) | 一个更安静的新标签页工作台，把打开中的标签、快捷链接、待读和轻量待办收进同一个顺手的空间里。 | JavaScript | 637 | 2026-12-19 |
+| [xm486/YukiHub](https://github.com/xm486/YukiHub) | YukiHub is a Galgame management tool for Android that supports synchronization of local games, shortcuts, and play records. The project uses the GPL-3.0 open-source license. | Java | 632 | 2026-12-18 |
+| [87owo/PYAS](https://github.com/87owo/PYAS) | A hybrid Windows endpoint security platform powered by machine learning, YARA rules, cloud analysis, and kernel-level behavioral protection. | Python | 622 | 2026-12-20 |
+| [kwhat/libuiohook](https://github.com/kwhat/libuiohook) | A multi-platform C library to provide global keyboard and mouse hooks from userland. | C | 616 | 2026-12-15 |
+| [yin-yizhen/sonic-topography](https://github.com/yin-yizhen/sonic-topography) | 随音乐产生交互的棋盘式海浪，支持网易云搜索 | TypeScript | 589 | 2026-12-19 |
+| [anka-afk/astrbot_plugin_meme_manager](https://github.com/anka-afk/astrbot_plugin_meme_manager) | 一个功能强大的 AstrBot 表情包管理插件，支持 🤖 AI 智能发送与自动收集表情、🖥️ WebUI 管理界面、☁️ 云端同步等特性。 | Python | 589 | 2026-12-19 |
+| [EasyLive2D/live2d-py](https://github.com/EasyLive2D/live2d-py) | Live2D Library for Python (C++ impl): Supports model loading, lip-sync, basic face rigging, and precise click test. | C++ | 589 | 2026-12-19 |
+| [Razviar/assetstudio](https://github.com/Razviar/assetstudio) | 2026 updated AssetStudio for Unity assets extraction | C# | 588 | 2026-12-19 |
+| [LuciNyan/pixel-profile](https://github.com/LuciNyan/pixel-profile) | Generate a pixel art style profile card from your GitHub data! ✨ | TypeScript | 572 | 2026-12-16 |
+| [malaybaku/VMagicMirror](https://github.com/malaybaku/VMagicMirror) | VRM Software for Windows to move avatar with minimal devices. | C# | 555 | 2026-12-18 |
 | [mortspace/playcaptcha](https://github.com/mortspace/playcaptcha) | A claw-machine human check for React — grab the right toy to prove you're human | TypeScript | 533 | 2026-12-11 |
+| [oipoistar/tinta](https://github.com/oipoistar/tinta) | Fast, lightweight markdown viewer & reader for Windows. Native C++ with Direct2D — <5MB binary, <100ms startup, no Electron. 10 themes, TOC, search, edit mode. | C++ | 527 | 2026-12-20 |
 | [benikabocha/saba](https://github.com/benikabocha/saba) | OpenGL Viewer (OBJ PMD PMX) | C++ | 512 | 2026-12-03 |
-| [oipoistar/tinta](https://github.com/oipoistar/tinta) | Fast, lightweight markdown viewer & reader for Windows. Native C++ with Direct2D — <5MB binary, <100ms startup, no Electron. 10 themes, TOC, search, edit mode. | C++ | 510 | 2026-12-12 |
-| [andream7/cuit_sharing](https://github.com/andream7/cuit_sharing) | cuit期末互助仓库 ｜ 成都信息工程大学课程共享计划 | Jupyter Notebook | 501 | 2026-12-13 |
-| [OpenListApp/OpenListApp](https://github.com/OpenListApp/OpenListApp) | Alist、OpenList GUI  App for Android、 iOS、Windows、macOS、Linux with Alist、OpenList local server | Dart | 497 | 2026-12-08 |
-| [user1121114685/Wallpaper_Engine](https://github.com/user1121114685/Wallpaper_Engine) | 一个便捷的创意工坊下载器 | C++ | 496 | 2026-12-08 |
-| [yui540/comimi](https://github.com/yui540/comimi) | Open-source comic reader library for JS/TS | TypeScript | 487 | 2026-12-12 |
-| [hainguyents13/mechvibes](https://github.com/hainguyents13/mechvibes) | The official Mechvibes app: mechanical keyboard and mouse sounds for every keystroke and click, on Windows, macOS and Linux. Built with Rust and Dioxus. | Rust | 486 | 2026-12-13 |
-| [ivangabriele/clamav-desktop](https://github.com/ivangabriele/clamav-desktop) | Cross-platform Desktop GUI for ClamAV antivirus. | Rust | 485 | 2026-12-11 |
+| [andream7/cuit_sharing](https://github.com/andream7/cuit_sharing) | cuit期末互助仓库 ｜ 成都信息工程大学课程共享计划 | Jupyter Notebook | 506 | 2026-12-18 |
+| [OpenListApp/OpenListApp](https://github.com/OpenListApp/OpenListApp) | Alist、OpenList GUI  App for Android、 iOS、Windows、macOS、Linux with Alist、OpenList local server | Dart | 497 | 2026-12-17 |
+| [hainguyents13/mechvibes](https://github.com/hainguyents13/mechvibes) | The official Mechvibes app: mechanical keyboard and mouse sounds for every keystroke and click, on Windows, macOS and Linux. Built with Rust and Dioxus. | Rust | 495 | 2026-12-19 |
+| [user1121114685/Wallpaper_Engine](https://github.com/user1121114685/Wallpaper_Engine) | 一个便捷的创意工坊下载器 | C++ | 495 | 2026-12-19 |
+| [yui540/comimi](https://github.com/yui540/comimi) | Open-source comic reader library for JS/TS | TypeScript | 490 | 2026-12-19 |
+| [ivangabriele/clamav-desktop](https://github.com/ivangabriele/clamav-desktop) | Cross-platform Desktop GUI for ClamAV antivirus. | Rust | 487 | 2026-12-19 |
 | [rime/rime-double-pinyin](https://github.com/rime/rime-double-pinyin) | 雙拼輸入方案 | — | 482 | 2026-12-10 |
-| [lutinglt/gitea-github-theme](https://github.com/lutinglt/gitea-github-theme) | Exquisite GitHub style Gitea themes | TypeScript | 476 | 2026-12-12 |
-| [Rvosy/Sakura](https://github.com/Rvosy/Sakura) | 一个通用桌宠 Agent 框架，能导入自定义角色包，并让角色感知屏幕内容与系统事件，根据用户当前场景主动做出自然反应。 | Python | 459 | 2026-12-12 |
-| [reiqr/shiroha-quiz](https://github.com/reiqr/shiroha-quiz) | 支持自定义题库导入、练习刷题、模拟考试与错题复习的轻量级刷题应用（现已支持AI核对、AI解析） | JavaScript | 453 | 2026-12-12 |
-| [2468785842/krkr2](https://github.com/2468785842/krkr2) | krkr game Emulator | C++ | 444 | 2026-12-08 |
+| [lutinglt/gitea-github-theme](https://github.com/lutinglt/gitea-github-theme) | Exquisite GitHub style Gitea themes | TypeScript | 480 | 2026-12-19 |
+| [reiqr/shiroha-quiz](https://github.com/reiqr/shiroha-quiz) | 支持自定义题库导入、练习刷题、模拟考试与错题复习的轻量级刷题应用（现已支持AI核对、AI解析） | JavaScript | 474 | 2026-12-19 |
+| [Rvosy/Sakura](https://github.com/Rvosy/Sakura) | 一个通用桌宠 Agent 框架，能导入自定义角色包，并让角色感知屏幕内容与系统事件，根据用户当前场景主动做出自然反应。 | Python | 460 | 2026-12-14 |
+| [2468785842/krkr2](https://github.com/2468785842/krkr2) | krkr game Emulator | C++ | 448 | 2026-12-15 |
 | [UnluckyNinja/SBTI-test](https://github.com/UnluckyNinja/SBTI-test) | 注意建立这个repo只是因为网页自身就是全部源码，原作者并未声明license所以本repo也不包含license，一切行为请自行斟酌，不要给原作者添麻烦。 原作者：B站@蛆肉儿串儿 | HTML | 438 | 2026-12-11 |
 | [lizhipay/faka](https://github.com/lizhipay/faka) | 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码 | PHP | 433 | 2026-12-04 |
 | [AlexanderPro/SmartContextMenu](https://github.com/AlexanderPro/SmartContextMenu) | Smart context menu for all windows in the system | C# | 432 | 2026-12-11 |
-| [danielgatis/imgcat](https://github.com/danielgatis/imgcat) | Display images and gifs in your terminal. | Go | 428 | 2026-11-19 |
-| [COLORREF/QWidget-FancyUI](https://github.com/COLORREF/QWidget-FancyUI) | 基于Qt 的 UI 组件库。包含常用组件和动画效果，支持自定义主题和窗口样式。UI component library based on Qt. Contains commonly used components and animation effects, supports custom themes and window styles. | C++ | 426 | 2026-12-13 |
-| [xplusky/MoeLoaderP](https://github.com/xplusky/MoeLoaderP) | 🖼二次元图片下载器 Pics downloader for booru sites,Pixiv.net,Bilibili.com,Konachan.com,Yande.re , behoimi.org, safebooru, danbooru,Gelbooru,SankakuComplex,Kawainyan,MiniTokyo,e-shuushuu,Zerochan,WorldCosplay ,Yuriimg etc. | C# | 417 | 2026-12-07 |
-| [OhMyMeme/OhMyMeme](https://github.com/OhMyMeme/OhMyMeme) | 轻量化跨平台表情包管理系统-桌面端 | Python | 409 | 2026-12-13 |
-| [BlindingDark/rime-easy-en](https://github.com/BlindingDark/rime-easy-en) | Rime / Easy English 英文输入法 | Lua | 405 | 2026-12-05 |
-| [fibelatti/photo-widget](https://github.com/fibelatti/photo-widget) | Material Photo Widget is as simple as it can be: an Android home screen widget to display your favorite photos. It is a free, no-ads, open source alternative for people who want to customize their home screen. | Kotlin | 376 | 2026-12-13 |
+| [danielgatis/imgcat](https://github.com/danielgatis/imgcat) | Display images and gifs in your terminal. | Go | 429 | 2026-12-17 |
+| [COLORREF/QWidget-FancyUI](https://github.com/COLORREF/QWidget-FancyUI) | 基于Qt 的 UI 组件库。包含常用组件和动画效果，支持自定义主题和窗口样式。UI component library based on Qt. Contains commonly used components and animation effects, supports custom themes and window styles. | C++ | 425 | 2026-12-18 |
+| [xplusky/MoeLoaderP](https://github.com/xplusky/MoeLoaderP) | 🖼二次元图片下载器 Pics downloader for booru sites,Pixiv.net,Bilibili.com,Konachan.com,Yande.re , behoimi.org, safebooru, danbooru,Gelbooru,SankakuComplex,Kawainyan,MiniTokyo,e-shuushuu,Zerochan,WorldCosplay ,Yuriimg etc. | C# | 417 | 2026-12-16 |
+| [OhMyMeme/OhMyMeme](https://github.com/OhMyMeme/OhMyMeme) | 轻量化跨平台表情包管理系统-桌面端 | Python | 413 | 2026-12-20 |
+| [quietseek/home](https://github.com/quietseek/home) | 现代化的个人主页，博客主页模板，个人简历模板 | HTML | 404 | 2026-12-17 |
+| [BlindingDark/rime-easy-en](https://github.com/BlindingDark/rime-easy-en) | Rime / Easy English 英文输入法 | Lua | 404 | 2026-12-17 |
+| [fibelatti/photo-widget](https://github.com/fibelatti/photo-widget) | Material Photo Widget is as simple as it can be: an Android home screen widget to display your favorite photos. It is a free, no-ads, open source alternative for people who want to customize their home screen. | Kotlin | 377 | 2026-12-15 |
 | [xiaoheizi8/crush-skills](https://github.com/xiaoheizi8/crush-skills) | 与其迷恋幻影，不如迷恋Crush。欢迎加入数字永生！Inspired by colleague-skill（同事skill）. | Python | 376 | 2026-12-12 |
+| [rime/rime-wubi](https://github.com/rime/rime-wubi) | 【五筆字型】輸入方案 | — | 360 | 2026-12-13 |
 | [JiuLing-zhang/ComputerLock](https://github.com/JiuLing-zhang/ComputerLock) | 透明锁屏-锁屏时保持屏幕内容可见！防止误操作，保护隐私。适用于展示、娱乐和安全场景。 | — | 360 | 2026-12-01 |
-| [rime/rime-wubi](https://github.com/rime/rime-wubi) | 【五筆字型】輸入方案 | — | 359 | 2026-12-09 |
-| [shenmin/cassotis-ime](https://github.com/shenmin/cassotis-ime) | Cassotis IME - a native Delphi/TSF Chinese Pinyin IME for Windows 10/11. 言泉输入法 —— 基于 Delphi/TSF 的 Windows 10/11 原生开源中文拼音输入法，支持全拼、简拼、七种双拼以及五笔混输模式，并通过语料训练的本地语言模型与神经重排提升输入质量。 | Pascal | 355 | 2026-12-13 |
-| [tjsky/TabulaBili](https://github.com/tjsky/TabulaBili) | 通过减少基于账号登录态和浏览历史的个性化推荐，让B站首页内容变得更泛化、更随机、更像公共热门流。 | HTML | 345 | 2026-12-10 |
-| [baby7/agile-tiles](https://github.com/baby7/agile-tiles) | 【灵卡面板】一款Windows侧边栏应用，打造你的自定义专属摸鱼办公面板 | Python | 338 | 2026-12-07 |
-| [zhishengplus/ZhishengWeather](https://github.com/zhishengplus/ZhishengWeather) | 看天气，也看见天空。没有广告，不用登录，天空从晨曦变到夜色，出门前知道今天穿什么。 | Kotlin | 336 | 2026-12-12 |
-| [stats-organization/github-readme-stats-action](https://github.com/stats-organization/github-readme-stats-action) | GitHub Action to generate GitHub Readme Stats cards. | JavaScript | 336 | 2026-12-11 |
-| [zhpelo/wenshuoge](https://github.com/zhpelo/wenshuoge) | 文硕阁，一座没有围墙的图书馆！我们相信知识应当自由流动，经典值得被更多人传阅。这里汇聚了海量公共版权书籍，涵盖文学、哲学、历史、科学等众多领域，所有资源均可免费在线阅读与下载，无需注册，更无任何隐藏费用。 | Python | 334 | 2026-12-11 |
+| [shenmin/cassotis-ime](https://github.com/shenmin/cassotis-ime) | Cassotis IME - a native Delphi/TSF Chinese Pinyin IME for Windows 10/11. 言泉输入法 —— 基于 Delphi/TSF 的 Windows 10/11 原生开源中文拼音输入法，支持全拼、简拼、七种双拼以及五笔混输模式，并通过语料训练的本地语言模型与神经重排提升输入质量。 | Pascal | 357 | 2026-12-18 |
+| [zhishengplus/ZhishengWeather](https://github.com/zhishengplus/ZhishengWeather) | 看天气，也看见天空。没有广告，不用登录，天空从晨曦变到夜色，出门前知道今天穿什么。 | Kotlin | 354 | 2026-12-19 |
+| [tjsky/TabulaBili](https://github.com/tjsky/TabulaBili) | 通过减少基于账号登录态和浏览历史的个性化推荐，让B站首页内容变得更泛化、更随机、更像公共热门流。 | HTML | 345 | 2026-12-16 |
+| [stats-organization/github-readme-stats-action](https://github.com/stats-organization/github-readme-stats-action) | GitHub Action to generate GitHub Readme Stats cards. | JavaScript | 338 | 2026-12-19 |
+| [zhpelo/wenshuoge](https://github.com/zhpelo/wenshuoge) | 文硕阁，一座没有围墙的图书馆！我们相信知识应当自由流动，经典值得被更多人传阅。这里汇聚了海量公共版权书籍，涵盖文学、哲学、历史、科学等众多领域，所有资源均可免费在线阅读与下载，无需注册，更无任何隐藏费用。 | Python | 336 | 2026-12-14 |
+| [baby7/agile-tiles](https://github.com/baby7/agile-tiles) | 【灵卡面板】一款Windows侧边栏应用，打造你的自定义专属摸鱼办公面板 | Python | 336 | 2026-12-17 |
 | [Gaoyongxian666/CountBoard](https://github.com/Gaoyongxian666/CountBoard) | CountBoard 是一个基于Tkinter简单的,开源的桌面日程倒计时应用。 | Python | 333 | 2026-12-06 |
 | [0x77fe/AudioDecrypt](https://github.com/0x77fe/AudioDecrypt) | 解码网易云(NCM),酷狗音乐(KGMA/KGM/KGG)私有格式的自用小工具,基于https://git.unlock-music.dev/um/cli | C++ | 328 | 2026-12-13 |
 | [rounk-ctrl/TranslucentSM](https://github.com/rounk-ctrl/TranslucentSM) | A lightweight utility that makes the Windows Start Menu translucent/transparent. | C++ | 327 | 2026-12-08 |
 | [NitishGadangi/Privacy-Indicator-App](https://github.com/NitishGadangi/Privacy-Indicator-App) | 🔔 Get the famous "Recording Indicators" feature of iOS14 to android. Get notified every time a third-party app or a service uses camera or microphone. | Kotlin | 316 | 2026-12-13 |
-| [googlefonts/opensans](https://github.com/googlefonts/opensans) | Open Sans font | Shell | 312 | 2026-12-10 |
+| [palemoky/dnspick](https://github.com/palemoky/dnspick) | 🚀 Pick the DNS that fits you | Go | 312 | 2026-12-18 |
+| [googlefonts/opensans](https://github.com/googlefonts/opensans) | Open Sans font | Shell | 311 | 2026-12-16 |
 | [modoboa/modoboa-installer](https://github.com/modoboa/modoboa-installer) | An installer for Modoboa | Python | 311 | 2026-12-11 |
-| [Inochi2D/inox2d](https://github.com/Inochi2D/inox2d) | Native Rust reimplementation of Inochi2D | Rust | 307 | 2026-12-11 |
-| [taxueseek/argo](https://github.com/taxueseek/argo) | Multi-engine search and deep research for AI agents across 300+ sources, 18 languages, and MCP / CLI. | Python | 294 | 2026-12-11 |
+| [Inochi2D/inox2d](https://github.com/Inochi2D/inox2d) | Native Rust reimplementation of Inochi2D | Rust | 308 | 2026-12-13 |
+| [taxueseek/argo](https://github.com/taxueseek/argo) | Multi-engine search and deep research for AI agents across 300+ sources, 18 languages, and MCP / CLI. | Python | 295 | 2026-12-19 |
 | [ziadOUA/m3-Markdown-Badges](https://github.com/ziadOUA/m3-Markdown-Badges) | 🏅 A Material You inspired markdown badge collection. | Python | 294 | 2026-12-11 |
-| [ActivityWatch/aw-android](https://github.com/ActivityWatch/aw-android) | ActivityWatch for Android, using aw-server-rust as backend. | Kotlin | 292 | 2026-12-13 |
+| [ActivityWatch/aw-android](https://github.com/ActivityWatch/aw-android) | ActivityWatch for Android, using aw-server-rust as backend. | Kotlin | 292 | 2026-12-18 |
 | [fibelatti/pinboard-kotlin](https://github.com/fibelatti/pinboard-kotlin) | Unofficial Android client for Pinboard and Linkding | Kotlin | 282 | 2026-12-13 |
+| [HarlonWang/TrendingAI](https://github.com/HarlonWang/TrendingAI) | 全球技术热点，AI 精选速递。（Global tech trends, fast-picked by AI） | Kotlin | 281 | 2026-12-16 |
 | [bye1158/Card-Tab](https://github.com/bye1158/Card-Tab) | ★一个部署在CF的轻量化导航页面，可移动卡片式书签，方便管理 | JavaScript | 281 | 2026-12-03 |
-| [HarlonWang/TrendingAI](https://github.com/HarlonWang/TrendingAI) | 全球技术热点，AI 精选速递。（Global tech trends, fast-picked by AI） | Kotlin | 280 | 2026-12-08 |
-| [JodieRuth/GalgameCharacterSkills](https://github.com/JodieRuth/GalgameCharacterSkills) | 从Galgame的剧情文本或是任何长文本中将一个角色提取为skills或角色卡。 | Python | 274 | 2026-12-12 |
-| [hezhizheng/multi-row-tabs](https://github.com/hezhizheng/multi-row-tabs) | 多行平铺的方式展示当前窗口所有标签页的Chrome扩展 | JavaScript | 268 | 2026-12-09 |
-| [debbide/nav-dashboard](https://github.com/debbide/nav-dashboard) | — | JavaScript | 267 | 2026-12-08 |
+| [JodieRuth/GalgameCharacterSkills](https://github.com/JodieRuth/GalgameCharacterSkills) | 从Galgame的剧情文本或是任何长文本中将一个角色提取为skills或角色卡。 | Python | 278 | 2026-12-17 |
+| [hezhizheng/multi-row-tabs](https://github.com/hezhizheng/multi-row-tabs) | 多行平铺的方式展示当前窗口所有标签页的Chrome扩展 | JavaScript | 270 | 2026-12-15 |
+| [GuitaristRin/Ncrust](https://github.com/GuitaristRin/Ncrust) | Ncrust - 一款基于 Kanesumi 设计的网易云音乐第三方跨平台客户端，支持无损音频播放、歌词滚动、本地曲库管理、系统媒体控制及多模式播放队列。多平台目前支持 Android 和 Windows 。 | Kotlin | 267 | 2026-12-19 |
+| [debbide/nav-dashboard](https://github.com/debbide/nav-dashboard) | — | JavaScript | 267 | 2026-12-18 |
 | [Live2D/CubismNativeFramework](https://github.com/Live2D/CubismNativeFramework) | [Notice of End of Support for Cocos2d-x]  With the upcoming release of Cubism 5 SDK for Native R2, support for Cocos2d-x will be ended. | C++ | 266 | 2026-12-10 |
-| [GuitaristRin/Ncrust](https://github.com/GuitaristRin/Ncrust) | Ncrust - 一款基于 Kanesumi 设计的网易云音乐第三方跨平台客户端，支持无损音频播放、歌词滚动、本地曲库管理、系统媒体控制及多模式播放队列。多平台目前支持 Android 和 Windows 。 | Kotlin | 265 | 2026-12-12 |
-| [HydraDragonAntivirus/HydraDragonAntivirus](https://github.com/HydraDragonAntivirus/HydraDragonAntivirus) | Dynamic and static analysis with Real Time Malware Analysis with Antivirus for Windows, including open-source XDR (3 EDR projects), ClamAV, YARA-X, machine learning AI, behavioral analysis, Unpacker, Deobfuscator, Decompiler, website signatures, Ghidra, Suricata, Sigma, Kernel, Hypervisior based protection and much more than you can imagine. | YARA | 262 | 2026-12-11 |
-| [drunkg00se/Pixiv-Downloader](https://github.com/drunkg00se/Pixiv-Downloader) | A userscript for downloading artworks from Pixiv and other websites. | TypeScript | 262 | 2026-12-11 |
+| [HydraDragonAntivirus/HydraDragonAntivirus](https://github.com/HydraDragonAntivirus/HydraDragonAntivirus) | Dynamic and static analysis with Real Time Malware Analysis with Antivirus for Windows, including open-source XDR (3 EDR projects), ClamAV, YARA-X, machine learning AI, behavioral analysis, Unpacker, Deobfuscator, Decompiler, website signatures, Ghidra, Suricata, Sigma, Kernel, Hypervisior based protection and much more than you can imagine. | YARA | 264 | 2026-12-15 |
+| [drunkg00se/Pixiv-Downloader](https://github.com/drunkg00se/Pixiv-Downloader) | A userscript for downloading artworks from Pixiv and other websites. | TypeScript | 262 | 2026-12-19 |
 | [keggin-CHN/Magic-Mirror](https://github.com/keggin-CHN/Magic-Mirror) | Magic Mirror 是一面写在像素里的魔镜：让影像轻轻流转，让面容在光里重生。A mirror of pixels, a face reborn in light. | Python | 259 | 2026-12-08 |
-| [oldsento/bilibili-client-software-collection](https://github.com/oldsento/bilibili-client-software-collection) | 第三方开源B站客户端收集 | — | 257 | 2026-12-11 |
+| [oldsento/bilibili-client-software-collection](https://github.com/oldsento/bilibili-client-software-collection) | 第三方开源B站客户端收集 | — | 257 | 2026-12-19 |
+| [XHY-ChuJian/FluentUIStyle](https://github.com/XHY-ChuJian/FluentUIStyle) | QStyle FluentUI-Qt QWidget WinUI3 Windows11Style | C++ | 252 | 2026-12-18 |
 | [jahirfiquitiva/Kuper](https://github.com/jahirfiquitiva/Kuper) | Free, feature-rich, easily customizable Android dashboard for widgets apps with Zooper widgets and/or Kustom assets (Widgets, Wallpapers and Komponents) | Kotlin | 250 | 2026-12-12 |
-| [XHY-ChuJian/FluentUIStyle](https://github.com/XHY-ChuJian/FluentUIStyle) | QStyle FluentUI-Qt QWidget WinUI3 Windows11Style | C++ | 246 | 2026-12-12 |
 | [Live2D/CubismNativeSamples](https://github.com/Live2D/CubismNativeSamples) | [Notice of End of Support for Cocos2d-x]  With the upcoming release of Cubism 5 SDK for Native R2, support for Cocos2d-x will be ended. | — | 244 | 2026-11-23 |
-| [tyranor2/TyranorRelease](https://github.com/tyranor2/TyranorRelease) | Tyranor android app distribute repo | HTML | 228 | 2026-12-12 |
-| [hackclub/hackatime](https://github.com/hackclub/hackatime) | Free, open source, WakaTime-compatible coding time tracker | Ruby | 222 | 2026-12-11 |
+| [tyranor2/TyranorRelease](https://github.com/tyranor2/TyranorRelease) | Tyranor android app distribute repo | HTML | 229 | 2026-12-18 |
+| [hackclub/hackatime](https://github.com/hackclub/hackatime) | Free, open source, WakaTime-compatible coding time tracker | Ruby | 224 | 2026-12-15 |
 | [fabiospampinato/vscode-highlight](https://github.com/fabiospampinato/vscode-highlight) | Advanced text highlighter based on regexes. Useful for todos, annotations etc. | TypeScript | 221 | 2026-12-03 |
 | [koishijs/QFace](https://github.com/koishijs/QFace) | QQ 系统表情包 | TypeScript | 218 | 2026-12-12 |
-| [zhongyang219/TrafficMonitorSkin](https://github.com/zhongyang219/TrafficMonitorSkin) | TrafficMonitor的皮肤仓库 | — | 218 | 2026-12-06 |
-| [lopleec/VSCode-minecraft-workbench](https://github.com/lopleec/VSCode-minecraft-workbench) | A VSCode Extensions that can download and launch Minecraft. | TypeScript | 217 | 2026-12-12 |
-| [maoken-fonts/MaokenAssortedSans](https://github.com/maoken-fonts/MaokenAssortedSans) | 《猫啃什锦黑》仓库 | Batchfile | 213 | 2026-12-02 |
+| [lopleec/VSCode-minecraft-workbench](https://github.com/lopleec/VSCode-minecraft-workbench) | A VSCode Extensions that can download and launch Minecraft. | TypeScript | 217 | 2026-12-19 |
+| [zhongyang219/TrafficMonitorSkin](https://github.com/zhongyang219/TrafficMonitorSkin) | TrafficMonitor的皮肤仓库 | — | 216 | 2026-12-16 |
+| [maoken-fonts/MaokenAssortedSans](https://github.com/maoken-fonts/MaokenAssortedSans) | 《猫啃什锦黑》仓库 | Batchfile | 214 | 2026-12-19 |
 | [toddming/QFluentKit](https://github.com/toddming/QFluentKit) | — | C++ | 210 | 2026-12-09 |
-| [Autumn-one/RedDot](https://github.com/Autumn-one/RedDot) | 在你的光标处显示中英文状态 | — | 197 | 2026-12-04 |
-| [sadellie/sukko](https://github.com/sadellie/sukko) | KWGT alternative to create custom Android widgets | Kotlin | 197 | 2026-12-11 |
-| [apoint123/inflink-rs](https://github.com/apoint123/inflink-rs) | 为网易云音乐提供 SMTC 和 Discord RPC 支持 | TypeScript | 195 | 2026-12-13 |
+| [Autumn-one/RedDot](https://github.com/Autumn-one/RedDot) | 在你的光标处显示中英文状态 | — | 200 | 2026-12-18 |
+| [sadellie/sukko](https://github.com/sadellie/sukko) | KWGT alternative to create custom Android widgets | Kotlin | 199 | 2026-12-17 |
+| [apoint123/inflink-rs](https://github.com/apoint123/inflink-rs) | 为网易云音乐提供 SMTC 和 Discord RPC 支持 | TypeScript | 197 | 2026-12-19 |
 | [amruthpillai/amruthpillai](https://github.com/amruthpillai/amruthpillai) | Everyone needs their own little spot on the interwebs, and this is mine. Welcome to my resume, on the web! | Astro | 185 | 2026-11-30 |
 | [luotengyuan/MyMapTools](https://github.com/luotengyuan/MyMapTools) | 由于工作中经常和地图、GPS坐标转换、GPS轨迹查看等内容相关，经常要借助一些在线网站和工具来查看地图和位置等，在一次偶然的机会中了解到一个[GMap.NET](https://github.com/radioman/greatmaps)开源的桌面地图库和基于GMap.NET实现的[MapDownloader](https://github.com/luxiaoxun/MapDownloader)地图下载工具，于是也想实现一个自己的地图相关工具，包含以下功能：  - 多种地图切换：Baidu(百度), Amap(高德), Tencent(腾讯), Tianditu(天地图), Ship, Google, Bing, OpenStreetMap, ArcGIS, Here(Nokia)等；  - 坐标拾取和坐标转换：GPS(WGS84)、火星坐标(GCJ02)、百度坐标(BD09)等相互转换，地理编码和反地理编码等；   - POI查询：通过百度地图、高德地图、腾讯地图等WebAPI搜索、保存POI数据；  - 地图下载、拼接：通过矩形、多边形、行政区划等方式下载、缓存地图数据或者拼接成大图；  - 导航路线搜索、导出：通过百度地图、高德地图、腾讯地图等WebAPI搜索、保存导航路线数据；  - 历史轨迹加载、回放：加载不同格式(csv/excel/nmea)轨迹数据，并可以回放、测试等；  - 实时轨迹显示：通过串口接收GPS信息显示在地图上； | C# | 181 | 2026-12-04 |
-| [IronKinoko/agefans-enhance](https://github.com/IronKinoko/agefans-enhance) | 增强 agefans 等网站播放功能，实现自动换集、画中画、历史记录、断点续播、弹幕等功能 | TypeScript | 179 | 2026-12-06 |
+| [IronKinoko/agefans-enhance](https://github.com/IronKinoko/agefans-enhance) | 增强 agefans 等网站播放功能，实现自动换集、画中画、历史记录、断点续播、弹幕等功能 | TypeScript | 178 | 2026-12-17 |
 | [qoomon/starlines](https://github.com/qoomon/starlines) | Create beautiful stargazers histograms of your repositories and gists | JavaScript | 177 | 2026-12-03 |
+| [PDF24/PDF24-Creator](https://github.com/PDF24/PDF24-Creator) | Repository for the free PDF24 Creator | — | 175 | 2026-12-19 |
 | [e-chehil/anki-quizify](https://github.com/e-chehil/anki-quizify) | This template is an interactive Anki flashcard design with customizable features like collapsible sections, revealable answers, multiple-choice questions, and fill-in-the-blank exercises. \| Anki模板 互动式 选择题 填空题 学习工具 | JavaScript | 172 | 2026-12-13 |
-| [PDF24/PDF24-Creator](https://github.com/PDF24/PDF24-Creator) | Repository for the free PDF24 Creator | — | 172 | 2026-12-10 |
 | [hacxy/l2d-models](https://github.com/hacxy/l2d-models) | 为 l2d 提供 Live2D 模型资源的静态资源仓库。 | — | 172 | 2026-12-10 |
-| [thedaviddias/souls-directory](https://github.com/thedaviddias/souls-directory) | 🧠 Directory of SOUL.md personality files for OpenClaw agents | TypeScript | 169 | 2026-12-12 |
-| [hunterhug/china-history](https://github.com/hunterhug/china-history) | ❤️中华民族二十四史：史记，汉书，后汉书，三国志等。 | HTML | 167 | 2026-12-10 |
-| [NextWeb4/folder-locker](https://github.com/NextWeb4/folder-locker) | Offline folder locker with AES-256-GCM encrypted containers and optional Windows ACL quick lock | Python | 164 | 2026-12-03 |
+| [thedaviddias/souls-directory](https://github.com/thedaviddias/souls-directory) | 🧠 Directory of SOUL.md personality files for OpenClaw agents | TypeScript | 170 | 2026-12-15 |
+| [hunterhug/china-history](https://github.com/hunterhug/china-history) | ❤️中华民族二十四史：史记，汉书，后汉书，三国志等。 | HTML | 168 | 2026-12-14 |
+| [NextWeb4/folder-locker](https://github.com/NextWeb4/folder-locker) | Offline folder locker with AES-256-GCM encrypted containers and optional Windows ACL quick lock | Python | 165 | 2026-12-19 |
+| [kid-depress/Mooic](https://github.com/kid-depress/Mooic) | 安卓原生开发的第三方网易云客户端 | Kotlin | 164 | 2026-12-16 |
 | [BetterNCM/BetterNCM-Plugins](https://github.com/BetterNCM/BetterNCM-Plugins) | BetterNCM 的插件库 | JavaScript | 163 | 2026-12-08 |
-| [kid-depress/Mooic](https://github.com/kid-depress/Mooic) | 安卓原生开发的第三方网易云客户端 | Kotlin | 162 | 2026-12-13 |
 | [vruses/beefreely](https://github.com/vruses/beefreely) | Enjoy the full viewing experience on Bilibili without logging in. 不用登录 bilibili，也能享受高清视频、完整的评论区、视频字幕、观看历史等功能 | — | 161 | 2026-12-11 |
-| [FredHappyface/Android.EweSticker](https://github.com/FredHappyface/Android.EweSticker) | EweSticker is an Android sticker keyboard application, specifically designed for sharing a wide variety of custom stickers in supported messaging apps. This project draws inspiration from the uSticker project and is a fork of the woosticker repository. | Kotlin | 160 | 2026-12-09 |
-| [swiftycode256/clitheme](https://github.com/swiftycode256/clitheme) | CLItheme - Customize output messages of any command line application! 自定义任何命令行程序的提示输出！  | Python | 158 | 2026-11-23 |
+| [FredHappyface/Android.EweSticker](https://github.com/FredHappyface/Android.EweSticker) | EweSticker is an Android sticker keyboard application, specifically designed for sharing a wide variety of custom stickers in supported messaging apps. This project draws inspiration from the uSticker project and is a fork of the woosticker repository. | Kotlin | 161 | 2026-12-13 |
+| [haoze-evolluling/DITING](https://github.com/haoze-evolluling/DITING) | — | Dart | 159 | 2026-12-19 |
+| [tankb52/fcitx5-andoird-themes](https://github.com/tankb52/fcitx5-andoird-themes) | 小企鹅输入法安卓版主题 Fcitx5-Andoird theme | — | 158 | 2026-12-20 |
 | [hubenchang0515/QtTheme](https://github.com/hubenchang0515/QtTheme) | Qt theme in pure qss - 纯 QSS 的 Qt 主题 | Python | 158 | 2026-11-13 |
-| [tankb52/fcitx5-andoird-themes](https://github.com/tankb52/fcitx5-andoird-themes) | 小企鹅输入法安卓版主题 Fcitx5-Andoird theme | — | 157 | 2026-12-08 |
+| [swiftycode256/clitheme](https://github.com/swiftycode256/clitheme) | CLItheme - Customize output messages of any command line application! 自定义任何命令行程序的提示输出！  | Python | 157 | 2026-12-17 |
 | [Stefan-Z-Camilleri-zz/Windows-Cursor-Hider](https://github.com/Stefan-Z-Camilleri-zz/Windows-Cursor-Hider) | A small script written in AutoHotKey that hides the windows mouse cursor when a user starts typing, and shows it again when the user is done. | AutoHotkey | 156 | 2026-11-21 |
 | [moonheart/mementomori-helper](https://github.com/moonheart/mementomori-helper) | メメントモリ MementoMori 游戏助手 Game Assistant  ゲームアシスタント  | C# | 155 | 2026-12-09 |
 | [mo-jinran/Taskbar-Lyrics](https://github.com/mo-jinran/Taskbar-Lyrics) | BetterNCM插件，在任务栏上嵌入歌词，目前仅建议Windows 11 | C++ | 155 | 2026-11-25 |
 | [AzulEterno/PowerMonPlugin-For-TrafficMonitor](https://github.com/AzulEterno/PowerMonPlugin-For-TrafficMonitor) | — | C | 152 | 2026-12-01 |
 | [MelanTech/Dororo](https://github.com/MelanTech/Dororo) | 基于Godot开发的Doro桌面宠物 | GDScript | 149 | 2026-12-02 |
+| [Br1an67/OpenJobAutofill](https://github.com/Br1an67/OpenJobAutofill) | AI-assisted, privacy-first browser extension for job application form autofill. | JavaScript | 132 | 2026-12-19 |
 | [DuckDuckStudio/Fufu_Tools](https://github.com/DuckDuckStudio/Fufu_Tools) | [不再维护] 芙芙工具箱是集合许多小工具的 Windows 工具箱。 | Python | 132 | 2026-11-17 |
-| [Br1an67/OpenJobAutofill](https://github.com/Br1an67/OpenJobAutofill) | AI-assisted, privacy-first browser extension for job application form autofill. | JavaScript | 130 | 2026-12-08 |
 | [J0B10/aoc-badges-action](https://github.com/J0B10/aoc-badges-action) | Github Action to update the badges of your Readme to show your current Advent of Code stats | Python | 130 | 2026-12-05 |
 | [Astro-2539/ZLabs-RoundPix-16px](https://github.com/Astro-2539/ZLabs-RoundPix-16px) | 一款 16px 的中文圆体像素字体，目前处于积极开发阶段。A 16px Chinese round pixel font, currently in active development stage. | Python | 117 | 2026-12-02 |
 | [toddming/QFluentExample](https://github.com/toddming/QFluentExample) | Qt Widget Fluent | C++ | 115 | 2026-11-30 |
@@ -670,66 +684,67 @@
 | [fcitx-contrib/fcitx5-ios](https://github.com/fcitx-contrib/fcitx5-ios) | Fcitx5 iOS edition, currently developer beta. 小企鹅输入法 iOS 开发者公测 https://t.me/fcitx5macos/16126 | Swift | 108 | 2026-12-02 |
 | [LeastBit/SourceCodeDoc](https://github.com/LeastBit/SourceCodeDoc) | 专为软件著作权申请设计的源代码自动转 Word 文档工具，支持智能分页、格式优化、批量处理，提供 GUI 与 CLI 两种操作方式，输出标准 docx 格式，适配多种编程语言。  | JavaScript | 107 | 2026-12-01 |
 | [pixiv-cat/pixivcat-backend](https://github.com/pixiv-cat/pixivcat-backend) | Pixiv.cat backend server | JavaScript | 105 | 2026-11-29 |
+| [madjin/vrm-samples](https://github.com/madjin/vrm-samples) | VRoid sample models | — | 104 | 2026-12-13 |
 | [maoken-fonts/KNMaiyuan](https://github.com/maoken-fonts/KNMaiyuan) | 来自荆南字坊的免费手写字 | Batchfile | 103 | 2026-12-13 |
-| [madjin/vrm-samples](https://github.com/madjin/vrm-samples) | VRoid sample models | — | 103 | 2026-12-10 |
-| [magicuidesign/blog-template](https://github.com/magicuidesign/blog-template) | A minimal blog template built using Next.js. | TypeScript | 102 | 2026-12-12 |
+| [magicuidesign/blog-template](https://github.com/magicuidesign/blog-template) | A minimal blog template built using Next.js. | TypeScript | 100 | 2026-12-17 |
 | [jameshnsears/QuoteUnquote](https://github.com/jameshnsears/QuoteUnquote) | A Quotations / Affirmations App Widget | HTML | 100 | 2026-09-20 |
-| [dariushhpg1/IconaMoon](https://github.com/dariushhpg1/IconaMoon) | +2400 icons in 8 styles. Available for: Figma, Sketch, Adobe XD, SVG, PNG. by Dariush Habibpour | — | 96 | 2026-11-28 |
+| [dariushhpg1/IconaMoon](https://github.com/dariushhpg1/IconaMoon) | +2400 icons in 8 styles. Available for: Figma, Sketch, Adobe XD, SVG, PNG. by Dariush Habibpour | — | 97 | 2026-12-18 |
 | [nova1751/live2d-api](https://github.com/nova1751/live2d-api) | 面向网页的 Live2D 播放器和模型图鉴，支持自定义 Cubism 2–5 模型、点击互动与全屏预览。 | TypeScript | 95 | 2026-11-25 |
 | [Type3limit/QtFluentWidgets](https://github.com/Type3limit/QtFluentWidgets) | Qt/C++ widget libs  | C++ | 94 | 2026-12-10 |
-| [jdysya/pikpakHelpr-plus](https://github.com/jdysya/pikpakHelpr-plus) | 基于pikpakHelpr改进的 Pikpak 增强脚本——调用官方 API 获取文件信息，支持勾选文件/文件夹一键推送到 Aria2 下载。 | Vue | 93 | 2026-12-06 |
+| [jdysya/pikpakHelpr-plus](https://github.com/jdysya/pikpakHelpr-plus) | 基于pikpakHelpr改进的 Pikpak 增强脚本——调用官方 API 获取文件信息，支持勾选文件/文件夹一键推送到 Aria2 下载。 | JavaScript | 93 | 2026-12-19 |
 | [MurthiNext/img2text](https://github.com/MurthiNext/img2text) | 将图片转换为带有 ANSI 颜色代码的字符画。 | Python | 93 | 2026-12-11 |
+| [ngoanpv/DeepInterview](https://github.com/ngoanpv/DeepInterview) | Open-source, voice-first AI mock interviewer. Upload your CV + a job description, practice out loud with an adaptive multilingual interviewer, get scored and coached on your weak areas. LiveKit · LangGraph · Next.js  | Python | 87 | 2026-12-19 |
 | [aminnausin/mediaServer](https://github.com/aminnausin/mediaServer) | A self-hosted media server and file management system | Vue | 87 | 2026-11-28 |
 | [Neko-Suwako/pig-skill](https://github.com/Neko-Suwako/pig-skill) | 把群友蒸馏成 AI Skill，用ta的方式跟你说话。Inspired by colleague-skill（同事skill）. | Python | 85 | 2026-11-07 |
-| [ngoanpv/DeepInterview](https://github.com/ngoanpv/DeepInterview) | Open-source, voice-first AI mock interviewer. Upload your CV + a job description, practice out loud with an adaptive multilingual interviewer, get scored and coached on your weak areas. LiveKit · LangGraph · Next.js  | Python | 83 | 2026-12-10 |
+| [Dr-hydra/BA-Pointer](https://github.com/Dr-hydra/BA-Pointer) | Unofficial Windows pointer and FX_Touch effects tool | C# | 83 | 2026-12-13 |
 | [apsun/uSticker](https://github.com/apsun/uSticker) | Custom stickers for Gboard on Android. | Kotlin | 82 | 2026-12-08 |
-| [Dr-hydra/BA-Pointer](https://github.com/Dr-hydra/BA-Pointer) | Unofficial Windows pointer and FX_Touch effects tool | C# | 82 | 2026-12-09 |
 | [MemeTray/MemeTray](https://github.com/MemeTray/MemeTray) | A curated GIF collection to bring your system tray to life. | JavaScript | 79 | 2026-11-25 |
+| [AATINF/deepseek-whale-girl-assets](https://github.com/AATINF/deepseek-whale-girl-assets) | 鲸鱼娘二创素材扩展包（93 张）· 基于 TreapGoGo/deepseek-whale-girl（MIT）的细节扩展素材，AI 生成（wan2.7-image） | — | 78 | 2026-12-18 |
 | [IxinorTyan/SuzuEmojy](https://github.com/IxinorTyan/SuzuEmojy) | A local emoji manager for Windows (10+). Organize, search, and quickly send your local image collection. | C# | 78 | 2026-12-08 |
-| [AATINF/deepseek-whale-girl-assets](https://github.com/AATINF/deepseek-whale-girl-assets) | 鲸鱼娘二创素材扩展包（93 张）· 基于 TreapGoGo/deepseek-whale-girl（MIT）的细节扩展素材，AI 生成（wan2.7-image） | — | 75 | 2026-12-12 |
-| [JaniceZhao/Douban-Dushu-Dataset](https://github.com/JaniceZhao/Douban-Dushu-Dataset) | A dataset contains 37 million douban dushu comments | — | 75 | 2026-11-30 |
-| [aladicf/better-web-ui](https://github.com/aladicf/better-web-ui) | better-web-ui is a web frontend design skill library for AI coding agents. | JavaScript | 73 | 2026-11-30 |
+| [aladicf/better-web-ui](https://github.com/aladicf/better-web-ui) | better-web-ui is a web frontend design skill library for AI coding agents. | JavaScript | 78 | 2026-12-20 |
+| [JaniceZhao/Douban-Dushu-Dataset](https://github.com/JaniceZhao/Douban-Dushu-Dataset) | A dataset contains 37 million douban dushu comments | — | 76 | 2026-12-14 |
 | [hantang/search-wubi](https://github.com/hantang/search-wubi) | 五笔输入法汉字拆解查询 | JavaScript | 71 | 2026-12-08 |
 | [moemoechu/tabby-highlight](https://github.com/moemoechu/tabby-highlight) | Tabby Highlight Plugin | TypeScript | 71 | 2026-11-28 |
-| [whyihaveyou/dsh-suite](https://github.com/whyihaveyou/dsh-suite) | The living DeepSeek Harness plugin directory — refreshed hourly, compat-tested daily, with an in-app plugin store and scaffolder. DSH 插件活目录：每小时刷新，每日兼容实测，内置插件商店与脚手架。 | HTML | 70 | 2026-12-10 |
+| [whyihaveyou/dsh-suite](https://github.com/whyihaveyou/dsh-suite) | The living DeepSeek Harness plugin directory — refreshed hourly, compat-tested daily, with an in-app plugin store and scaffolder. DSH 插件活目录：每小时刷新，每日兼容实测，内置插件商店与脚手架。 | HTML | 71 | 2026-12-18 |
+| [Jett-Wu/Perler_Beads_Generator](https://github.com/Jett-Wu/Perler_Beads_Generator) | A powerful Perler bead pattern editor —— 一个强大的拼豆图纸编辑器 | TypeScript | 69 | 2026-12-14 |
 | [ProjectViVy/agent-diva](https://github.com/ProjectViVy/agent-diva) | Next Generation AI Agent | Vue | 68 | 2026-11-20 |
-| [Jett-Wu/Perler_Beads_Generator](https://github.com/Jett-Wu/Perler_Beads_Generator) | A powerful Perler bead pattern editor —— 一个强大的拼豆图纸编辑器 | TypeScript | 66 | 2026-12-11 |
+| [noriokanisawa/HachiMaruPop](https://github.com/noriokanisawa/HachiMaruPop) | — | Python | 65 | 2026-12-17 |
 | [catpuppyapp/SshKeyMan](https://github.com/catpuppyapp/SshKeyMan) | Generate/Manage your ssh keys on Android | Kotlin | 65 | 2026-11-18 |
-| [noriokanisawa/HachiMaruPop](https://github.com/noriokanisawa/HachiMaruPop) | — | Python | 64 | 2026-10-27 |
-| [satsuyako/YomogiFont](https://github.com/satsuyako/YomogiFont) | YomogiFont ver3.00 | HTML | 62 | 2026-11-01 |
-| [Alore111/unirun-web](https://github.com/Alore111/unirun-web) | Unirun Helper \| 校园跑助手 网页版 | Vue | 62 | 2026-12-12 |
+| [satsuyako/YomogiFont](https://github.com/satsuyako/YomogiFont) | YomogiFont ver3.00 | HTML | 64 | 2026-12-18 |
+| [Alore111/unirun-web](https://github.com/Alore111/unirun-web) | Unirun Helper \| 校园跑助手 网页版 | Vue | 63 | 2026-12-15 |
 | [gifboard/gifboard](https://github.com/gifboard/gifboard) | A specialized GIF keyboard for Android. | Kotlin | 60 | 2026-12-11 |
 | [xiu-ze/Poetry](https://github.com/xiu-ze/Poetry) | 爬取自互联网的古诗词语料库，包含先秦至当代诗词，共计1014508首诗 | — | 60 | 2026-12-09 |
-| [Sasye/EIEM](https://github.com/Sasye/EIEM) | Endfield MMD | C++ | 59 | 2026-12-13 |
 | [lrhtony/pixiv](https://github.com/lrhtony/pixiv) | pixiv图片代理，参考pixiv.cat | Python | 59 | 2026-12-06 |
+| [Sasye/EIEM](https://github.com/Sasye/EIEM) | Endfield MMD | C++ | 58 | 2026-12-14 |
 | [bilisound/bilisound](https://github.com/bilisound/bilisound) | 基于 React Native (Expo) 的 Bilisound 移动客户端 | TypeScript | 58 | 2026-12-05 |
 | [ExElectron/dsh-gov-portal](https://github.com/ExElectron/dsh-gov-portal) | — | JavaScript | 57 | 2026-11-13 |
 | [0ran/HopeMafei](https://github.com/0ran/HopeMafei) | 分享一些公开资源 | JavaScript | 56 | 2026-11-28 |
 | [bemaru/trafficmonitor-ai-usage-plugin](https://github.com/bemaru/trafficmonitor-ai-usage-plugin) | TrafficMonitor plugin that shows Claude and Codex account usage in the Windows taskbar. | C++ | 54 | 2026-11-24 |
 | [epoch-lab/cuit-guide](https://github.com/epoch-lab/cuit-guide) | CUIT 指南 | Vue | 53 | 2026-10-28 |
-| [alingalingling/ui-status-label](https://github.com/alingalingling/ui-status-label) | 把你鲸鱼娘思考时的 deep diving 自定义成任意你想要的样子 | TypeScript | 52 | 2026-11-13 |
-| [yanyaoli/blank](https://github.com/yanyaoli/blank) | — | HTML | 49 | 2026-12-12 |
-| [IceEnd/github-immortality](https://github.com/IceEnd/github-immortality) | Dynamically generate stats for your GitHub readme | Python | 49 | 2026-12-11 |
-| [Haojia521/TMP-WeatherPro](https://github.com/Haojia521/TMP-WeatherPro) | 支持多种数据源的TrafficMonitor天气插件 | C++ | 48 | 2026-12-12 |
+| [alingalingling/ui-status-label](https://github.com/alingalingling/ui-status-label) | 把你鲸鱼娘思考时的 deep diving 自定义成任意你想要的样子 | TypeScript | 51 | 2026-12-15 |
+| [Haojia521/TMP-WeatherPro](https://github.com/Haojia521/TMP-WeatherPro) | 支持多种数据源的TrafficMonitor天气插件 | C++ | 50 | 2026-12-16 |
+| [yanyaoli/byerun-web](https://github.com/yanyaoli/byerun-web) | — | HTML | 49 | 2026-12-16 |
+| [IceEnd/github-immortality](https://github.com/IceEnd/github-immortality) | Dynamically generate stats for your GitHub readme | Python | 48 | 2026-12-17 |
 | [mityu/yoMMD](https://github.com/mityu/yoMMD) | Desktop mascot software powered by MMD for Windows and macOS | C++ | 48 | 2026-11-08 |
 | [argosopentech/argospm-index](https://github.com/argosopentech/argospm-index) | Argos Translate package index | JavaScript | 46 | 2026-09-29 |
-| [ArsenTech/clamav-gui](https://github.com/ArsenTech/clamav-gui) | 🛡️ A GUI for ClamAV Antivirus that makes the Antivirus itself look professional and work exactly like ClamAV | TypeScript | 42 | 2026-12-12 |
-| [kalinplus/auto-filler](https://github.com/kalinplus/auto-filler) | LLM-powered Chrome extension for automatic web form filling. All data stays local. | TypeScript | 41 | 2026-10-19 |
-| [AgainsTurb/HeriHeriCloud](https://github.com/AgainsTurb/HeriHeriCloud) | HeriHeriCloud, 一个更现代、更强大的蓝奏云封装。无限存储 + 不限速，支持 WebDAV，MCP 与高级网盘功能，让蓝奏云真正好用。 | Rust | 41 | 2026-12-05 |
+| [aliumutidiz/frame-rust](https://github.com/aliumutidiz/frame-rust) | Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage. | Rust | 45 | 2026-12-20 |
+| [ArsenTech/clamav-gui](https://github.com/ArsenTech/clamav-gui) | 🛡️ A GUI for ClamAV Antivirus that makes the Antivirus itself look professional and work exactly like ClamAV | TypeScript | 44 | 2026-12-17 |
+| [kalinplus/auto-filler](https://github.com/kalinplus/auto-filler) | LLM-powered Chrome extension for automatic web form filling. All data stays local. | TypeScript | 42 | 2026-12-14 |
 | [Wuyuhang0729/traynest](https://github.com/Wuyuhang0729/traynest) | Windows 11 托盘图标收纳工具：通过嵌套面板整理图标，支持拖拽收纳和自动恢复。 | C# | 39 | 2026-12-09 |
+| [AgainsTurb/HeriHeriCloud](https://github.com/AgainsTurb/HeriHeriCloud) | HeriHeriCloud, 一个更现代、更强大的蓝奏云封装。无限存储 + 不限速，支持 WebDAV，MCP 与高级网盘功能，让蓝奏云真正好用。 | Rust | 39 | 2026-12-17 |
 | [ShiinaSaku/Github-Card](https://github.com/ShiinaSaku/Github-Card) | A simple yet powerful GitHub profile card generator written with Elysiajs and bun  | TypeScript | 39 | 2026-11-15 |
 | [gendu-amd/biliHoyoFairy](https://github.com/gendu-amd/biliHoyoFairy) | B站(bilibili/哔哩哔哩)推荐流净化与屏蔽油猴脚本：屏蔽黑流量·引战·广告，按 标签/UP/UID/关键词(正则)/分区/时长/播放量 过滤 + 一键拉黑同步账号黑名单。 | TypeScript | 36 | 2026-11-30 |
 | [Yuri-NagaSaki/bangumi-proxy](https://github.com/Yuri-NagaSaki/bangumi-proxy) | — | JavaScript | 36 | 2026-12-10 |
 | [zhuozhiyongde/gaze-stars](https://github.com/zhuozhiyongde/gaze-stars) | A GitHub Action to auto-generate a categorized README of your starred repositories with a Table of Contents. | Python | 34 | 2026-10-15 |
-| [nishatrhythm/GitHub-Insights](https://github.com/nishatrhythm/GitHub-Insights) | Generate beautiful, customizable GitHub stats cards for your profile README. Self-hosted alternative with multiple themes, contribution graphs, and streak tracking. | TypeScript | 33 | 2026-11-01 |
+| [nishatrhythm/GitHub-Insights](https://github.com/nishatrhythm/GitHub-Insights) | Generate beautiful, customizable GitHub stats cards for your profile README. Self-hosted alternative with multiple themes, contribution graphs, and streak tracking. | TypeScript | 34 | 2026-12-15 |
 | [Hiweny/deepseek-enhance](https://github.com/Hiweny/deepseek-enhance) | DeepSeek 网页增强：油猴脚本 + Android 套壳（DeepSleep）。界面美化、防撤回、按会话系统提示词（新对话可先填后发）、思考/代码折叠、上下文用量、全屏键盘贴边；APK 侧支持附件多选与相机兼容。 | JavaScript | 32 | 2026-12-05 |
 | [WindustH/music-tui](https://github.com/WindustH/music-tui) | Terminal music player backed by MPD, with covers, synced lyrics and a visualizer | Rust | 32 | 2026-11-25 |
 | [neubofy/Reality](https://github.com/neubofy/Reality) | A local-first Android productivity app for blocking distractions, focus sessions, daily planning, sleep routines, and Google Workspace sync. | Kotlin | 30 | 2026-11-13 |
+| [thiliapr/asmr-one-downloader](https://github.com/thiliapr/asmr-one-downloader) | 根据RJ号下载 asmr.one 的音声的小工具。 | Python | 30 | 2026-12-16 |
 | [BassGaming/customtts](https://github.com/BassGaming/customtts) | TTS implementation for the OpenAI api format. It can probably be used for any OpenAI api compliant service but its made for remsky/Kokoro-FastAPI. | JavaScript | 30 | 2026-12-09 |
 | [rstqxq/SIR-assessing-platform](https://github.com/rstqxq/SIR-assessing-platform) | SIR（Sexual Repression Index）性压抑指数测试网站，题目来自哈佛心理学系社区。 | — | 30 | 2026-10-08 |
 | [djmh1793225009/LineStickerEmojiDownloader](https://github.com/djmh1793225009/LineStickerEmojiDownloader) | 这个项目可以用来下载LINE上的贴纸和emoji，同时支持动图和静态图，以及批量下载的操作。本项目禁止用于非法用途，禁止贩卖。如果喜欢这些stickers，请支持正版line贴纸 | Python | 30 | 2026-11-08 |
-| [thiliapr/asmr-one-downloader](https://github.com/thiliapr/asmr-one-downloader) | 根据RJ号下载 asmr.one 的音声的小工具。 | Python | 29 | 2026-11-17 |
-| [sPROFFEs/ClamAV-GUI](https://github.com/sPROFFEs/ClamAV-GUI) | ClamAV-GUI is a Windows desktop application written in C# that provides a graphical user interface for the open-source ClamAV antivirus engine. It allows users to easily select files or folders, initiate scans, and view detailed results without using the command line. | C# | 28 | 2026-12-08 |
+| [sPROFFEs/ClamAV-GUI](https://github.com/sPROFFEs/ClamAV-GUI) | ClamAV-GUI is a Windows desktop application written in C# that provides a graphical user interface for the open-source ClamAV antivirus engine. It allows users to easily select files or folders, initiate scans, and view detailed results without using the command line. | C# | 29 | 2026-12-17 |
 | [compilelife/TrafficMonitorLuaPlugin](https://github.com/compilelife/TrafficMonitorLuaPlugin) | Missing Plugin for TrafficMonitor to support lua | C++ | 28 | 2026-12-07 |
 | [Mashiro0619/Sked](https://github.com/Mashiro0619/Sked) | 集日程、课程表、Agent为一体的时间管理应用（本项目重写中） | Dart | 28 | 2026-12-01 |
 | [loftyshaky/clear-new-tab](https://github.com/loftyshaky/clear-new-tab) | — | TypeScript | 28 | 2026-11-07 |
@@ -737,7 +752,7 @@
 | [ShiinaSaku/Hayate](https://github.com/ShiinaSaku/Hayate) | A blazing-fast, completion-based CLI and engine for secure file and directory transfers across local networks. | Rust | 26 | 2026-11-25 |
 | [LibreTranslate/LibreTranslate-Models](https://github.com/LibreTranslate/LibreTranslate-Models) | A repository for models generated with https://github.com/argosopentech/onmt-models and used by LibreTranslate | JavaScript | 26 | 2026-06-30 |
 | [codehasan/ScreenColorPicker](https://github.com/codehasan/ScreenColorPicker) | 🎨 Real-time Android screen color picker with magnified preview and quick access | Kotlin | 24 | 2026-11-28 |
-| [pot-app/pot-app-translate-plugin-ecdict](https://github.com/pot-app/pot-app-translate-plugin-ecdict) | 🧩Offline English-Chinese dictionary Plugin for Pot App (base on https://github.com/skywind3000/ECDICT) | JavaScript | 24 | 2026-09-19 |
+| [pot-app/pot-app-translate-plugin-ecdict](https://github.com/pot-app/pot-app-translate-plugin-ecdict) | 🧩Offline English-Chinese dictionary Plugin for Pot App (base on https://github.com/skywind3000/ECDICT) | JavaScript | 24 | 2026-12-16 |
 | [IAIAYN/AmaiGirl](https://github.com/IAIAYN/AmaiGirl) | 面向全平台愿景的原生 AI 桌面助手，支持 Live2D 角色交互与 OpenAI 兼容对话/TTS API。 \| A cross-platform and native vision AI desktop assistant with Live2D character interaction and OpenAI-compatible chat/TTS APIs. | C++ | 24 | 2026-10-10 |
 | [alecdotdev/QuickCalc](https://github.com/alecdotdev/QuickCalc) | Minimalist WearOS calculator | Kotlin | 23 | 2026-12-08 |
 | [Dhruv9051/file-scavenger](https://github.com/Dhruv9051/file-scavenger) | File Scavenger is a powerful VS Code extension designed to help developers identify and manage unused files in their projects. With an intuitive interface and advanced scanning capabilities, File Scavenger ensures your workspace stays clean and efficient. | TypeScript | 22 | 2026-09-06 |
@@ -745,23 +760,23 @@
 | [xiaohuohumax/readme-widget-hub](https://github.com/xiaohuohumax/readme-widget-hub) | 用美观、可配置的徽章与状态卡片，让你的 README 更专业、更高效！Use beautiful, configurable badges and status cards to make your README more professional and efficient! | TypeScript | 20 | 2026-12-12 |
 | [Steve-Yuu/Chuanqu](https://github.com/Steve-Yuu/Chuanqu) | 一款基于Stick、游趣体字体修改，字形偏向于旧字形的一款俏皮、可爱的开源中文字体 | — | 19 | 2026-12-01 |
 | [aiHgithub/Mini-FTPserver](https://github.com/aiHgithub/Mini-FTPserver) | Slyar FTPserver - Windows MFC Platform | C++ | 19 | 2026-09-24 |
-| [amtoaer/bilibili-stickers](https://github.com/amtoaer/bilibili-stickers) | 哔哩哔哩表情包列表 | Go | 19 | 2026-11-04 |
+| [VOICEVOX/voicevox_vvm](https://github.com/VOICEVOX/voicevox_vvm) | VOICEVOX用のVVMファイルを管理・公開 | Python | 19 | 2026-12-15 |
 | [hcllmsx/momoQRdecoder](https://github.com/hcllmsx/momoQRdecoder) | QRdecoder 是一款 Chrome/Edge 浏览器开发的二维码自动识别扩展 | JavaScript | 19 | 2026-12-05 |
 | [Misakityan/Yosuga](https://github.com/Misakityan/Yosuga) | 一个基于Qt6 与 Live2D C++ SDK的通用高性能桌面宠物解决方案，与后端Yosuga_Server对接，可进行基础连续对话，可自定义模型，音色，甚至可以控制你的电脑与外围嵌入式设备(详细设计见后端项目) | C++ | 19 | 2026-07-22 |
-| [VOICEVOX/voicevox_vvm](https://github.com/VOICEVOX/voicevox_vvm) | VOICEVOX用のVVMファイルを管理・公開 | Python | 18 | 2026-10-31 |
+| [amtoaer/bilibili-stickers](https://github.com/amtoaer/bilibili-stickers) | 哔哩哔哩表情包列表 | Go | 18 | 2026-12-17 |
 | [Qi-Zhan/BrowsingYearReview](https://github.com/Qi-Zhan/BrowsingYearReview) | 快来生成你的浏览记录年度总结! | JavaScript | 18 | 2026-03-26 |
 | [danielcregg/github-folder-downloader](https://github.com/danielcregg/github-folder-downloader) | A client-side web tool to download any folder from a GitHub repository as a ZIP file without cloning | HTML | 17 | 2026-11-23 |
 | [smallwat3r/github-antibot](https://github.com/smallwat3r/github-antibot) | Block users likely to use bots to mass-follow on GitHub | Go | 17 | 2026-11-07 |
 | [bluelaze/BKGalMgr](https://github.com/bluelaze/BKGalMgr) | Galgame manage soft | C# | 17 | 2026-11-11 |
 | [SomeOvO/Bmoji](https://github.com/SomeOvO/Bmoji) | Bilibili 表情收集工具+网页 | Vue | 17 | 2026-10-24 |
+| [ShallowMaple/cuit-evaluation-helper](https://github.com/ShallowMaple/cuit-evaluation-helper) | 成都信息工程大学CUIT教务系统自动评教辅助工具 | JavaScript | 16 | 2026-12-17 |
+| [wjiajian/sticker-manager](https://github.com/wjiajian/sticker-manager) | 表情管理器：跨 macOS 与 Windows 的个人表情管理工具 | Rust | 15 | 2026-12-16 |
 | [wolfgangwarehaus/jellytoast](https://github.com/wolfgangwarehaus/jellytoast) | A music player for Jellyfin and Navidrome servers, on desktop and Linux phones — bit-perfect playback, casting, and offline downloads. | Python | 15 | 2026-11-14 |
 | [GADDQ/NcmDumpFix](https://github.com/GADDQ/NcmDumpFix) | BetterNCM插件，使用NcmDump程序转换ncm文件为flac，mp3 | JavaScript | 15 | 2026-09-22 |
-| [ShallowMaple/cuit-evaluation-helper](https://github.com/ShallowMaple/cuit-evaluation-helper) | 成都信息工程大学CUIT教务系统自动评教辅助工具 | JavaScript | 15 | 2026-11-29 |
-| [wjiajian/sticker-manager](https://github.com/wjiajian/sticker-manager) | 表情管理器：跨 macOS 与 Windows 的个人表情管理工具 | Rust | 14 | 2026-12-11 |
 | [TonyDua/dsh-web-search-exa](https://github.com/TonyDua/dsh-web-search-exa) | Zero-config Exa web search provider for DeepSeek Harness (dsh): keyless anonymous MCP fallback (mcp.exa.ai/mcp) + keyed REST path, with a configurable providerId switch. | JavaScript | 14 | 2026-12-07 |
+| [qtqz/natural-falling-effect](https://github.com/qtqz/natural-falling-effect) | 带来一年四季的景色，让你的网页飘落花瓣树叶下雨下雪。Make your webpage fall petals and leaves, or rain and snow. | JavaScript | 12 | 2026-12-17 |
 | [WLiangJun/MMD-Desktop-mascot](https://github.com/WLiangJun/MMD-Desktop-mascot) | MMD桌面精灵Desktop mascot，支持pmx、pmd、vmd，基于SabaMMD解析库。 | C++ | 12 | 2026-03-16 |
-| [qtqz/natural-falling-effect](https://github.com/qtqz/natural-falling-effect) | 带来一年四季的景色，让你的网页飘落花瓣树叶下雨下雪。Make your webpage fall petals and leaves, or rain and snow. | JavaScript | 11 | 2026-08-26 |
-| [IxinorTyan/SuzuEmojy_Android](https://github.com/IxinorTyan/SuzuEmojy_Android) | A simple android app for organizing, browsing, and using your emoji collection. | Kotlin | 10 | 2026-12-08 |
+| [IxinorTyan/SuzuEmojy_Android](https://github.com/IxinorTyan/SuzuEmojy_Android) | A simple android app for organizing, browsing, and using your emoji collection. | Kotlin | 11 | 2026-12-19 |
 | [Nokic233/bili-filter](https://github.com/Nokic233/bili-filter) | BiliFilter-通过关键词过滤B站视频 | TypeScript | 9 | 2026-10-15 |
 | [Culeot/dsh-agent-memory](https://github.com/Culeot/dsh-agent-memory) | Cross-session long-term memory plugin for DeepSeek Harness (DSH) | JavaScript | 9 | 2026-12-13 |
 | [Tsutomu-miku/YSTI-test](https://github.com/Tsutomu-miku/YSTI-test) | YSTI 原神人格类型指标 - Yuanshen Type Indicator \| 30道题测出你在提瓦特大陆的真实灵魂 | HTML | 9 | 2026-05-11 |
@@ -769,13 +784,13 @@
 | [luler/hello_github_card](https://github.com/luler/hello_github_card) | 一个基于 FastAPI 和 Pillow 的 GitHub 仓库卡片生成工具，支持 Web 界面和 API 调用。 | Python | 7 | 2026-08-16 |
 | [Cooooldwind/Class163_NexT](https://github.com/Cooooldwind/Class163_NexT) | Class163_NexT 是一个 Python 库，用于从音乐平台获取包括获取音乐信息、歌词、音乐文件、播放列表信息、搜索结果等信息，以及管理和自动填入登陆凭证。支持批量处理、多音质下载、缓存内存池和本地保存音乐文件。通过FastAPI构建的API系统可以让你在局域网内访问基本功能。 | Python | 7 | 2026-11-01 |
 | [StarryKira/openGSWIFI](https://github.com/StarryKira/openGSWIFI) | 最全的校园网路由器客户端：锐捷、赛尔、H3C iNode/Portal、Dr.com、安朗、NetKeeper/闪讯、湖北 Portal 等多协议认证，OpenWrt 打包与 LuCI 界面，Rust 编写 | Rust | 6 | 2026-12-09 |
+| [ericbruggema/TaskBarStats-for-Android](https://github.com/ericbruggema/TaskBarStats-for-Android) | Live system stats for Android: dashboard, cockpit, widgets, status bar icons, data use, processes and cache. Companion of TaskbarStats (Windows). | Kotlin | 6 | 2026-12-18 |
 | [jawoojo/obsidian-toggle](https://github.com/jawoojo/obsidian-toggle) | — | TypeScript | 6 | 2026-12-10 |
+| [bestK/TMFetchPlugin](https://github.com/bestK/TMFetchPlugin) | Generic HTTP/JSON fetcher plugin for TrafficMonitor  show any REST API field on the taskbar via a free-form template | C++ | 6 | 2026-12-15 |
 | [mathon8780/Annota](https://github.com/mathon8780/Annota) | Windows 优先、本地优先的 Markdown 知识树阅读与编辑器，支持实时预览、父子文章、知识拓扑与可配置 AI 内容生成。 | TypeScript | 6 | 2026-10-26 |
 | [DevBawky/FATALDRAW_Github_Profile_Card](https://github.com/DevBawky/FATALDRAW_Github_Profile_Card) | 🤠 How much is your code worth? Check your bounty with this project ! | JavaScript | 6 | 2026-04-16 |
-| [bestK/TMFetchPlugin](https://github.com/bestK/TMFetchPlugin) | Generic HTTP/JSON fetcher plugin for TrafficMonitor  show any REST API field on the taskbar via a free-form template | C++ | 5 | 2026-12-05 |
 | [ThaiCao/WakeupSchedule_Kotlin](https://github.com/ThaiCao/WakeupSchedule_Kotlin) | — | Kotlin | 5 | 2026-10-10 |
 | [FuzzyLogic112/china-terrain-3d](https://github.com/FuzzyLogic112/china-terrain-3d) | 中国三维地势图：基于真实高程数据的可交互三维地形网页，分层设色、等高线、地形剖面与水位模拟，面向地理课堂。Three.js 纯前端离线可用 | JavaScript | 4 | 2026-12-02 |
-| [ericbruggema/TaskBarStats-for-Android](https://github.com/ericbruggema/TaskBarStats-for-Android) | Live system stats for Android: dashboard, cockpit, widgets, status bar icons, data use, processes and cache. Companion of TaskbarStats (Windows). | Kotlin | 4 | 2026-12-11 |
 | [shuiping233/MemeManager](https://github.com/shuiping233/MemeManager) | 一个表情包管理器 , 基于dotnet10 + WinUI3开发 | C# | 4 | 2026-12-08 |
 | [davidgut1982/big_model_radar](https://github.com/davidgut1982/big_model_radar) | — | — | 4 | 2026-06-22 |
 | [WEP-56/taoran-blog](https://github.com/WEP-56/taoran-blog) | — | TypeScript | 4 | 2026-12-12 |
@@ -791,8 +806,10 @@
 | [bloudhood/freerun](https://github.com/bloudhood/freerun) | Freerun web client and proxy services | Vue | 2 | 2026-11-10 |
 | [wyh1359498723/SystemAudioSpectrum](https://github.com/wyh1359498723/SystemAudioSpectrum) | 基于 Qt + WASAPI + kissfft 的系统音频频谱可视化工具。实时从 Windows 默认输出设备进行环回采集，执行 0–20kHz 频率范围的 FFT 分析，并以 20 段彩色柱状图在独立渲染线程中动态绘制，主线程仅用于窗口显示（不参与音频处理与绘制）。 | C++ | 2 | 2026-04-21 |
 | [igugyj/StickersManager2](https://github.com/igugyj/StickersManager2) | Windows10/11 Offline Stickers Manager | C++ | 2 | 2026-10-26 |
+| [haoze-evolluling/DITING-Desktop](https://github.com/haoze-evolluling/DITING-Desktop) | — | Rust | 1 | 2026-12-17 |
+| [gBottollier/NewTabVideo](https://github.com/gBottollier/NewTabVideo) | The extension selects and plays a random video from a folder named "videos" each time a new tab is opened. | JavaScript | 1 | 2026-12-16 |
 | [secondlgn/dsh-mail](https://github.com/secondlgn/dsh-mail) | DSH 邮件通道插件：一台机器一个专属邮箱，邮件即会话入口，回复即续接上下文（零运行时依赖） | JavaScript | 1 | 2026-12-05 |
-| [FXYXL/dafeiyu-coo-figure](https://github.com/FXYXL/dafeiyu-coo-figure) | 基于 Live2D 模型制作的 Coopanion 桌面宠物/看板娘资源包：包含 多套装扮、3 种尺寸以及原生表情。（模型美术：b站--神宫凉子） | JavaScript | 1 | 2026-11-24 |
+| [FXYXL/dafeiyu-coo-figure](https://github.com/FXYXL/dafeiyu-coo-figure) | 基于 Live2D 模型制作的 Coopanion 桌面宠物/看板娘资源包：包含 多套装扮、3 种尺寸以及原生表情。（模型美术：b站--神宫凉子） | JavaScript | 1 | 2026-12-14 |
 | [meizfl/flagium](https://github.com/meizfl/flagium) | Shows the country flag of the current website's server | JavaScript | 1 | 2026-11-07 |
 | [cmyyx/bili-comment-filter](https://github.com/cmyyx/bili-comment-filter) | B站评论过滤器 - 根据关键词和正则表达式过滤Bilibili评论 | JavaScript | 1 | 2026-10-30 |
 | [monroju/FormVault](https://github.com/monroju/FormVault) | Local, encrypted PDF/HTML form auto-fill browser extension (MV3). No network, on-device vault. | TypeScript | 1 | 2026-10-19 |
@@ -801,7 +818,7 @@
 | [jessecube1234-beep/shieldav-antivirus](https://github.com/jessecube1234-beep/shieldav-antivirus) | Local-first Windows security app with ClamAV + YARA scanning, real-time folder monitoring, quarantine management, scheduled scans, and optional bot-protection proxy. | JavaScript | 1 | 2026-06-20 |
 | [2939093767/QT-Live2D-Player](https://github.com/2939093767/QT-Live2D-Player) | A Program by c++Qt and Cubsim SDK | C++ | 1 | 2026-06-06 |
 | [likefengzi/Markdown](https://github.com/likefengzi/Markdown) | — | — | 1 | 2026-04-12 |
-| [igugyj/PTab](https://github.com/igugyj/PTab) | Pure Video New Tab \| 一个简单的以本地视频为背景的沉浸式浏览器新标签页扩展 | CSS | 1 | 2026-12-04 |
+| [igugyj/PTab](https://github.com/igugyj/PTab) | Pure Video New Tab \| 一个简单的以本地视频为背景的沉浸式浏览器新标签页扩展，支持Firefox/Edge/Chrome | CSS | 1 | 2026-12-18 |
 | [igugyj/sticker-collection](https://github.com/igugyj/sticker-collection) | Personal Sticker Library | Python | 1 | 2026-11-14 |
 | [smart-developer1791/go-fiber-auth-sakura](https://github.com/smart-developer1791/go-fiber-auth-sakura) | 🌸 Sakura Dreams — Tranquil Japanese 3D authentication with falling cherry blossom petals, moonlit night, floating lanterns, and zen aesthetics. Fully responsive! Go Fiber + GORM + SQLite + Alpine.js + Tailwind CSS. | HTML | 1 | 2026-04-09 |
 | [kuole-o/dailyhot-api](https://github.com/kuole-o/dailyhot-api) | https://api.guole.fun | TypeScript | 1 | 2026-09-05 |
